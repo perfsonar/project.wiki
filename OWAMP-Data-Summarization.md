@@ -31,14 +31,6 @@ Alternatively we could present this data graphically as a histogram:
 
 [[OWAMPDataSummarization/histo_example.png]]
 
-perfSONAR returns this as XML which would like the following:
-```
-<summary:value_buckets>
-    <summary:value_bucket value="18" count="4" />
-    <summary:value_bucket value="19" count="4" />
-    <summary:value_bucket value="20" count="2" />
-</summary:value_buckets>
-```
 
 ## TTL
 In addition to the one-way delay buckets, the perfSONAR tools can also summarize the time-to-live (TTL) values returned by OWAMP. The TTL is an 8-bit field set in the I{ header of a packet that is decremented by every router in a path. By default owamp sets the TTL to its maximum value (255) and records the value when it reaches the destination. By subtracting the recorded value from 255 one can determine the number of routers in the path between the source and destination. If two tests record different TTL values, then that indicates that they took different paths (NOTE: just because two paths have the same TTL does not necessarily mean they took the same path, just that they took paths with an equal number of hops).  The method for organization TTL buckets is to simply sort the results based the value returned (i.e. no rounding).
@@ -54,13 +46,6 @@ Alternatively we could present this data graphically as a histogram:
 
 [[OWAMPDataSummarization/ttl_histo_example.png]]
 
-perfSONAR returns this as XML which would like the following:
-```
-<summary:TTL_buckets>
-    <summary:TTL_bucket ttl="249" count="5" />
-    <summary:TTL_bucket ttl="250" count="5" />
-</summary:TTL_buckets>
-```
 
 # Calculating Common Statistical Measures from Buckets
 The summary data above can be used to calculate common statistical measures such as min, max, median, and inter-quartile range. The examples in the sections that follow will use the summary from the one-way delay example above, which is copied here for convenience:
