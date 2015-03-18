@@ -121,32 +121,25 @@ Web100 kernel patches for various kernel versions can be found [here](http://www
 
 ## Customizing The Toolkit
 
-The pS-Performance Toolkit, as the LiveCD, LiveUSB, and NetInstall, are built using custom CentOS kickstart files. You can read more about kickstart installations [here](http://docs.redhat.com/docs/en-US/Red_Hat_Enterprise_Linux/5/html/Installation_Guide/ch-kickstart2.html). The kickstart file defines the set of software repositories to use, the set of software to install, and a script that performs some system configuration once the software has been installed. Customizing the toolkit will involve changing one or more of those elements in the kickstart files.
+The pS-Performance Toolkit NetInstall is built using custom CentOS kickstart files. You can read more about kickstart installations [here](http://docs.redhat.com/docs/en-US/Red_Hat_Enterprise_Linux/5/html/Installation_Guide/ch-kickstart2.html). The kickstart file defines the set of software repositories to use, the set of software to install, and a script that performs some system configuration once the software has been installed. Customizing the toolkit will involve changing one or more of those elements in the kickstart files.
 
 ### Pre-Requisites
 
 The build procedures here assume that the toolkit ISOs are being built on CentOS 6. The steps may work on other systems, but have only been tested on CentOS 6.
 
-For building custom versions of the LiveCD, LiveUSB, or NetInstall, you'll need a copy of ImageMagick installed on the host. This should be available via yum.
+For building custom versions of the NetInstall, you'll need a copy of ImageMagick installed on the host. This should be available via yum.
 
 For building custom versions of the NetInstall, you will need a copy of mkisofs installed on the host. This should be available via yum.
-
-For building custom versions of the LiveCD and LiveUSB, you will need the livecd-tools package installed on CentOS 6. This should also be available via yum. You can find more installation information [here](https://projects.centos.org/trac/livecd/wiki/GetToolset).
 
 ### Building The Toolkit
 
 You can download the kickstarts, images and scripts needed to build the toolkit by doing a git checkout of http://github.com/perfsonar/toolkit-building
 
-There are 6 directories in this git repository. The ones of importance for customization are `kickstarts`, `images`, and `scripts`. The `kickstarts` directory contains the files used for generating the kickstarts used by the LiveCD and NetInstall setups. The `scripts` directory contains 3 scripts used for building the toolkit, one for the LiveCD, one for the LiveUSB, and one for the NetInstall as well as a script used to deploy the LiveUSB. The `images` directory contains the image displayed when the CD is first booted.
+The important directories for customization are `kickstarts`, `images`, and `scripts`. The `kickstarts` directory contains the files used for generating the kickstarts used by the NetInstall setup. The `scripts` directory contains  scripts used for building the toolkit. The `images` directory contains the image displayed when the CD is first booted.
 
-If you run the script `build_livecd.sh` or `build_liveusb.sh` as root, it should download all the necessary RPMs, and build an ISO of the LiveCD/USB and place it in the resources directory. Similarly, if you run the script `build_netinstall.sh` as root, it should build an ISO of the NetInstall.
+If you run the script `build_netinstall.sh` as root, it should build an ISO of the NetInstall.
 
-As of the CentOS 6 release, there is an option to specify whether to build a 32-bit or 64-bit version. If the script is executed without any parameters it will automatically build a 32-bit version of the Toolkit, however if you wish to build a 64-bit version you must supply the script with an architecture parameter. For example, to build a 64-bit version of the LiveCD you would run `build_livecd.sh --arch x86_64` as root. **Note that this requires all Toolkit software to be rebuilt for 64-bit compatibility.**
-
-The general build process of the LiveCD/USB proceeds as follows:
-  * Patches the 'generic' kickstart file (`centos6-base.cfg`) with LiveCD-specific modifications (`centos6-livecd/usb.patch`)
-  * Calls livecd-creator to build the LiveCD/USB from the kickstart file
-  * Modifies the generated LiveCD/USB to use the proper boot image
+As of the CentOS 6 release, there is an option to specify whether to build a 32-bit or 64-bit version. If the script is executed without any parameters it will automatically build a 32-bit version of the Toolkit, however if you wish to build a 64-bit version you must supply the script with an architecture parameter. For example, to build a 64-bit version of the NetInstall you would run `build_netinstall.sh --arch x86_64` as root. **Note that this requires all Toolkit software to be rebuilt for 64-bit compatibility.**
 
 The general build process of the NetInstall roceeds as follows:
   * Patches the 'generic' kickstart file (`centos6-base.cfg`) with NetInstall-specific modifications (`centos6-netinstall.patch`)
@@ -155,7 +148,7 @@ The general build process of the NetInstall roceeds as follows:
 
 ### Customizing The Toolkit
 
-To customize the toolkit, you will need to modify the kickstart file. The `centos6-base.cfg` file in the kickstarts directory is the 'generic' kickstart file. There are 3 patches: `centos6-livecd.patch`, `centos6-liveusb.patch`, and `centos6-netinstall.patch`, that modify this kickstart file.
+To customize the toolkit, you will need to modify the kickstart file. The `centos6-base.cfg` file in the kickstarts directory is the 'generic' kickstart file. There is patch file `centos6-netinstall.patch` that modifies this kickstart file.
 
 There are a large number of directives inside the kickstart. The meaning of most of these is outside the scope of this document, but should be available [here](http://fedoraproject.org/wiki/Anaconda/Kickstart).
 
@@ -181,11 +174,11 @@ You can add any packages here that you might want installed.
 
 #### Customizing The Toolkit System Environment
 
-The toolkit system environment can be configured using the `%post script`. This script is run after the software packages have been installed, and allow for modifications to be made to the installed system before it is booted for the first time (or, in the case of the LiveCD/USB, before it is turned into an unmodifiable ISO).
+The toolkit system environment can be configured using the `%post script`. This script is run after the software packages have been installed, and allow for modifications to be made to the installed system before it is booted for the first time.
 
 There is an existing `%post` script that performs a number of tasks needed by the toolkit. However, this script can be modified to include any desired configuration for the toolkit system. For example, users could be added, or configuration files could be modified. The existing post installation script includes a wide variety of methods for configuring aspects of the installed system.
 
-The thing to remember when making changes is that the patch files expect to patch the `centos6-base.cfg` file. There are a few ways to go about making changes. One way is to make changes to the `centos6-base.cfg` in such a way that they don't conflict with the patches. This is generally the path of least resistance. Another option, if you only plan on making one of the LiveCD/USBs or NetInstalls, is to patch the `centos6-base.cfg` before making your changes, and then edit the `build_livecd.sh`, `build_liveusb.sh`, or `build_netinstall.sh` and set the `KICKSTART_PATCH=...` line to be `KICKSTART_PATCH=`. This will stop the script from trying to patch the `centos6-base.cfg` file. Lastly, you can edit the `build_netinstall.sh`, and the regenerate or edit the patch files to account for the changes.
+The thing to remember when making changes is that the patch files expect to patch the `centos6-base.cfg` file. There are a few ways to go about making changes. One way is to make changes to the `centos6-base.cfg` in such a way that they don't conflict with the patches. This is generally the path of least resistance. 
 
 ## Building Toolkit Packages With Mock
 

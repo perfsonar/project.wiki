@@ -6,9 +6,7 @@ Toolkit installation DVD that can be installed on a machine that does not have
 internet connectivity.
 
 Revisor is a package that can be used to build custom installation DVDs and USB
-images, as well as LiveCD and LiveUSB components. The LiveCD and LiveUSB
-components do not have the functionality we require in our LiveCD image, so we
-only use it for its installation DVD functionality.
+images.
 
 
 ## Building An Installation DVD
