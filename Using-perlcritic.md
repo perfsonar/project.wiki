@@ -67,7 +67,3 @@ The following is the perlcritic file recommended for use in the perfSONAR enviro
     # and other parameters, so no additional configuration is
     # required for them.
 ```
-
-## Last Updated
-
-$Id$
