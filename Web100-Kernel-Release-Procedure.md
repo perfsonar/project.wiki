@@ -1,12 +1,12 @@
-The perfSONAR Toolkit runs a web100 version of the standard CentOS kernel. The perfSONAR team is responsible for patching and building a web100 version of the kernel each time a new kernel gets released. When a new kernel is released by CentOS, all new toolkits created or existing NetInstall users that update, well receive the non-web100 version of the kernel until we release a web100 version. This will break NDT and NPAD until the new kernel is released.
+The perfSONAR Toolkit runs a web100 version of the standard CentOS kernel. The perfSONAR team is responsible for patching and building a web100 version of the kernel each time a new kernel gets released. When a new kernel is released by CentOS, all new toolkits created or existing instances that are updated, will receive the non-web100 version of the kernel until we release a web100 version. This will break NDT and NPAD until the new kernel is released.
 
 In order to mitigate problems when a new kernel becomes available we have developed a process for identifying, announcing, and releasing a new kernel. The steps for doing so and the individuals responsible are outlined in this document.
 
 # Process Overview
 | **Step** | **Description** | **Assignee** |
 |:---------|:----------------|:-------------|
-| 1        |Identify when a new kernel has been released| Current support person (see  [NPToolkitSupport](NPToolkitSupport.md))|
-| 2        |Request volunteer to act as kernel release manager| Current support person (see  [NPToolkitSupport](NPToolkitSupport.md))|
+| 1        |Identify when a new kernel has been released| Current support person (see  [Support Schedule](https://github.com/perfsonar/project/wiki/Support-Schedule))|
+| 2        |Request volunteer to act as kernel release manager| Current support person (see  [Support Schedule](https://github.com/perfsonar/project/wiki/Support-Schedule))|
 | 3        |Inform user community CentOS has released new kernel|Kernel Release Manager|
 | 4        |Build Kernel     | Kernel Release Manager|
 | 5        |Request testers try localinstall of RPMs| Kernel Release Manager|
@@ -14,12 +14,12 @@ In order to mitigate problems when a new kernel becomes available we have develo
 | 7        |Announce RPMs as available| Kernel Release Manager|
 
 # Step 1: Identify when a new kernel is available
-**Assignee:** Current support person (see  [NPToolkitSupport](NPToolkitSupport.md))
+**Assignee:** Current support person (see  [Support Schedule](https://github.com/perfsonar/project/wiki/Support-Schedule))
 
 Currently all package updates go to the mailing list centos-announce@centos.org. The perfSONAR Toolkit support person should monitor this list. All individuals in the support rotation MUST subscribe to this mailing list. You may join this mailing list at http://lists.centos.org/mailman/listinfo/centos-announce.
 
 # Step 2: Request volunteer to act as kernel release manager
-**Assignee:** Current support person (see  [NPToolkitSupport](NPToolkitSupport.md))
+**Assignee:** Current support person (see  [Support Schedule](https://github.com/perfsonar/project/wiki/Support-Schedule))
 
 Once a new kernel is identified as available, the current support person should send a request to perfsonar-developer@internet2.edu asking for a volunteer to build the kernel and lead the remainder of the process. This person will be referred to as the Kernel Release Manager. Once this person has been assigned, they will proceed with the remainder of the steps.
 
@@ -39,7 +39,7 @@ Last night marked the release of a new Red Hat CVE:
 
 <! -- CVE_LINK -->
 
-If you are a NetInstall user, a 'yum update' may give you a new non-web100 kernel and therefore break access to NDT/NPAD. Consult our FAQ for more info: http://www.perfsonar.net/about/faq/#Q25
+A 'yum update' may give you a new non-web100 kernel and therefore break access to NDT/NPAD. Consult our FAQ for more info: http://www.perfsonar.net/about/faq/#Q25
 
 Our read of the CVE does not find any issue of concern specific to the toolkit. Its possible the host may be vulnerable to some types of DoS attacks in some particular cases. If you are in doubt about your kernel, feel free to review the CVE,  upgrade to the latest version, and forgo NDT/NPAD support for the time being.  We are in the process of building and testing a new kernel, and will alert you when we have our web100 patched version available. We'll try to have it ready as soon as possible.
 
