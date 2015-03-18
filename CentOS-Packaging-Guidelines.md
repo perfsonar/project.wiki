@@ -287,7 +287,3 @@ Committed revision 12345.
 ```
 
 When importing third-party source rpms, be sure to commit the original, unmodified source rpm contents, and note the original source location in the commit log.
-
-## Last Updated
-
-$Id$
