@@ -4,7 +4,7 @@
   * Create a branch of trunk
   * Commit the branch
   * Create a new Internet2-repo RPM
-    * Checkout https://svn.internet2.edu/svn/perfSONAR-PS/trunk/Internet2-repo/
+    * Checkout https://github.com/perfsonar/internet2-repo.git
     * Edit the spec file, and bump the release number
     * Edit the etc/Internet2.repo file and change the mirrorlist entry to point to your new branch:
 

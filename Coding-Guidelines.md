@@ -131,7 +131,7 @@ To join the 'perfSONAR Users' mailing list, please visit:
 
   https://mail.internet2.edu/wws/info/perfsonar-user
 
-The perfSONAR-PS git repository is located at:
+The perfSONAR git repository is located at:
 
   http://github.com/perfsonar
 

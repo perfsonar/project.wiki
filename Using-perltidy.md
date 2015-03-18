@@ -15,7 +15,7 @@ mv MODULE.pm.tidy MODULE.pm
 
 ## Sample File
 
-The following is the perltidy file recommended for use in the perfSONAR-PS environment.
+The following is the perltidy file recommended for use in the perfSONAR environment.
 
 ```
 # PBP .perltidyrc file

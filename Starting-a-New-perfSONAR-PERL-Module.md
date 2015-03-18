@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This guide can be used to aid perfSONAR-PS developers in creating packages.  These packages can then be converted into other forms of automated packages (specifically RPMs). The move to the RPM based distribution system will allow easy building of Performance Node related packages (e.g. Live CD, Site Install) as well as serve as an easier distribution and installation mechanism.
+This guide can be used to aid perfSONAR developers in creating packages.  These packages can then be converted into other forms of automated packages (specifically RPMs). The move to the RPM based distribution system will allow easy building of Performance Node related packages (e.g. Live CD, Site Install) as well as serve as an easier distribution and installation mechanism.
 
 The packages provided will be self-contained. This means that the package live in their own directories, and do not install any files (except init scripts) into the _common_ linux directories (e.g. _**/usr/lib**_, _**/usr/bin**_).  Dynamically generated files, including logs and process information, will still exist within the filesystem.  This approach allows users to upgrade services independently without breaking the other services.
 
@@ -12,7 +12,7 @@ Read each section first before proceeding.  These instructions are based on a sk
 
 ### Package Skeleton and Preliminaries
 
-  1. The perfSONAR-PS subversion contains a package _skeleton_ to help all developers get started.  It can be found in
+  1. The perfSONAR subversion contains a package _skeleton_ to help all developers get started.  It can be found in
 ```
 trunk/perfSONAR_PS-Skeleton
 ```
@@ -59,7 +59,7 @@ perl trunk/package_dependencies.pl
 
 ### Choosing File Paths
 
-The file paths in _**all**_ files need to be the standard perfSONAR-PS paths listed below, or if this is a special case, whatever the decided upon paths are.
+The file paths in _**all**_ files need to be the standard perfSONAR paths listed below, or if this is a special case, whatever the decided upon paths are.
 
   * _Package Locations:_ All packages should be installed in _**/opt/perfsonar\_ps/SERVICE\_NAME**_. The service name should be in all lower-case.
   * _Log File Locations:_ All log files should be in _**/var/log/perfsonar/SERVICE\_NAME**_. The service name should be the same as above.
@@ -149,12 +149,12 @@ Autoreq: 0
 ```
 %_topdir   /YOUR/HOME/DIR/rpmbuild
 %_tmppath  /YOUR/HOME/DIR/rpmbuild/tmp
-user: perfSONAR-PS
+user: perfSONAR
 email: perfsonar-developer@internet2.edu
 %_signature    gpg
-%_gpg_name perfSONAR-PS
+%_gpg_name perfSONAR
 ```
-  1. Acquire the perfSONAR-PS singing keys (_**ask a member of the release team for these**_)
+  1. Acquire the perfSONAR singing keys (_**ask a member of the release team for these**_)
     * Import the key _**gpg --import KEYNAME**_
   1. From inside your package, run _**make dist**_
   1. The result of the previous step should be a _**tar.gz**_ package.  Copy this to _**/YOUR/HOME/rpmbuild/SOURCES**_

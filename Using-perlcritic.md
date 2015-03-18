@@ -16,7 +16,7 @@ Run constantly after fixing errors.
 
 ## Sample File
 
-The following is the perlcritic file recommended for use in the perfSONAR-PS environment.
+The following is the perlcritic file recommended for use in the perfSONAR environment.
 
 ```
  #--------------------------------------------------------------

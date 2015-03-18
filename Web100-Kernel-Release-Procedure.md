@@ -1,4 +1,4 @@
-The perfSONAR-PS Toolkit runs a web100 version of the standard CentOS kernel. The perfSONAR-PS team is responsible for patching and building a web100 version of the kernel each time a new kernel gets released. When a new kernel is released by CentOS, all new toolkits created or existing NetInstall users that update, well receive the non-web100 version of the kernel until we release a web100 version. This will break NDT and NPAD until the new kernel is released.
+The perfSONAR Toolkit runs a web100 version of the standard CentOS kernel. The perfSONAR team is responsible for patching and building a web100 version of the kernel each time a new kernel gets released. When a new kernel is released by CentOS, all new toolkits created or existing NetInstall users that update, well receive the non-web100 version of the kernel until we release a web100 version. This will break NDT and NPAD until the new kernel is released.
 
 In order to mitigate problems when a new kernel becomes available we have developed a process for identifying, announcing, and releasing a new kernel. The steps for doing so and the individuals responsible are outlined in this document.
 
@@ -16,7 +16,7 @@ In order to mitigate problems when a new kernel becomes available we have develo
 # Step 1: Identify when a new kernel is available
 **Assignee:** Current support person (see  [NPToolkitSupport](NPToolkitSupport.md))
 
-Currently all package updates go to the mailing list centos-announce@centos.org. The perfSONAR-PS Toolkit support person should monitor this list. All individuals in the support rotation MUST subscribe to this mailing list. You may join this mailing list at http://lists.centos.org/mailman/listinfo/centos-announce.
+Currently all package updates go to the mailing list centos-announce@centos.org. The perfSONAR Toolkit support person should monitor this list. All individuals in the support rotation MUST subscribe to this mailing list. You may join this mailing list at http://lists.centos.org/mailman/listinfo/centos-announce.
 
 # Step 2: Request volunteer to act as kernel release manager
 **Assignee:** Current support person (see  [NPToolkitSupport](NPToolkitSupport.md))
@@ -89,9 +89,9 @@ Once all the above steps are complete and things appear to work, the update shou
 ```
 All,
 
-New web100 kernel packages are now available for netinstall users of the perfSONAR-PS toolkit. You may run 'yum update' to grab the new kernel. You should restart your host after the upgrade completes. Full details on this particular patch can be found in the previous email.
+New web100 kernel packages are now available for netinstall users of the perfSONAR toolkit. You may run 'yum update' to grab the new kernel. You should restart your host after the upgrade completes. Full details on this particular patch can be found in the previous email.
 
-Note this is just a kernel upgrade and the other perfSONAR-PS packages have NOT been updated.  As we often do with incremental kernel updates, we will not be providing a new LiveCD for this particular update. Please let us know if you have any questions or issues.
+Note this is just a kernel upgrade and the other perfSONAR packages have NOT been updated. Please let us know if you have any questions or issues.
 
 Thank you,
 The perfSONAR Team

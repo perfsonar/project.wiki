@@ -23,7 +23,7 @@ Package Version and Release numbering should follow the version and release of t
 
 ### Tagging Packages Using `%{disttag}`
 
-Packages can be tagged with a local identifier to indicate their origin.  In any perfSONAR-PS developed package, this is typically achieved by defining a custom macro `%{disttag}` in the head of the .spec, and then applying it in the _Release_ tag.  Here is an example from [perl-perfSONAR\_PS-Client-API.spec](https://svn.internet2.edu/svn/perfSONAR-PS/branches/pS-Performance_Toolkit-3.2/perfSONAR_PS-Client-API/perl-perfSONAR_PS-Client-API.spec)
+Packages can be tagged with a local identifier to indicate their origin.  In any perfSONAR developed package, this is typically achieved by defining a custom macro `%{disttag}` in the head of the .spec, and then applying it in the _Release_ tag.  Here is an example:
 
 ```
 %define relnum 1
@@ -51,11 +51,7 @@ The high-level steps to producing a source rpm are:
 
 #### Using The Existing `spec` Provided In The Source Repository
 
-For most perfSONAR-PS packages, the spec and source files are stored in subversion (see the documentation on source package repositories for details).  In this case, the spec should already be complete; it is up to the specific package maintainer to properly increment the version/revision numbers, update the changelog, and make any necessary adjustments to the spec as new versions/revisions are released.
-
-#### Using The perfSONAR-PS Package Skeleton
-
-When creating a _new_ perfSONAR-PS package, developers should clone the existing package skeleton following [the instructions in the wiki](http://code.google.com/p/perfsonar-ps/wiki/CreatingPackages#Package_Skeleton_and_Preliminaries).  The skeleton includes a spec that already includes much of the customization needed for an individual software package.
+For most perfSONAR packages, the spec and source files are stored in git.  In this case, the spec should already be complete; it is up to the specific package maintainer to properly increment the version/revision numbers, update the changelog, and make any necessary adjustments to the spec as new versions/revisions are released.
 
 #### Producing A `spec` From Scratch
 
