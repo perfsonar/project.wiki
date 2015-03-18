@@ -15,7 +15,7 @@ To build this kernel, you will need a host with CentOS 6, and the 'rpm-build' pa
     * Unpack the kernel source RPM (eg. `rpm -ivh kernel-2.6.32-279.2.1.el6.src.rpm`) by doing:
       * rpm2cpio kernel-2.6.32-279.2.1.el6.src.rpm | cpio -id
       * This will unpack the kernel source RPM into the same directory you are in
-    * Download web100\_changes.patch from https://perfsonar-ps.googlecode.com/git/Toolkit_Building/software/kernel/web100_changes.patch to the same directory where the kernel sources were unpacked.
+    * Download web100\_changes.patch from https://raw.githubusercontent.com/perfsonar/toolkit-building/master/software/kernel/web100_changes.patch to the same directory where the kernel sources were unpacked.
     * Apply the patch with "patch -i web100\_changes.patch -p1". This will likely leave a few .rej files around. You will need to edit those files, and manually apply the changes.
 
 #### Building The Kernel
@@ -135,7 +135,7 @@ For building custom versions of the LiveCD and LiveUSB, you will need the livecd
 
 ### Building The Toolkit
 
-You can download the kickstarts, images and scripts needed to build the toolkit by doing a git checkout of http://perfsonar-ps.googlecode.com/git/Toolkit_Building/
+You can download the kickstarts, images and scripts needed to build the toolkit by doing a git checkout of http://github.com/perfsonar/toolkit-building
 
 There are 6 directories in this git repository. The ones of importance for customization are `kickstarts`, `images`, and `scripts`. The `kickstarts` directory contains the files used for generating the kickstarts used by the LiveCD and NetInstall setups. The `scripts` directory contains 3 scripts used for building the toolkit, one for the LiveCD, one for the LiveUSB, and one for the NetInstall as well as a script used to deploy the LiveUSB. The `images` directory contains the image displayed when the CD is first booted.
 
@@ -258,12 +258,12 @@ system(@args);
 
 ### I2utils
   * Build a source RPM of I2utils (e.g. I2util-1.1-1.el6.src.rpm)
-    * A copy of the source/spec file is available at http://i2util.perfsonar-ps.googlecode.com/git/
+    * A copy of the source/spec file is available at http://github.com/perfsonar/i2util
   * Run: `i2_mock [I2utils SRPM]` (e.g. `i2_mock I2util-1.1-1.el6.src.rpm`)
 
 ### web100\_userland
   * Build a source RPM of web100\_userland (e.g. web100\_userland-1.8-1.el6.src.rpm)
-    * A copy of the source/spec file is available at http://perfsonar-ps.googlecode.com/git/Toolkit_Building/software/web100-userland/
+    * A copy of the source/spec file is available at https://github.com/perfsonar/toolkit-building/tree/master/software/web100-userland
   * Run: `i2_mock [web100_userland SRPM]` (e.g. `web100_userland-1.8-1.el6.src.rpm`)
 
 ### bwctl
@@ -316,13 +316,13 @@ system(@args);
   * Copy the kernel development RPMS (kernel-devel) into the 'holding' repository
     * Make note of the kernel version number (e.g. 2.6.32-279.2.1.el6.aufs.web100)
   * Build a source RPM of the aufs module (e.g. aufs-kmod-2.2-1.el6.src.rpm)
-    * A copy of the sources/spec file is available at http://perfsonar-ps.googlecode.com/git/Toolkit_Building/software/aufs/
+    * A copy of the sources/spec file is available at https://github.com/perfsonar/toolkit-building/tree/master/software/aufs
   * Run `i2_mock --arch i686 -D "kversion [kernel version number]" [aufs-kmod SRPM]` (e.g. `i2_mock --arch i686 -D "kversion 2.6.32-279.2.1.el6.aufs.web100" aufs-kmod-2.2-1.el6.src.rpm`)
 
 ### aufs utilities
   * Copy the aufs-kmod RPMS into the 'holding' repository
   * Build a source RPM of the aufs utilities (e.g. aufs-util-2.2-1.el6.src.rpm)
-    * A copy of the sources/spec file is available at http://perfsonar-ps.googlecode.com/git/Toolkit_Building/software/aufs/
+    * A copy of the sources/spec file is available at https://github.com/perfsonar/toolkit-building/tree/master/software/aufs
   * Run `i2_mock [aufs-util SRPM]` (e.g. `i2_mock aufs-util-2.2-1.el6.src.rpm`)
 
 ### sk98lin kernel module
