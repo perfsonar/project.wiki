@@ -1,3 +1,5 @@
+![perfSONAR Logo](http://docs.perfsonar.net/_static/perfSONAR-header.gif)
+
 #Welcome to the perfSONAR Developer Wiki!
 
 ##What is perfSONAR?
