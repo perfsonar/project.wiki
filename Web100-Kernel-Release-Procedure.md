@@ -89,7 +89,7 @@ Once all the above steps are complete and things appear to work, the update shou
 ```
 All,
 
-New web100 kernel packages are now available for netinstall users of the perfSONAR toolkit. You may run 'yum update' to grab the new kernel. You should restart your host after the upgrade completes. Full details on this particular patch can be found in the previous email.
+New web100 kernel packages are now available for users of the perfSONAR toolkit. You may run 'yum update' to grab the new kernel. You should restart your host after the upgrade completes. Full details on this particular patch can be found in the previous email.
 
 Note this is just a kernel upgrade and the other perfSONAR packages have NOT been updated. Please let us know if you have any questions or issues.
 
