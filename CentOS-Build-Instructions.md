@@ -29,7 +29,7 @@ To build this kernel, you will need a host with CentOS 6, and the 'rpm-build' pa
       * mock -r epel-6-i386 --resultdir=$HOME/mock-results/epel-6-i386 --arch=i386 --target=noarch --without=debug --without=kabichk --with=firmware kernel\_file.src.rpm
     * If new patches have been added, these commands may error out due to patches that don't apply cleanly. If so, these patches will need modified as appropriate and the command rerun (look [here](#Creating_Kernel_Patches.md))
 
-## Customizing The Toolkit
+## Customizing The Toolkit NetInstall
 
 The pS-Performance Toolkit NetInstall is built using custom CentOS kickstart files. You can read more about kickstart installations [here](http://docs.redhat.com/docs/en-US/Red_Hat_Enterprise_Linux/5/html/Installation_Guide/ch-kickstart2.html). The kickstart file defines the set of software repositories to use, the set of software to install, and a script that performs some system configuration once the software has been installed. Customizing the toolkit will involve changing one or more of those elements in the kickstart files.
 
