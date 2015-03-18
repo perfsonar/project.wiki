@@ -6,7 +6,7 @@
   * Create a new Internet2-repo RPM
     * Checkout https://github.com/perfsonar/internet2-repo.git
     * Edit the spec file, and bump the release number
-    * Edit the etc/Internet2.repo file and change the mirrorlist entry to point to your new branch:
+    * Edit the etc.*dist*/Internet2.repo file and change the mirrorlist entry to point to your new branch:
 
 before:
 ```
@@ -62,7 +62,7 @@ after:
 
 ## Building The New ISOs
 
-  * Run the "build\_livecd.sh" and "build\_netinstall.sh" with the updated kickstart created above
+  * Follow the [NetInstall](https://github.com/perfsonar/project/wiki/CentOS-Build-Instructions#customizing-the-toolkit-netinstall) and [Full DVD](https://github.com/perfsonar/project/wiki/CentOS-Full-DVD-Build-Instructions) instructions with the updated kickstart created above
 
 ## Creating The Final Release
 
