@@ -7,6 +7,12 @@
   * Project Planning
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
   * 3.4.2
+  * GitHub Migration
+    * perfSONAR Organization: https://github.com/perfsonar
+    * New Wiki:  https://github.com/perfsonar/project/wiki
+    * Issue Tracker:  https://github.com/perfsonar/project/issues
+     * All issues added, looking at distributing amongst various repos
+     * Issue dashboard: https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3Aperfsonar
 
 
 ## Notes
