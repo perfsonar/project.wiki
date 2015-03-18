@@ -56,7 +56,7 @@ sub functionName {
 
 ## POD Conventions (File)
 
-To keep the SVN consistent, all perl modules should use the following POD
+To keep the code consistent, all perl modules should use the following POD
 template:
 
 ```
@@ -142,7 +142,7 @@ Bugs, feature requests, and improvements can be directed here:
 
 =head1 VERSION
 
-VERSION info or SVN ID string
+VERSION info or version control ID string
 
 =head1 AUTHOR
 
@@ -469,6 +469,6 @@ conflicts.
 Write tests at the same time as your modules are written. Automate tests
 generation if possible.
 
-## Git Guidelines
+## Git Branching Guidelines
 
 Branches should be created for development efforts that could take multiple days, may be disruptive, or if the submission needs be reviewed by others. Small fixes can be done directly in trunk, but should be well tested before being checked in. Q/A should take place when moving code from trunk to a release branch.
