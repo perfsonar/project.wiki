@@ -2,7 +2,7 @@
 
 ## Introduction
 
-A recent examination of all perl code in the perfSONAR-PS code base has turned
+A recent examination of all perl code in the perfSONAR code base has turned
 up many different programming styles in use.  This is a common problem in
 OSS projects involving developers of many different backgrounds and skill sets.
 We are aiming to establish several guidelines to make the code uniform, reliable
@@ -131,14 +131,14 @@ To join the 'perfSONAR Users' mailing list, please visit:
 
   https://mail.internet2.edu/wws/info/perfsonar-user
 
-The perfSONAR-PS subversion repository is located at:
+The perfSONAR-PS git repository is located at:
 
-  http://perfsonar-ps.googlecode.com/git/
+  http://github.com/perfsonar
 
 Questions and comments can be directed to the author, or the mailing list.
 Bugs, feature requests, and improvements can be directed here:
 
-  http://code.google.com/p/perfsonar-ps/issues/list
+  http://github.com/perfsonar/project/issues
 
 =head1 VERSION
 
@@ -467,8 +467,8 @@ conflicts.
 ## Perl Tests
 
 Write tests at the same time as your modules are written. Automate tests
-generation if possible.  See also [ReleaseManagement#Testing](ReleaseManagement#Testing.md).
+generation if possible.
 
-## SVN Guidelines
+## Git Guidelines
 
 Branches should be created for development efforts that could take multiple days, may be disruptive, or if the submission needs be reviewed by others. Small fixes can be done directly in trunk, but should be well tested before being checked in. Q/A should take place when moving code from trunk to a release branch.
