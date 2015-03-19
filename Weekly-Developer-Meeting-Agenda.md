@@ -1,4 +1,4 @@
-# March 19, 2015 Conference Call **3:00PM UTC/GMT**/11:00AM EDT/8:00AM PDT/**4:00PM CET**
+# March 26, 2015 Conference Call **3:00PM UTC/GMT**/11:00AM EDT/8:00AM PDT/**4:00PM CET**
 
   * Attendees: 
   * Apologies: 
@@ -6,16 +6,10 @@
 ## Agenda Topics
   * Project Planning
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
-  * OpenSSL bug
   * 3.4.2
    * Issues: https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3Aperfsonar+milestone%3A3.4.2
    * Dashboard: http://maddash.aglt2.org/maddash-webui/index.cgi?dashboard=perfSONAR%20Testbed
-  * GitHub Migration
-    * perfSONAR Organization: https://github.com/perfsonar
-    * New Wiki:  https://github.com/perfsonar/project/wiki
-    * Issues:  https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3Aperfsonar
-     * Project-wide tracker: https://github.com/perfsonar/project/issues
-
+  * BWCTL authentication
 
 ## Notes
 
