@@ -18,45 +18,45 @@
 
 ## Notes
  * Project Planning
-  * Central Management
-   * Pushed back dates a few days. 
-   * Michael has puppet testbed mostly-up
-   * andy had topush back MA testing because he had other studd
-  * Autoconfig 
-   * Finished LS reg tasks
-   * One task remaining and hope to have done Tuesday
-  * Bwctl
-   * Tracking down odd bug with logging slowing tests. 
-  * Debian
-   * Github working, not much else to report. Things on track.
-  * LS Scalability
-   * on track according to sheet
-  * Build/Test system
-   * on track
-   * more hosts added to mesh
-   * working on repo layout
-  * New GUI
-   * on track
-   * Working with usability expert, developing user stories
-   * Working on getting NTP into esmond
-  * PS UI
-   * 1.4.1 rc out today
-   * Hopefully have final tomorrow
-  * $100 Hardware tests
-   * Testing hardware, getting 1GB on a few  
-  * Bundling
-   * No updates, on track
+   * Central Management
+     * Pushed back dates a few days. 
+     * Michael has puppet testbed mostly-up
+     * andy had topush back MA testing because he had other studd
+   * Autoconfig 
+     * Finished LS reg tasks
+     * One task remaining and hope to have done Tuesday
+   * Bwctl
+     * Tracking down odd bug with logging slowing tests. 
+   * Debian
+     * Github working, not much else to report. Things on track.
+   * LS Scalability
+     * on track according to sheet
+   * Build/Test system
+     * on track
+     * more hosts added to mesh
+     * working on repo layout
+   * New GUI
+     * on track
+     * Working with usability expert, developing user stories
+     * Working on getting NTP into esmond
+   * PS UI
+     * 1.4.1 rc out today
+     * Hopefully have final tomorrow
+   * $100 Hardware tests
+     * Testing hardware, getting 1GB on a few  
+   * Bundling
+     * No updates, on track
  * OpenSSL bug
-  * Initial assessment is that we shouldn't be affected by High stuff
-  * Will re-convene at the end of the day. Hopefully redhat has announcement by then. Aaron will make sure something gets sent out (Brian and Andy in all day meeting)
+   * Initial assessment is that we shouldn't be affected by High stuff
+   * Will re-convene at the end of the day. Hopefully redhat has announcement by then. Aaron will make sure something gets sent out (Brian and Andy in all day meeting)
  * 3.4.2
-  * Will add issues to:
-   * Write FAQ on cassandra settings for below spec hosts
-   * Add memory of host to index.cgi JSON 
-   * Add warning to toolkit spec if below memory spec to toolkit page.
-  * Once the above is done we will see how the testbed does.
+   * Will add issues to:
+     * Write FAQ on cassandra settings for below spec hosts
+     * Add memory of host to index.cgi JSON 
+     * Add warning to toolkit spec if below memory spec to toolkit page.
+   * Once the above is done we will see how the testbed does.
  * GitHub
-  * Group agreed that tomorrow is flag day. We should start updating links and add messages to google code page.
+   * Group agreed that tomorrow is flag day. We should start updating links and add messages to google code page.
 
 # March 12, 2015 Conference Call **3:00PM UTC/GMT**/11:00AM EDT/8:00AM PDT/**4:00PM CET**
 
