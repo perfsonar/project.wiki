@@ -1,6 +1,6 @@
 # March 19, 2015 Conference Call **3:00PM UTC/GMT**/11:00AM EDT/8:00AM PDT/**4:00PM CET**
 
-  * Attendees: Andy, Shawn, Aaron, Luke, Michael, Dan and Antoine
+  * Attendees: Andy, Shawn, Aaron, Luke, Michael, Dan, Antoine, Brian 
   * Apologies: 
 
 ## Agenda Topics
