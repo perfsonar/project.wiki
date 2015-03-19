@@ -1,3 +1,63 @@
+# March 19, 2015 Conference Call **3:00PM UTC/GMT**/11:00AM EDT/8:00AM PDT/**4:00PM CET**
+
+  * Attendees: Andy, Shawn, Aaron, Luke, Michael, Dan and Antoine
+  * Apologies: 
+
+## Agenda Topics
+  * Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * OpenSSL bug
+  * 3.4.2
+   * Issues: https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3Aperfsonar+milestone%3A3.4.2
+   * Dashboard: http://maddash.aglt2.org/maddash-webui/index.cgi?dashboard=perfSONAR%20Testbed
+  * GitHub Migration
+    * perfSONAR Organization: https://github.com/perfsonar
+    * New Wiki:  https://github.com/perfsonar/project/wiki
+    * Issues:  https://github.com/issues?q=is%3Aopen+is%3Aissue+user%3Aperfsonar
+     * Project-wide tracker: https://github.com/perfsonar/project/issues
+
+## Notes
+ * Project Planning
+  * Central Management
+   * Pushed back dates a few days. 
+   * Michael has puppet testbed mostly-up
+   * andy had topush back MA testing because he had other studd
+  * Autoconfig 
+   * Finished LS reg tasks
+   * One task remaining and hope to have done Tuesday
+  * Bwctl
+   * Tracking down odd bug with logging slowing tests. 
+  * Debian
+   * Github working, not much else to report. Things on track.
+  * LS Scalability
+   * on track according to sheet
+  * Build/Test system
+   * on track
+   * more hosts added to mesh
+   * working on repo layout
+  * New GUI
+   * on track
+   * Working with usability expert, developing user stories
+   * Working on getting NTP into esmond
+  * PS UI
+   * 1.4.1 rc out today
+   * Hopefully have final tomorrow
+  * $100 Hardware tests
+   * Testing hardware, getting 1GB on a few  
+  * Bundling
+   * No updates, on track
+ * OpenSSL bug
+  * Initial assessment is that we shouldn't be affected by High stuff
+  * Will re-convene at the end of the day. Hopefully redhat has announcement by then. Aaron will make sure something gets sent out (Brian and Andy in all day meeting)
+ * 3.4.2
+  * Will add issues to:
+   * Write FAQ on cassandra settings for below spec hosts
+   * Add memory of host to index.cgi JSON 
+   * Add warning to toolkit spec if below memory spec to toolkit page.
+  * Once the above is done we will see how the testbed does.
+ * GitHub
+  * Group agreed that tomorrow is flag day. We should start updating links and add messages to google code page.
+
 # March 12, 2015 Conference Call **3:00PM UTC/GMT**/11:00AM EDT/8:00AM PDT/**4:00PM CET**
 
   * Attendees: Andy, Eric, Brian, Dan, Michael, Ivana, Sowmya, Valentin, Luke, John H., Palo, Antoine, Shawn , Scott Chevalier, Soraya, Aaron, Szymon
