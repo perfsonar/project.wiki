@@ -27,5 +27,6 @@
 * [Build Instructions](https://github.com/perfsonar/project/wiki/Debian-Build-Instructions)
 
 ##Release Management
+* [Using the Issue Tracker](https://github.com/perfsonar/project/wiki/Using-the-Issue-Tracker)
 * [Toolkit Testing Checklist](https://github.com/perfsonar/project/wiki/Toolkit-Testing-Checklist)
 * [Web100 Kernel Release Procedure](https://github.com/perfsonar/project/wiki/Web100-Kernel-Release-Procedure)
