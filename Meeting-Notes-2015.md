@@ -1,3 +1,61 @@
+# March 26, 2015 Conference Call **3:00PM UTC/GMT**/11:00AM EDT/8:00AM PDT/**4:00PM CET**
+
+  * Attendees: Andy, Hakan, Aaron, Brian, Sowmya, Soraya, John H., Dan
+  * Apologies: Jason (no updates), Antoine
+
+## Agenda Topics
+  * Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * 3.4.2 postgame report
+  * BWCTL authentication
+  * ESCC feedback
+  * Testbed
+     
+## Notes
+  * Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+    * Central Management
+     * Puppet on-track
+     * MA test starts next week (pushed back a couple days)
+     * Overall on-track
+    * Auto-config
+     * Alpha RPM out
+     * Working on legacy support, having some fun for NTP
+     * Next step is to test new server with old client on testbed
+     * Overall on-track
+    * LS Scalability
+     * Fixed bug with IPv6
+     * New RPM built
+     * Overall on-track
+    * Jenkins
+     * Moved stuff to GitHub
+     * Overall on-track
+    * New GUI
+     * Sent out wire diagram
+     * Overall on-track
+    * psUI
+     * Rade not on, overall on-track
+    * $100 Nodes
+     * testing going well, on-track
+  * 3.4.2 postgame report
+    * Small MeshConfig bug if you had old options in your file, Aaron already fixed
+    * Andy will likely upload new RPM of esmond with fix for standalone esmond (does not affect Toolkits)
+  * BWCTL authentication
+    * Move to next week
+  * ESCC feedback
+    * Suggestions
+     * Temporary install
+     * OSX image for BWCTL
+     * Cloud to Cloud testing
+       * Things like AWS use NATs, this complicates things
+       * BWCTL needs to do conversion internally on server
+       * BWCTL clients needs option to know its external address as well
+       * OWAMP might be harder
+       * NDT WebSockets update
+         * Google dev has patch, can get 1Gbps in one direction, 6-7Gbps in another. This is dues to websockets details
+  * Testbed
+    * Lots of orange, Dan noted Debian host's CPU is getting blasted. Andy has not looked at ESnet hosts in awhile.
+  
 # March 19, 2015 Conference Call **3:00PM UTC/GMT**/11:00AM EDT/8:00AM PDT/**4:00PM CET**
 
   * Attendees: Andy, Shawn, Aaron, Luke, Michael, Dan, Antoine, Brian 
