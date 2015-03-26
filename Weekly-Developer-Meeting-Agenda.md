@@ -1,14 +1,12 @@
-# March 26, 2015 Conference Call **3:00PM UTC/GMT**/11:00AM EDT/8:00AM PDT/**4:00PM CET**
+# April 2, 2015 Conference Call **3:00PM UTC/GMT**/11:00AM EDT/8:00AM PDT/**5:00PM CET**
 
   * Attendees: 
-  * Apologies: Jason (no updates), Antoine
+  * Apologies: 
 
 ## Agenda Topics
   * Project Planning
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
-  * 3.4.2 postgame report
   * BWCTL authentication
-  * ESCC feedback
 
 ## Notes
 
