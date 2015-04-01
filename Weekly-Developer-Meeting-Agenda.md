@@ -6,6 +6,9 @@
 ## Agenda Topics
   * Project Planning
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * Releasing Debian tools early
+  * Registering "Node Type" in LS
+    * https://docs.google.com/document/d/11TbdbeDu5CJnor1ZZXF3boaGeBB0Jj0NRnbNvw2ZZ3Q/edit?usp=sharing
   * BWCTL authentication
 
 ## Notes
