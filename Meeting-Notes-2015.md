@@ -1,3 +1,70 @@
+# April 2, 2015 Training Conference Call 12:00PM EDT/9:00AM PDT/6:00PM CEST
+
+  * Attendees: Jason, Scott, Trupti, Ben, Brian
+  * Apologies: Eric, John
+
+## Agenda Topics
+
+	- Review upcoming events
+		- SPAN (Clemson CC-NIE Event)
+		- TNC 
+		- OIN Kansas City
+		- perfSONAR Deep Dive (Santa Cruz)
+	- New Events?
+	- Web things?
+	- AOB
+
+## Notes
+
+	- Review upcoming events
+		- SPAN (Clemson CC-NIE Event)
+
+Jason & Matt Z attending.  Mostly k-12 and smaller universities.  Will be using basic level things. 
+
+Will update materials website when done
+
+		- TNC 
+
+Goal is for 3hrs of training (not clear if this means 3hrs for all of edupert, or just 3hrs for perfSONAR topics - Trupti and Brian will figure this out)
+
+Simulated network that SWITCH can run (mininet, shows problems, how tools work)
+
+	Share the VMs after?  Could.  
+
+Hands on mostly (bwctl, udpmon)
+
+SDF meeting was held in March in Berlin - Roland presented there.  One thought that came up after this meeting was that ‘demos and training’ are valuable.  No budget for this yet - but could advertise the TNC event as being one of these - if Kurt agrees.  Trupti/Brian can follow up on that.  
+
+	‘cap’ of the event though - want to be sure that not too many people are around, makes it harder to help in the hands on case
+
+		- OIN Kansas City
+
+Standard OIN event - shorter though.  Jason will be there, unclear who from Internet2.  Scott may attend as well.  May 27 and 28
+
+		- perfSONAR Deep Dive (Santa Cruz)
+
+Still not well planned - Jason getting details.  Somewhere around June 16th for 2.5 days.  Goals are to get perfSONAR working and debug real problems
+
+Jason/Matt/Scott likely attendees
+
+	- New Events?
+
+European Commission review of GEANT (june timeframe in brussels).  Could be a place to do a demo.  
+
+ILight regional meeting.  Jason may give a talk (not a training)
+
+	- Web things?
+
+Updated the snapshot
+
+	old ones will be deleted to prevent confusion
+
+	should add PDFs
+
+should remove old training events after a year
+
+CC stuff is posted - since jason didn’t hear anyone say ‘don’t do that'
+
 # April 2, 2015 Conference Call **3:00PM UTC/GMT**/11:00AM EDT/8:00AM PDT/**5:00PM CEST**
 
   * Attendees: Roland, John H., Dan, Michael, Rade, Brian, Aaron, Antoine, Valentin, Sowmya, Soraya
