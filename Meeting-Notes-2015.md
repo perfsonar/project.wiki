@@ -1,3 +1,53 @@
+# April 2, 2015 Conference Call **3:00PM UTC/GMT**/11:00AM EDT/8:00AM PDT/**5:00PM CEST**
+
+  * Attendees: Roland, John H., Dan, Michael, Rade, Brian, Aaron, Antoine, Valentin, Sowmya, Soraya
+  * Apologies: Jason (no updates)
+
+## Agenda Topics
+  * Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * Releasing Debian tools early
+  * Registering "Node Type" in LS
+    * https://docs.google.com/document/d/11TbdbeDu5CJnor1ZZXF3boaGeBB0Jj0NRnbNvw2ZZ3Q/edit?usp=sharing
+  * BWCTL authentication
+
+## Notes
+
+  * Project Planning
+    * Central Management
+      * Pushed back a week
+    * Node Autoconfig
+      * Task complete
+      * Docs will be written as part of Central management task
+    * BWCTL 
+      * Ready for testing with regular_testing
+      * Will deploy on testbed
+    * Debian port
+      * Setting up repo
+      * Anotoine will write draft release management doc
+    * sLS Scalability
+      * Writing docs currently 
+    * Build system
+      * Test mesh looking better
+      * will configure to use sLS
+      * On track
+    * New GUI
+      * Some mock-ups later this week
+    * pSUI
+      * Testing 1.5, hopefully will have out in next week
+      * will send access instructions to testing instance
+    * $100 nodes
+      * On track
+      * IU group really interested in deploying this
+  * Releasing Debian tools early
+    * Covered in Antoine's update mostly
+    * Need to discuss if ready to answer questions
+  * Registering "Node Type" in LS
+    * https://docs.google.com/document/d/11TbdbeDu5CJnor1ZZXF3boaGeBB0Jj0NRnbNvw2ZZ3Q/edit?usp=sharing
+    * Brian will update document with comments
+  * BWCTL authentication
+    * Antoine will send mail. Ran out of time.
+
 # March 26, 2015 Conference Call **3:00PM UTC/GMT**/11:00AM EDT/8:00AM PDT/**4:00PM CET**
 
   * Attendees: Andy, Hakan, Aaron, Brian, Sowmya, Soraya, John H., Dan
