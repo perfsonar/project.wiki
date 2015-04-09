@@ -1,3 +1,37 @@
+# April 9, 2015 Conference Call **3:00PM UTC/GMT**/11:00AM EDT/8:00AM PDT/**5:00PM CEST**
+
+  * Attendees: Andy, Brian, Aaron, Roland, Ivan, Sowmya
+  * Apologies: Jason (no updates), Rade (ironing out psUI for 1.5.0 release), Antoine, Eric, John H., Dan, Michael, Luke
+
+## Agenda Topics
+  * Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * Registering "Node Type" follow-up
+    * https://docs.google.com/document/d/11TbdbeDu5CJnor1ZZXF3boaGeBB0Jj0NRnbNvw2ZZ3Q/edit?usp=sharing
+  * BWCTL authentication
+
+## Notes
+  * Project Planning
+    * Central Management
+      * Andy updated date to reflect paternity leave
+    * BWCTL
+      * Fixed a bunch of issues on testbed with timing
+    * Debian port
+      * Adding external dependencies to minor packages
+    * LS Scalability
+      * LS 2.0 out. I2 updated, GEANT in progress
+    * Build/Test system
+      * Waiting on Jeff Hagley from I2 to setup host
+      * GEANT box behind a firewall. Request made to move out of security zone
+      * Looking at nagios plugins for various things
+      * Talking about adding interface errors on local interface. Ivan adding issue.
+    * PS UI
+      * Discussion on what to display as service name. Andy suggested hostname. 
+    * RPM Bundles
+      * Bundles almost ready for testing
+  * Registering "Node Type" follow-up
+    * Next step is to firm up fields. Small group will do that in a few weeks when Andy is back from paternity leave. 
+
 # April 2, 2015 Training Conference Call 12:00PM EDT/9:00AM PDT/6:00PM CEST
 
   * Attendees: Jason, Scott, Trupti, Ben, Brian
