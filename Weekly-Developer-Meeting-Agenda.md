@@ -1,13 +1,11 @@
-# April 9, 2015 Conference Call **3:00PM UTC/GMT**/11:00AM EDT/8:00AM PDT/**5:00PM CEST**
+# April 16, 2015 Conference Call **3:00PM UTC/GMT**/11:00AM EDT/8:00AM PDT/**5:00PM CEST**
 
   * Attendees: 
-  * Apologies: Jason (no updates), Rade (ironing out psUI for 1.5.0 release)
+  * Apologies: Andy (paternity leave)
 
 ## Agenda Topics
   * Project Planning
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
-  * Registering "Node Type" follow-up
-    * https://docs.google.com/document/d/11TbdbeDu5CJnor1ZZXF3boaGeBB0Jj0NRnbNvw2ZZ3Q/edit?usp=sharing
   * BWCTL authentication
 
 ## Notes
