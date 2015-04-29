@@ -211,6 +211,6 @@ system(@args);
   * Run: `i2_mock [perl-dbxml SRPM]` (e.g. `i2_mock perl-dbxml-2.5.16-1.el6.src.rpm`)
 
 ### kernel
-  * Build a source RPM of the kernel. This will involve steps described [above](#Kernel.md). (e.g. kernel-2.6.32-279.2.1.el6.aufs.web100.src.rpm)
-  * Run `i2_mock --arch i686 --without debug --without kabichk [kernel SRPM]` (e.g. `i2_mock --arch i686 --without debug --without kabichk kernel-2.6.32-279.2.1.el6.aufs.web100.src.rpm`)
+  * Build a source RPM of the kernel. This will involve steps described [above](#Kernel.md). (e.g. kernel-2.6.32-279.2.1.el6.web100.src.rpm)
+  * Run `i2_mock --arch i686 --without debug --without kabichk [kernel SRPM]` (e.g. `i2_mock --arch i686 --without debug --without kabichk kernel-2.6.32-279.2.1.el6.web100.src.rpm`)
     * NOTE: make sure you have at least 5 GB of available disk space for building the set of kernels
