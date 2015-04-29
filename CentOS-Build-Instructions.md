@@ -214,23 +214,3 @@ system(@args);
   * Build a source RPM of the kernel. This will involve steps described [above](#Kernel.md). (e.g. kernel-2.6.32-279.2.1.el6.aufs.web100.src.rpm)
   * Run `i2_mock --arch i686 --without debug --without kabichk [kernel SRPM]` (e.g. `i2_mock --arch i686 --without debug --without kabichk kernel-2.6.32-279.2.1.el6.aufs.web100.src.rpm`)
     * NOTE: make sure you have at least 5 GB of available disk space for building the set of kernels
-
-### aufs kernel module
-  * Copy the kernel development RPMS (kernel-devel) into the 'holding' repository
-    * Make note of the kernel version number (e.g. 2.6.32-279.2.1.el6.aufs.web100)
-  * Build a source RPM of the aufs module (e.g. aufs-kmod-2.2-1.el6.src.rpm)
-    * A copy of the sources/spec file is available at https://github.com/perfsonar/toolkit-building/tree/master/software/aufs
-  * Run `i2_mock --arch i686 -D "kversion [kernel version number]" [aufs-kmod SRPM]` (e.g. `i2_mock --arch i686 -D "kversion 2.6.32-279.2.1.el6.aufs.web100" aufs-kmod-2.2-1.el6.src.rpm`)
-
-### aufs utilities
-  * Copy the aufs-kmod RPMS into the 'holding' repository
-  * Build a source RPM of the aufs utilities (e.g. aufs-util-2.2-1.el6.src.rpm)
-    * A copy of the sources/spec file is available at https://github.com/perfsonar/toolkit-building/tree/master/software/aufs
-  * Run `i2_mock [aufs-util SRPM]` (e.g. `i2_mock aufs-util-2.2-1.el6.src.rpm`)
-
-### sk98lin kernel module
-  * Copy the kernel development RPMS (kernel-devel) into the 'holding' repository
-    * Make note of the kernel version number (e.g. 2.6.32-279.2.1.el6.aufs.web100)
-  * Build a source RPM of the sk98lin module (e.g. sk98lin-kmod-10.92.1.3-1.el6.src.rpm)
-    * A copy of the sources/spec file is available at http://anonsvn.internet2.edu/svn/nptoolkit/trunk/software/sk98lin/
-  * Run `i2_mock --arch i686 -D "kversion [kernel version number]" [sk98lin-kmod SRPM]` (e.g. `i2_mock --arch i686 -D "kversion 2.6.32-279.2.1.el6.aufs.web100" sk98lin-kmod-10.92.1.3-1.el6.src.rpm`)
