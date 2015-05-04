@@ -5,7 +5,6 @@ There will be two primary support people at all times, on a .5 month rotation. C
 
 The current rotation includes:
 
-  * Aaron Brown
   * Jason Zurawski (Currently Supportis Emeritus)
   * Andy Lake
   * Sowmya Balasubramanian
@@ -15,7 +14,6 @@ The current rotation includes:
   * Ivan Garnizov
   * Rade Martinovic
   * Szymon Trocha
-  * Roland Karch
   * Antoine Delvaux
   * John Hicks
 
@@ -33,8 +31,8 @@ The current rotation includes:
   * May 1-15, 2014: _NA_: Aaron, _EU_:  Roland
   * May 16-31, 2014: _NA_: Sowmya, _EU_: Szymon
   * June 1-14, 2014: _NA_: Andy, _EU_: Antoine
-  * June 15-30, 2014: _NA_: Michael, _EU_: Ivan
+  * June 15-30, 2014: _NA_: Michael, _EU_:
   * July 1-15, 2014: _NA_: Dan, _EU_: Rade
-  * July 16-31, 2014: _NA_: Brian, _EU_: Roland
-  * August 1-15, 2014: _NA_: Aaron, _EU_: Szymon
-  * August 16-31, 2014: _NA_: Sowmya, _EU_:  Antoine
+  * July 16-31, 2014: _NA_: Brian, _EU_: Szymon
+  * August 1-15, 2014: _NA_: Sowmya, _EU_: Antoine
+  * August 16-31, 2014: _NA_: Andy, _EU_: Ivan
