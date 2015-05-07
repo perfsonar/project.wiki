@@ -9,9 +9,6 @@
 
 ## Notes
 
-  * No meeting next week due to Global Summit
-  * May 4th target for debian release, not at global summit. Maybe could talk on Tues about where things stand.
-
 ## Where
 Please click this URL to start or join. https://ESNet.zoom.us/j/222169727
 
