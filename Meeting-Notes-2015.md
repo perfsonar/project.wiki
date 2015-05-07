@@ -1,3 +1,35 @@
+# May 7, 2015 Conference Call **3:00PM UTC/GMT**/11:00AM EDT/8:00AM PDT/**5:00PM CEST**
+
+  * Attendees: Andy, Brian, Dan, Michael, Antoine, Aaron, Soraya, Ivan, Shawn, Scott C., Hakan
+  * Apologies: Szymon, Jason (nothing to report)
+
+## Agenda Topics
+  * Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * Debian repository
+  
+## Notes
+ * Central Management
+   * Moved date out to 6/1
+ * BWCTL
+   * No update
+ * Debian
+   * Finishing up that work
+ * LS Scalability
+   * On track
+ * Build/Test System
+   * Hardware is in, things racked 
+   * Ivan working on nagios plug-ins
+ * GUI
+   * Lots done, starting on regular testing
+   * May pull-in Sowmya to help
+ * PS UI
+   * No update
+   * $100 nodes 
+ * Debian
+   * Decided Jenkins will not sign Debian packages, leave that as manual
+   * Action: Aaron will work with I2 to setup a reverse proxy to Debian and RPM repository at downloads.perfsonar.net
+
 # April 23, 2015 Conference Call **3:00PM UTC/GMT**/11:00AM EDT/8:00AM PDT/**5:00PM CEST**
 
   * Attendees: 
