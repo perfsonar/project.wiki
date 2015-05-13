@@ -45,6 +45,11 @@ until either side finishes. If one side ended in failure, it should cancel the
 test on the other side, but can let the other side finish up on its own. As
 each server finishes, the client retrieves the results from that server.
 
+### Message Sequence
+
+[[BWCTLNewProtocol/message_sequence.png]]
+
+
 ### Server Status
 
 | Endpoint | /bwctl/status |
