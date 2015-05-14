@@ -9,29 +9,29 @@
 
 ## Notes
   * Project Planning
-   * Central management
-    * Michael gathered more requirements for puppet module, starting to implement
-    * Andy starting on docs, finished performance testing
-   * BWCTL
-    * Aaron doing deep dive with Dan and Andy tomorrow on code
-   * Debian port
-    * On track
-   * LS Scalability
-    * On track
-   * Build/test system
-    * Dan and Ivan out today, no update
-   * New GUI
-    * Sowmya coming on to help
-   * PS UI
-    * Working on some logging errors
-   * $100 nodes
-    * Have ordered 10 systems, working on getting them going
-   * perfSONAR Bundles
-    * On track
+    * Central management
+      * Michael gathered more requirements for puppet module, starting to implement
+      * Andy starting on docs, finished performance testing
+    * BWCTL
+      * Aaron doing deep dive with Dan and Andy tomorrow on code
+    * Debian port
+      * On track
+    * LS Scalability
+      * On track
+    * Build/test system
+      * Dan and Ivan out today, no update
+    * New GUI
+      * Sowmya coming on to help
+    * PS UI
+      * Working on some logging errors
+    * $100 nodes
+      * Have ordered 10 systems, working on getting them going
+    * perfSONAR Bundles
+      * On track
   * 3.5 RC scheduling
-   * Action: Andy (and Dan once Andy bugs him) are going to take a look at the issue tracker to see what's sittinga round for 3.5
-   * Action: Andy, Eric, Dan and Aaron will try to update BWCTL timeline at their BWCTL transition meeting
-   * Action: Given scheduling items above and current smartsheet, will set hard target for 3.5 RC by next Thursday's meeting for discussion
+    * Action: Andy (and Dan once Andy bugs him) are going to take a look at the issue tracker to see what's sittinga round for 3.5
+    * Action: Andy, Eric, Dan and Aaron will try to update BWCTL timeline at their BWCTL transition meeting
+    * Action: Given scheduling items above and current smartsheet, will set hard target for 3.5 RC by next Thursday's meeting for discussion
    
 # May 7, 2015 Conference Call **3:00PM UTC/GMT**/11:00AM EDT/8:00AM PDT/**5:00PM CEST**
 
