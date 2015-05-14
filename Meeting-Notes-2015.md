@@ -1,3 +1,168 @@
+# May 14, 2015 Training Conference Call **4:00PM UTC/GMT**/12:00AM EDT/9:00AM PDT/**6:00PM CEST**
+
+  * Attendees: Jason,Scott,John,Ben,Eric
+  * Apologies: Trupti,Brian
+
+## Agenda Topics
+
+Materials Updates
+Upcoming Events Discussion
+    OIN in kansas city [jason] (May 27/28)
+    pS DeepDive in nor-cal [jason, matt, scott] (June 16/17/18)
+    TNC [brian, trupti] (June 15-19)
+    PSU CI Day [jason] (July 22/23)
+    RMACC [jason] - Aug 11/12/13
+    OIN in Clemson (week of August 24th)
+    Deep dive for SOX (Sept 22/24)?
+    Quit/ESCC/CC-NIE Tutorials (week of Sept 28th) - is this worth while?
+    Tech X?  (Oct 4) - is this worthwhile?
+    OIN St. Louis (week of Oct 19)
+    OIN Texas (Dec 8/9/10)
+AOB
+
+## Notes
+
+    Pre-meeting discussion on perfSONAR for little nodes.  IU has a
+hardware rec now - finding that CentOS 6 doesn't have support for
+something that operates the USB port on this node (big problem)
+
+        use of a different OS?  Ubuntu derivitive?  CentOS 7?
+
+        Jason notes Scott should send somethign to dev list - since he
+has no idea.  
+    
+    Materials Updates
+    
+        calendar has been updated with things below
+
+        freshened some of the materials with new graphs
+
+        snapshot is still stuck at march - should be this way till we
+get past next oin
+
+        archive up to date.  wlll start to remove things that are 6+
+months old.  
+
+    Upcoming Events Discussion
+
+        OIN in kansas city [jason] (May 27/28)
+
+            ready to go from a planning standpoint.      
+
+        pS DeepDive in nor-cal [jason, matt, scott] (June 16/17/18)
+    
+            all logistics are ready on the UCSC side
+
+            still getting the invitations out to the correct audience
+
+            John notes he will be attending.  Jason asked him to work
+w/ Matt on logistics, etc.  
+
+        TNC [brian, trupti] (June 15-19)
+
+            no update - but Brian and Trupti are planning.  
+
+        PSU CI Day [jason] (July 22/23)
+
+            not well planned yet.  KINBER/PSU thing.  Will not be a
+full perfSONAR event by any means - most likely portions of a day
+
+            Save the date for now - Jason may do alone
+
+        RMACC [jason] - Aug 11/12/13
+
+            FRGP is planning most of this - and will use our
+materials.  Jason may go for just one day, and not present much
+
+        OIN in Clemson (week of August 24th)
+
+            nothing set yet - working w/ Kate Mace
+
+        Deep dive for SOX [eric, jason] (Sept 22/24)?
+
+            still early days.  
+
+            Dates are not firm - but should be those listed above
+
+            Eric wants to be involved in planning. Jason notes that
+will not start for a while
+
+            how will logistics work?
+
+                Jason notes prior deep dives have had logistics
+organized by the site - wants to keep it this way going forward too
+
+                    Why -> less stress on our group.  We show up and
+do materials.  Locals (e.g. a region, a campus) handle the reg page,
+catering, local details and pay for things (keep it free).  Do not
+want these to turn into a larger conference, its targeted training
+
+                Will talk with SOX about how comfortable they are with
+those things.  
+
+        Quit/ESCC/CC-NIE Tutorials (week of Sept 28th) - is this worth
+while?
+
+            not well planned yet - unlikely that a tutorial makes
+sense for this audience
+
+        tech X?  (Oct 4) - is this worthwhile?
+
+            Questions about the audience - is it the people who 'need'
+to hear about perfSONAR?
+
+                last year's tech x - very high level with few
+engineers.  Would argue a tutorial doesn't make sense for that crowd
+
+                changes for this year - trying to get engineers back. 
+This being said - would it be 'sr.' engineers that have seen perfSONAR
+talks 100 times before, or Junior engineers that would benefit from
+the experience?
+
+                    cost of reg plays into this - last time it was
+$700+.  If its that expensive, a site isn't sending multiple people on
+travel, and odds are they aren't sending the junior person.  Cost of
+tutorial would be 'free' (e.g. no additional reg cost) - but attendees
+still need to reg for conference
+
+            Other factors that make this a challenging thing to do:
+
+                Its on a weekend day - not desirable for presenters or
+attendees
+
+                its a long week already - sun - thurs
+
+                Is the mixture of a social conference + tech talks +
+training relevant?  Training is better done when you show up just for
+training.  Will you absorb lessons when you have to contend with other
+use cases?
+
+
+            Actions:
+
+                Eric will find out more about the cost, and expected
+audience
+
+                IF there is still push from above to put on a tutorial
+- would recommend a 1/2 day instead of full (since it would be a pilot
+if this would work).  Easier to plan, easier to deliver
+
+                Submissions are due May 21st - only one week.  Go to
+email on this.  
+
+        OIN St. Louis (week of Oct 19)
+
+            Not well planned yet
+
+        OIN Texas (Dec 8/9/10)
+
+            Not well planned yet
+
+    AOB
+
+        Next meeting May 28th - could cancel since its challenging for
+Jason, Scott, and Eric.  Will make a call as it gets closer
+
 # May 14, 2015 Conference Call **3:00PM UTC/GMT**/11:00AM EDT/8:00AM PDT/**5:00PM CEST**
 
   * Attendees: Andy, Michael, Soraya, Rade, Shawn, Aaron, Sowmya, Antoine, Eric, Valentin
