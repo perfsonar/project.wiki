@@ -7,6 +7,7 @@
   * Project Planning
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
   * 3.5 RC1 Scheduling
+   * Issues: https://github.com/issues?utf8=✓&q=is%3Aopen+is%3Aissue+user%3Aperfsonar+milestone%3A3.5
 
 ## Notes
 
