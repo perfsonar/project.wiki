@@ -1,3 +1,50 @@
+# May 21, 2015 Conference Call **3:00PM UTC/GMT**/11:00AM EDT/8:00AM PDT/**5:00PM CEST**
+
+  * Attendees: Andy, Hakan, Luke, Dan, Michael, Soraya, Aaron, Sowmya, Antoine,Valentine, Rade, John H., Eric B. 
+  * Apologies: Jason (no updates), Brian, Ivan
+
+## Agenda Topics
+  * Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * 3.5 RC1 Scheduling
+   * Issues: https://github.com/issues?utf8=✓&q=is%3Aopen+is%3Aissue+user%3Aperfsonar+milestone%3A3.5
+
+## Notes
+  * Project Planning
+    * Central Management 
+      * On-track
+    * BWCTL
+      * See late discussion
+    * Debian Port
+      * Working on release repo, on track
+    * LS scalability
+      * On track
+    * Build system
+      * On track
+    * New GUI
+      * On track for homepage by June
+    * $100 Nodes
+      * On track
+    * Bundling
+      * Working on docs, on track
+  * 3.5 RC1 Scheduling
+   * Big items left: BWCTL and GUI
+   * BWCTL
+     * Major Tasks:
+       * Add interval option to BWCTL client
+       * Integrate into regular testing
+       * Integrate into mesh config
+       * Figure out thread locking issues
+     * Andy thinks you can have first 3 tasks done by next week hopefully. May push some doc tasks back.
+     * BWCTL will not be default tool at first. May change depending on testing
+   * GUI
+     * Michael should be able to have homepage ready by mid-June
+     * Admin page may not come by 3.5 final in September
+   * Debian 
+     * 3.4.2 RPMS to be announced at TNC. Antoine setting-up repo.
+   * Andy fixed a number of issues. Others should review. 
+   * Plan to have all code committed for 3.5rc1 in 3 weeks. RC1 shooting for July 7th
+
 # May 14, 2015 Training Conference Call **4:00PM UTC/GMT**/12:00AM EDT/9:00AM PDT/**6:00PM CEST**
 
   * Attendees: Jason,Scott,John,Ben,Eric
