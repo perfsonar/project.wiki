@@ -1,7 +1,7 @@
 # May 28, 2015 Conference Call **3:00PM UTC/GMT**/11:00AM EDT/8:00AM PDT/**5:00PM CEST**
 
   * Attendees: 
-  * Apologies: Jason (no updates), Antoine
+  * Apologies: Jason (no updates), Antoine, Rade (psUI charts improvements)
 
 ## Agenda Topics
   * Project Planning
