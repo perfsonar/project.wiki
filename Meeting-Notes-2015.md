@@ -1,3 +1,41 @@
+# May 28, 2015 Conference Call **3:00PM UTC/GMT**/11:00AM EDT/8:00AM PDT/**5:00PM CEST**
+
+  * Attendees: Brian, Luke, Dan, Michael, Andy
+  * Apologies: Jason (no updates), Antoine, Rade (psUI charts improvements), Sowmya
+
+## Agenda Topics
+  * Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+
+## Notes
+  * Project Planning
+    * Central Management
+      * Andy and Michael had to shift things back a few days due to other tasks, but nothing to hold-up release
+    * BWCTL
+      * Andy added necessary options to integrate with regular testing. Working on adding to regular testing now and should be done next week.
+      * At some point should map what we want in 2.1
+    * Buld/Test System
+      * On track
+    * New GUI
+      * On track
+    * $100 Nodes
+      * Ordered hosts should be here soon. Finalizing Docs and recommendations
+    
+## Where
+Please click this URL to start or join. https://ESNet.zoom.us/j/222169727
+
+Join from a dial-in phone:
+> Dial: +1 (415) 762-9988 or +1 (646) 568-7788
+> Meeting ID: 222 169 727
+> International numbers available: https://ESNet.zoom.us/zoomconference
+
+Join from a H.323/SIP room system:
+
+> Dial: 4.34.125.155 (US East) or 4.35.64.154 (US West)
+> Meeting ID: 222 169 727
+
+For example: 222169727@4.34.125.155
+
 # May 21, 2015 Conference Call **3:00PM UTC/GMT**/11:00AM EDT/8:00AM PDT/**5:00PM CEST**
 
   * Attendees: Andy, Hakan, Luke, Dan, Michael, Soraya, Aaron, Sowmya, Antoine,Valentine, Rade, John H., Eric B. 
