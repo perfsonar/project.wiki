@@ -1,3 +1,34 @@
+# June 11, 2015 Conference Call **3:00PM UTC/GMT**/11:00AM EDT/8:00AM PDT/**5:00PM CEST**
+
+  * Attendees: Dan, Michael, Sowmya, Soraya, Brian
+  * Apologies: Szymon, Antoine, Rade
+
+## Agenda Topics
+  * Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+
+## Notes
+  * Project Planning
+    * Central Management
+      * On track
+    * BWCTL
+      * Works with regular testing now, on track
+    * LS Scalability
+      * On track
+    * Build system
+      * On track, Dan will work with andy to make sure we use new process for RC
+    * New GUI
+      * On track. Michael will share live version. Also get better feel for long-term plan post-RC
+    * $100 nodes
+      * Scott at Nanog, more updates soon
+    * Bundling
+      * In testing phase, on track
+ * Other stuff we talked about
+   * Sowmya finalizing role information for LS
+   * Group started trying Slack as Jabber replacement. Will discuss at next week's call.
+   * Andy been debugging some OWAMP port range issues. Need to determine if we need to expand range or not.
+   * Recapped that we decided no UDP in the future. Should possibly explore new limits that make this more feasible in the future. 
+
 # May 28, 2015 Conference Call **3:00PM UTC/GMT**/11:00AM EDT/8:00AM PDT/**5:00PM CEST**
 
   * Attendees: Brian, Luke, Dan, Michael, Andy
