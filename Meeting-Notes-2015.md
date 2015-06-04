@@ -1,6 +1,6 @@
 # June 11, 2015 Conference Call **3:00PM UTC/GMT**/11:00AM EDT/8:00AM PDT/**5:00PM CEST**
 
-  * Attendees: Dan, Michael, Sowmya, Soraya, Brian
+  * Attendees: Andy, Dan, Michael, Sowmya, Soraya, Brian
   * Apologies: Szymon, Antoine, Rade
 
 ## Agenda Topics
