@@ -1,3 +1,145 @@
+# June 11, 2015 Training Conference Call **4:00PM UTC/GMT**/12:00PM EDT/9:00AM PDT/**6:00PM CEST**
+
+  * Attendees: Jen S, Jason Z, Rick M, Scott C, Eric B, Brian T, Ben N, John H
+
+## Agenda Topics
+  * OIN Summary
+  * TechX Discussion
+  * Small Nodes/APAN Discussion
+  * BtR Discussion
+  * Upcoming Events Discussion
+    * pS DeepDive in nor-cal [jason, matt, scott] (June 16/17/18)
+    * TNC [brian, trupti] (June 15-19)
+    * PSU CI Day [jason, Matt?] (July 22/23)
+    * APAN [John/Scott] (aug 10-14)
+    * RMACC [jason] - Aug 11/12/13
+    * OIN in Clemson (week of August 24th)
+    * Deep dive for SOX (Sept 1-3, planning meeting this week)
+    * Quit/ESCC/CC-NIE (week of Sept 28th) - is this worth while?
+    * Tech X?  (Did Eric Submit?)
+    * OIN St. Louis (Oct 20/21)
+    * OIN Texas (Dec 8/9/10)
+  * AOB 
+
+## Notes
+
+	OIN Summary (GPN Event)
+	
+		Good event, had good verbal feedback.  Waiting for survey results
+
+		pS is in the region already - so that part is covered (working w/ MORENET, KANREN and GPN already).  
+
+	TechX Discussion
+
+		submitted a tutorial request before deadline
+
+			placeholder - not final
+
+		Will this be 'auto-accepted', yes, but there isstill a question of if it can be executed.  That choice can come later.  
+
+	Small Nodes/APAN Discussion
+
+		John is leading on the workshop organization.  
+
+		was an update in pS dev on software/hardware progress this week.  
+
+		Logistics stuff
+			
+			room lined up, etc.
+
+			getting the nodes there - IU installing currently, then people will be carrying on to get them there.  
+
+
+		Discussion on the agenda/workflow for the training:
+
+			installing things in the room vs. prep and doing targeted exercises
+
+				Suggested that the amount of 'hands on' be controlled to targeted tasks.  Single day of training - don't want to get bogged down in details.  Historically this has been a challenge for people to do it all at once.  
+
+				Just do an administrative info config + a JSON config (pre-make the JSON)
+
+	BtR Discussion
+
+		Rick talks about the idea - lots of topics per visit (CI, grant writing, DMZ, pS, SDN, Net+)
+
+			Can we point people to materials - sure, they are all online:
+
+			http://www.perfsonar.net/about/training-materials/
+
+		Is there a stock set of slides Rick could use - yes
+
+			http://www.perfsonar.net/about/training-materials/#High-level_perfSONAR_Overview
+
+		Has the calendar for BtR things been updated?  John will do so
+
+	Upcoming Events Discussion
+
+	    pS DeepDive in nor-cal [jason, matt, scott] (June 16/17/18)
+
+			John can't make it.  Matt, Jason, Brooklin, Scott will lead.  
+
+			Jason working on splitting up the agenda 
+
+	    TNC [brian, trupti] (June 15-19)
+
+			stable as of this morning - 30 minutes of slides, some exercises on mininet.  udpmon
+
+			udpmon on toolkit?
+
+				question of the tool's longevity and user friendlyness
+
+	    PSU CI Day [jason, Matt?] (July 22/23)
+
+			Still coming together - morphing into 'other topics' more than perfSONAR, which is fine.  
+
+			May be a 'jason only' thing if there is not much for us to do
+
+	    APAN [John/Scott] (aug 10-14)
+
+			See above
+
+	    RMACC [jason] - Aug 11/12/13
+
+			This community is taking over and doing *most* of the material for pS and DMZ, etc. (Joe Breen, Conan Moore, Pete Siemnson, Scot Colburn)
+
+			Jason will be there, but will be more watching how things go down
+
+	    OIN in Clemson (week of August 24th)
+
+			Date may shift - stay tuned
+
+	    Deep dive for SOX (Sept 1-3, planning meeting this week)
+
+			Call on 6/11.  SOX handling logistics.  Will mimic other DeepDive events.
+
+	    Quit/ESCC/CC-NIE (week of Sept 28th) - is this worth while?
+
+			Reached out to organizers to see what they want.  Anticipate one perfSONAR talk, maybe not a training
+
+	    Tech X?  (Did Eric Submit?)
+
+			Talk on perfSONAR in the main session too? Submitted this.  Will be leads
+
+			BoF?  PerfWG meeting may be the bof.  A special community session to complain/suggest may be worth while too
+
+			Dev meeting on thurs
+
+				antoine to come?  Should
+
+				community people?
+
+				Brian to remind on the mailing list in a couple of weeks
+
+			video access?  Unclear
+	
+	    OIN St. Louis (Oct 20/21)
+
+			TBD
+
+	    OIN Texas (Dec 8/9/10)
+
+			TBD
+
 # June 11, 2015 Conference Call **3:00PM UTC/GMT**/11:00AM EDT/8:00AM PDT/**5:00PM CEST**
 
   * Attendees: Andy, Dan, Michael, Luke, Scott, Sowmya, Brian, Eric, Saraya, Antoine, Ivan, Hakan, Shawn
