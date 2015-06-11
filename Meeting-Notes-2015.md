@@ -1,5 +1,46 @@
 # June 11, 2015 Conference Call **3:00PM UTC/GMT**/11:00AM EDT/8:00AM PDT/**5:00PM CEST**
 
+  * Attendees: Andy, Dan, Michael, Luke, Scott, Sowmya, Brian, Eric, Saraya, Antoine, Ivan, Hakan, Shawn
+  * Apologies: Jason (no updates), Szymon
+
+## Agenda Topics
+  * Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * 3.5rc1
+  * Slack
+  * Thousand Eyes
+  
+## Notes
+  * Project Planning
+    * Central Management
+      * Pushed puppet module back by a week
+      * Should not block release
+    * BWCTL
+      * No updates. At where it needs to be for 3.5rc1 release.
+    * Debian port
+      * Working on repo issues
+    * LS scalability
+      * Working on bootstrap
+    * Build/test system
+      * will be working with various orgs to have hosts update automatically from staging repo
+    * Toolkit GUI
+      * A couple more authentication things to be done end of this week
+    * $100 nodes
+      * Looking at running from usb drive
+    * perfSONAR Bundling
+      * Done 
+  * 3.5rc1
+    * GUI will be done this week
+    * Andy will work with Dan to start tagging and building packages.
+  * Slack
+    * Officially decided to drop jabber
+    * Will also stop commit emails from perfsonar-developer
+  * Thousand Eyes and proximity service
+    * Industry doing some interesting stuff
+    * WLCG started using Neo4J: https://indico.cern.ch/event/382624/material/slides/3.pdf
+
+# June 4, 2015 Conference Call **3:00PM UTC/GMT**/11:00AM EDT/8:00AM PDT/**5:00PM CEST**
+
   * Attendees: Andy, Dan, Michael, Sowmya, Soraya, Brian
   * Apologies: Szymon, Antoine, Rade
 
