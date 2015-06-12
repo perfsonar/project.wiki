@@ -5,7 +5,7 @@ It's important to be able to map versions of the source code to operating system
 
 Currently perfSONAR has the following types of releases:
 
-* **Pre-Releases** - These are releases that are not ready for production but are being tested with the intent of evolving into a specific final release (see next bullet). They take the following forms:
+* **Pre-Releases** - These are releases that are not ready for production but are being tested with the intent of evolving into a specific production-ready release. They take the following forms:
   * *Alpha Releases* - These are releases used only for internal testing by developers. They should only ever be deployed on internal testbeds.
   * *Release Candidates* - These are public testing releases. They are not considered production, but allow for the user base to preview and test new releases on a wider scale than internal testing allows. 
 * **Final Releases** - Releases offered to the general public that are considered production quality. These types of releases take the following forms:
