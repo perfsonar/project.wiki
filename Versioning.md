@@ -23,7 +23,7 @@ Given the types of releases listed in the previous section, we need to capture t
 * **Series version** - This indicates to which *paradigm-shifting release* the software belongs. This will be a number starting at 0.
 * **Major version** - This indicates to which *major feature enhancement release* the software belongs. This will be a number starting at 0 for each new *series version*.
 * **Minor version** - This indicates to which *bug fix and minor feature enhancement release* the software belongs. This will be a number starting at 0 for each new *major version*.
-* **Patch version** - This indicates to which *fasttrack release* the software belongs. This will be a number starting at 0 for each new *minor version* if it is a final release OR starting a 0 for with the first pre-release, regardless of type. In a pre-release, the patch number does not reset until the final release. This will provide a means of consistent sorting across package managers while still allowing code to be updated without announcing a brand new release candidate. 
+* **Patch version** - This indicates to which *fasttrack release* the software belongs. This will be a number starting at 0 for each new *minor version* if it is a final release OR starting a 0 for with the first pre-release, regardless of type. In a pre-release, the patch number does not reset until the final release. This will provide a means of consistent sorting across package managers while still allowing code to be updated without announcing a brand new release candidate if required. 
 
 Additionally for pre-releases we need to know the following:
 
