@@ -85,9 +85,9 @@ Examples:
 * 3.4.2-1~1.rc1
 * 3.5-1
 
-#Example Version Life Cycle
+#Example Release Life Cycle
 
-Below is a chart that walks through a realistic life cycle for a software version and how the number is reflected in the git tags and various software versions:
+Below is a chart that walks through a realistic life cycle for a software release and how the number is reflected in the git tags and various package versions:
 
 | Event | Git Tag | RPM Version | Debian Version |
 |-------|---------|-------------|----------------|
