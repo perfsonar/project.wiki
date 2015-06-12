@@ -20,7 +20,7 @@ Note that the final release categories are highly-subjective and there may be ot
 
 Given the types of releases listed in the previous section, we need to capture the following information in our versioning scheme:
 
-* **Series version** - This indicate to which *paradigm-shifting release* the software belongs. This will be a number starting at 0.
+* **Series version** - This indicates to which *paradigm-shifting release* the software belongs. This will be a number starting at 0.
 * **Major version** - This indicates to which *major feature enhancement release* the software belongs. This will be a number starting at 0 for each new *series version*.
 * **Minor version** - This indicates to which *bug fix and minor feature enhancement release* the software belongs. This will be a number starting at 0 for each new *major version*.
 * **Patch version** - This indicates to which *fasttrack release* the software belongs. This will be a number starting at 0 for each new *minor version* if it is a final release OR starting a 0 for with the first pre-release, regardless of type. In a pre-release, the patch number does not reset until the final release. 
