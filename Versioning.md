@@ -99,6 +99,6 @@ Below is a chart that walks through a realistic life cycle for a software releas
 | The second release candidate | 3.5-5.rc2 | 3.5-0.5.rc2 | 3.5-1~5.rc2 |
 | The final release | 3.5 | 3.5-1 | 3.5-1 |
 | A bugfix for a typo on a web page | 3.5.0.1 | 3.5.0.1-1 | 3.5.0.1-1 |
-| An alpha for a release with large bug fixes and performance improvements | 3.5.1-0.a1 | 3.5.1-0.0.a1 | 3.5.1-1~0.a1 |
+| An alpha for a release with large bug fixes and performance improvements, 3.5.1 | 3.5.1-0.a1 | 3.5.1-0.0.a1 | 3.5.1-1~0.a1 |
 | A release candidate for 3.5.1 | 3.5.1-1.rc1 | 3.5.1-0.1.rc1 | 3.5.1-1~1.rc1 |
 | A final release for 3.5.1 | 3.5.1| 3.5.1-1 | 3.5.1-1 |
