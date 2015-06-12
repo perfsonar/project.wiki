@@ -14,7 +14,7 @@ Currently perfSONAR has the following types of releases:
   * *Bug Fix and Minor Feature Enhancement Releases* - These contain changes that improve the stability of the software and/or add minor quality of life features, but do not add any major new functionality to the user experience.
   * *Fasttrack Releases* - These are releases with fixes that follow an expedited alpha testing track and skip the release candidate phase entirely. This may be due to something as serious as a critical security vulnerability or extremely minor such as an embarrassing typo on a web page. 
   
-Note that the final release categories are highly-subjective and there may be other considerations such as marketing when categorizing a release. The intent though is to layout the framework that needs to be supported in the tagging and version scheme so once these subjective decisions are made, the code and associated packages can be properly labelled. 
+Note that the final release categories are highly-subjective and there may be other considerations not listed above (e.g. marketing) when categorizing a release. The intent though is to layout the framework that needs to be supported in the tagging and version scheme so once these subjective decisions are made, the code and associated packages can be properly labelled. 
 
 #Anatomy of Version Numbers
 
