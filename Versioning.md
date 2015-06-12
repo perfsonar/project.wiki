@@ -53,8 +53,35 @@ Examples:
 ##RPMs
 RPM version numbers attempt to follow the [conventions](https://fedoraproject.org/wiki/Packaging:NamingGuidelines#Package_Versioning) defined by Fedora for defining pre-releases and final releases. This includes an additional field called *<relnum>* that in general should always be 1. This leads to the following template:
 
+* If code is for a **pre-release** (Note: if \<minor-version\> is 0 it may be excluded. All other values MUST be included regardless of value): 
 
+    \<series-version\>.\<major-version\>.\<minor-version\>-0.\<patch-version>\.\<prerelease-type\>\<prerelease-number\>
+* If code is for a **final-release** (Note: if \< patch-version\> is 0 it may be excluded. Likewise if BOTH \<patch-version\> and \<minor-version\> are 0 then \<minor-version\> may be excluded as well. All other values MUST be included regardless of value): 
+
+    \<series-version\>.\<major-version\>.\<minor-version\>.\<patch-version\>-<relnum>
+
+Examples:
+* 3.4.1-1
+* 3.4.1.1-1
+* 3.4.2-0.0.a1
+* 3.4.2-0.1.rc1
+* 3.5-1
 
 ##Debian Packages
+Debian package version numbers attempt to follow the [conventions](https://www.debian.org/doc/debian-policy/ch-controlfields.html#s-f-Version) defined by Debian. This includes an additional field called *<debian-version>* that in general should always be 1. This leads to the following template:
+
+* If code is for a **pre-release** (Note: if \<minor-version\> is 0 it may be excluded. All other values MUST be included regardless of value): 
+
+    \<series-version\>.\<major-version\>.\<minor-version\>~\<patch-version>\.\<prerelease-type\>\<prerelease-number\>-<debian-version>
+* If code is for a **final-release** (Note: if \< patch-version\> is 0 it may be excluded. Likewise if BOTH \<patch-version\> and \<minor-version\> are 0 then \<minor-version\> may be excluded as well. All other values MUST be included regardless of value): 
+
+    \<series-version\>.\<major-version\>.\<minor-version\>.\<patch-version\>-<debian-version>
+
+Examples:
+* 3.4.1-1
+* 3.4.1.1-1
+* 3.4.2~0.a1-1
+* 3.4.2~1.rc1-1
+* 3.5-1
 
 #Example Chart 
