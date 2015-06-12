@@ -1,3 +1,4 @@
+#Overview
 It's important to be able to map versions of the source code to operating system specific releases of the software. This makes it easier to track changes, support users, find bugs and apply fixes ti name just a few of the benefits. This document defines a scheme for generating git tags to mark releases of software and mapping those tags to specific packaged releases of the software on supported operating systems. 
 
 #Types of Releases
@@ -88,4 +89,16 @@ Examples:
 
 Below is a chart that walks through a realistic life cycle for a software version and how the number is reflected in the git tags and various software versions:
 
- 
+| Event | Git Tag | RPM Version | Debian Version |
+|-------|---------|-------------|----------------|
+| A the first alpha for a new major version of the toolkit, 3.5 | 3.5-0.a1 | 3.5-0.0.a1 | 3.5-1~0.a1 |
+| A bugfix for the first alpha | 3.5-1.a1 | 3.5-0.1.a1 | 3.5-1~1.a1 |
+| The first release candidate | 3.5-2.rc1 | 3.5-0.2.rc1 | 3.5-1~2.rc1 |
+| A quick bugfix for the first release candidate | 3.5-3.rc1 | 3.5-0.3.rc1 | 3.5-1~3.rc1 |
+| A second alpha to test new features that didn't make it into rc1 | 3.5-4.a2 | 3.5-0.4.a2 | 3.5-1~4.a2 |
+| The second release candidate | 3.5-5.rc2 | 3.5-0.5.rc2 | 3.5-1~5.rc2 |
+| The final release | 3.5 | 3.5-1 | 3.5-1 |
+| A bugfix for a typo on a web page | 3.5.0.1 | 3.5.0.1-1 | 3.5.0.1-1 |
+| An alpha for a release with large bug fixes and performance improvements | 3.5.1-0.a1 | 3.5.1-0.0.a1 | 3.5.1-1~0.a1 |
+| A release candidate for 3.5.1 | 3.5.1-1.rc1 | 3.5.1-0.1.rc1 | 3.5.1-1~1.rc1 |
+| A final release for 3.5.1 | 3.5.1| 3.5.1-1 | 3.5.1-1 |
