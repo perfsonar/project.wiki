@@ -13,6 +13,7 @@ Currently perfSONAR has the following types of releases:
   * *Major Feature Enhancement Releases* - These are releases that add major new functionality and significantly change the user experience (hopefully for the better).
   * *Bug Fix and Minor Feature Enhancement Releases* - These contain changes that improve the stability of the software and/or add minor quality of life features, but do not add any major new functionality to the user experience.
   * *Fasttrack Releases* - These are releases with fixes that follow an expedited alpha testing track and skip the release candidate phase entirely. This may be due to something as serious as a critical security vulnerability or extremely minor such as an embarrassing typo on a web page. 
+* **Repackaged releases** - These are issued when nothing is changed in the software or any of its dependant files except for the packaging itself.
   
 Note that the final release categories are highly-subjective and there may be other considerations not listed above (e.g. marketing) when categorizing a release. The intent though is to layout the framework that needs to be supported in the tagging and version scheme so once these subjective decisions are made, the code and associated packages can be properly labelled. 
 
@@ -29,6 +30,11 @@ Additionally for pre-releases we need to know the following:
 
 * **Pre-release type** - If this is a pre-release, we need to define whether this is an *alpha* or *release candidate*. If it is an alpha release this takes the value **a**. If it is a release candidate, it takes the value **rc**.
 * **Pre-release number** - For a given pre-release type, a number indicating what iteration of that type this is. For example, whether it is the first or second release candidate. This is always a number and starts at 1.
+
+Repackaging releases define one more number depending on the package type:
+
+* **relnum** - Is the numbering of the RPM package, incremented only when changes happened in the .spec file.
+* **debian-version** - Is the numbering of the Debian package, incremented only when changes happened in the /debian/ directory.
 
 #Git Tagging
 
@@ -52,7 +58,7 @@ Examples:
 #Package Version Numbers
 
 ##RPMs
-RPM version numbers attempt to follow the [conventions](https://fedoraproject.org/wiki/Packaging:NamingGuidelines#Package_Versioning) defined by Fedora for defining pre-releases and final releases. This includes an additional field called *\<relnum\>* that in general should always be 1. This leads to the following templates:
+RPM version numbers attempt to follow the [conventions](https://fedoraproject.org/wiki/Packaging:NamingGuidelines#Package_Versioning) defined by Fedora for defining pre-releases and final releases. The RPM specific field called *\<relnum\>* always start with 1 (so that it is bigger than the 0 used in the pre-release) and should only be incremented whenever changes happens in the `.spec` file and nowhere else. This leads to the following templates:
 
 * If code is for a **pre-release** (Note: If \<minor-version\> is 0 it may be excluded. All other values MUST be included regardless of value): 
 
@@ -69,7 +75,7 @@ Examples:
 * 3.5-1
 
 ##Debian Packages
-Debian package version numbers attempt to follow the [conventions](https://www.debian.org/doc/debian-policy/ch-controlfields.html#s-f-Version) defined by Debian. This includes an additional field called *\<debian-version\>* that in general should always be 1. This leads to the following templates:
+Debian package version numbers attempt to follow the [conventions](https://www.debian.org/doc/debian-policy/ch-controlfields.html#s-f-Version) defined by Debian. The Debian specific field called *\<debian-version\>* always start with 1 (so that `-1` is sorted before than the `~` used in the pre-release) and should only be incremented whenever changes happens in the `/debian/` directory and nowhere else. This leads to the following templates:
 
 * If code is for a **pre-release** (Note: If \<minor-version\> is 0 it may be excluded. All other values MUST be included regardless of value): 
 
@@ -102,3 +108,6 @@ Below is a chart that walks through a realistic life cycle for a software releas
 | An alpha for a release with large bug fixes and performance improvements, 3.5.1 | 3.5.1-0.a1 | 3.5.1-0.0.a1 | 3.5.1-1~0.a1 |
 | A release candidate for 3.5.1 | 3.5.1-1.rc1 | 3.5.1-0.1.rc1 | 3.5.1-1~1.rc1 |
 | A final release for 3.5.1 | 3.5.1| 3.5.1-1 | 3.5.1-1 |
+| A Debian repackaging for final release 3.5.1 | 3.5.1| 3.5.1-1 | 3.5.1-2 |
+| An RPM repackaging for final release 3.5.1 | 3.5.1| 3.5.1-2 | 3.5.1-1 |
+
