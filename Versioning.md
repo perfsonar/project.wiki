@@ -87,8 +87,8 @@ Debian package version numbers attempt to follow the [conventions](https://www.d
 Examples:
 * 3.4.1-1
 * 3.4.1.1-1
-* 3.4.2-1~0.a1
-* 3.4.2-1~1.rc1
+* 3.4.2~0.a1-1
+* 3.4.2~1.rc1-1
 * 3.5-1
 
 #Example Release Life Cycle
@@ -97,16 +97,16 @@ Below is a chart that walks through a realistic life cycle for a software releas
 
 | Event | Git Tag | RPM Version | Debian Version |
 |-------|---------|-------------|----------------|
-| The first alpha for a new major version of the toolkit, 3.5 | 3.5-0.a1 | 3.5-0.0.a1 | 3.5-1~0.a1 |
-| A bugfix for the first alpha | 3.5-1.a1 | 3.5-0.1.a1 | 3.5-1~1.a1 |
-| The first release candidate | 3.5-2.rc1 | 3.5-0.2.rc1 | 3.5-1~2.rc1 |
-| A quick bugfix for the first release candidate | 3.5-3.rc1 | 3.5-0.3.rc1 | 3.5-1~3.rc1 |
-| A second alpha to test new features that didn't make it into rc1 | 3.5-4.a2 | 3.5-0.4.a2 | 3.5-1~4.a2 |
-| The second release candidate | 3.5-5.rc2 | 3.5-0.5.rc2 | 3.5-1~5.rc2 |
+| The first alpha for a new major version of the toolkit, 3.5 | 3.5-0.a1 | 3.5-0.0.a1 | 3.5~0.a1-1 |
+| A bugfix for the first alpha | 3.5-1.a1 | 3.5-0.1.a1 | 3.5~1.a1-1 |
+| The first release candidate | 3.5-2.rc1 | 3.5-0.2.rc1 | 3.5~2.rc1-1 |
+| A quick bugfix for the first release candidate | 3.5-3.rc1 | 3.5-0.3.rc1 | 3.5~3.rc1-1 |
+| A second alpha to test new features that didn't make it into rc1 | 3.5-4.a2 | 3.5-0.4.a2 | 3.5~4.a2-1 |
+| The second release candidate | 3.5-5.rc2 | 3.5-0.5.rc2 | 3.5~5.rc2-1 |
 | The final release | 3.5 | 3.5-1 | 3.5-1 |
 | A bugfix for a typo on a web page | 3.5.0.1 | 3.5.0.1-1 | 3.5.0.1-1 |
-| An alpha for a release with large bug fixes and performance improvements, 3.5.1 | 3.5.1-0.a1 | 3.5.1-0.0.a1 | 3.5.1-1~0.a1 |
-| A release candidate for 3.5.1 | 3.5.1-1.rc1 | 3.5.1-0.1.rc1 | 3.5.1-1~1.rc1 |
+| An alpha for a release with large bug fixes and performance improvements, 3.5.1 | 3.5.1-0.a1 | 3.5.1-0.0.a1 | 3.5.1~0.a1-1 |
+| A release candidate for 3.5.1 | 3.5.1-1.rc1 | 3.5.1-0.1.rc1 | 3.5.1~1.rc1-1 |
 | A final release for 3.5.1 | 3.5.1| 3.5.1-1 | 3.5.1-1 |
 | A Debian repackaging for final release 3.5.1 | 3.5.1| 3.5.1-1 | 3.5.1-2 |
 | An RPM repackaging for final release 3.5.1 | 3.5.1| 3.5.1-2 | 3.5.1-1 |
