@@ -42,7 +42,7 @@ If you have any questions or comments please contact one of the following:
   * Brian Tierney - (bltieney at es.net)
   * Dan Doyle - (daldoyle at grnoc.iu.edu)
   * John Hicks - (jhicks at internet2.edu)
-  * Antoine Delvaux - (Antoine.Delvaux at dante.net)
+  * Antoine Delvaux - (adelvaux at man.poznan.pl)
   * Michael Johnson - (mj82 at grnoc.iu.edu)
 
 Or just write to the perfSONAR users group:  perfsonar-user at internet2.edu
