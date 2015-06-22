@@ -15,8 +15,8 @@
 ##Building and Packaging 
 ###CentOS
 * [Packaging Guidelines](https://github.com/perfsonar/project/wiki/CentOS-Packaging-Guidelines)
-* [Build Instructions](https://github.com/perfsonar/project/wiki/CentOS-Build-Instructions)
-* [Full DVD Build Instructions](https://github.com/perfsonar/project/wiki/CentOS-Full-DVD-Build-Instructions)
+* [ISO Build Instructions](https://github.com/perfsonar/project/wiki/CentOS-ISO-Build-Instructions)
+* [Package Build Instructions](https://github.com/perfsonar/project/wiki/CentOS-Build-Instructions)
 * [Updating the RPM Repository](https://github.com/perfsonar/project/wiki/CentOS-RPM-Repository)
 * [Packaging External PERL Libraries](https://github.com/perfsonar/project/wiki/CentOS-External-PERL-Library-Packaging)
 * [Mock Overview](https://github.com/perfsonar/project/wiki/CentOS-Mock-Overview)
