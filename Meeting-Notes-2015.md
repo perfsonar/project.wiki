@@ -1,3 +1,38 @@
+# June 25, 2015 Conference Call **3:00PM UTC/GMT**/11:00AM EDT/8:00AM PDT/**5:00PM CEST**
+
+  * Attendees: Scott, Andy, Ivan, Dan, Luke, Szymon, Shawn 
+  * Apologies: Jason
+
+## Agenda Topics
+  * Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * 3.5rc1
+
+## Notes
+  * Project Planning
+    * Central management
+      * Andy working on docs still. Mas MeshConfig options almost all documented, working on a few more docs.
+      * Michael out sick day, Puppet module work committed. Will send more updates later,
+    * BWCTL
+      * Nothing to update, in alpha testing now with everything else
+    *  Debian
+      * Debian port announced
+      * Will look at registering debian info into LS in future update. 
+    * Build system 
+      * Dan got staging repo and nightly repo setup. Andy was able to populate them with all the recent alpha tags. 
+    * New GUI
+      * Works on current 3.5 toolkit install. Michael will send further updates when back.
+    * $100 nodes
+      * Scott has been out a few weeks but is back now and has updated dates
+  * 3.5rc1
+     * ISO sent to list early in the week
+     * Dan has tested upgrade and install, they seem to work. New gui displays, test run, etc
+     * Everyone encouraged to test more but so far on track for a week from Monday
+  * OWAMP issues
+     * Issue where OWAMP tests failing around nightly restart
+     * Andy added a fix, may have helped some but appears there may still be an issue looking at http://maddash.aglt2.org/rrd
+  * Leap second
+     * Andy to send announcement making people aware. Should not affect perfSONAR.
 # June 11, 2015 Training Conference Call **4:00PM UTC/GMT**/12:00PM EDT/9:00AM PDT/**6:00PM CEST**
 
   * Attendees: Jen S, Jason Z, Rick M, Scott C, Eric B, Brian T, Ben N, John H
