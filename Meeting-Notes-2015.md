@@ -1,3 +1,35 @@
+# July 2, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Dan, Michael, Andy, Brian, Sowmya, Ivan, Hakan, Scott, Szymon, Andrew, Valentin
+  * Apologies: Jason, John, Luke
+
+## Agenda Topics
+  * Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * 3.5rc1
+
+## Notes
+  * Project Planning
+    * Central Management
+      * Michael has made good progress on puppet module. Andy and Michael evaluating scope of module since could be come a pretty heavy task. 
+    * Debian
+      * Fixing broken packages. Still issue on Ubuntu 14 that they are exploring. Hopefully just rebuilding with right Perl version.
+    * Build/test system
+      * Cleaned-up some build stuff
+      * Ivan working on defining test verification
+    * New GUI
+      * Added dates for remainder of work
+      * Michael will have some mock-ups in next few days of regular testing interface options
+    * $100 nodes
+      * Lots of discussion on OS to support in slack.
+      * Lots of testing with various OSes. Hopefully by next week will have some recommendations.
+      * Will look at recommendations for when no keyboard/mouse is provided and how to test
+  * 3.5rc1
+     * On track for Monday
+  * Root SSH access
+     * Discussed default on toolkit wrt to root having ssh access by default
+     * Will request security review group makes some recommendations.
+
 # June 25, 2015 Conference Call **3:00PM UTC/GMT**/11:00AM EDT/8:00AM PDT/**5:00PM CEST**
 
   * Attendees: Scott, Andy, Ivan, Dan, Luke, Szymon, Shawn 
