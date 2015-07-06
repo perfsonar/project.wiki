@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This page contains a checklist of things to test, and questions to answer, before releasing a Performance Toolkit.  It can be submitted as a bug report in the event of difficulties
+This page contains a checklist of things to test, and questions to answer, before releasing a perfSONAR Toolkit.  It can be submitted as a bug report in the event of difficulties
 
 ## Identifying Information
   * Tester (Name, Email):
@@ -30,10 +30,11 @@ This page contains a checklist of things to test, and questions to answer, befor
 ## Upgrade Checklist
 
 ### GUI/Display
-  * `_____` Is the information under _**Host Status**_ (e.g. address, MTU, NTP) expected?  Note that NTPmay take several hours to complete.
+  * `_____` If you got to http://*myhost* are you taken to the new web interface?
   * `_____` Are services running as expected?  Note that BWCTL and OWAMP will not start until NTP has stabilized.  Regular testing will not start unless it has been configured.
   * `_____` Are the versions under _**Software Versions**_ consistent with the release?
-  * `_____` Are the links under _**Performance Toolkit**_ consistent with the release?
+  * `_____` If you go to https://*myhost* are you prompted for a login before being taken to the new web interface?
+  * `_____` Is additional host status information displayed in the upper right after you login?
   * `_____` Were there any rendering or formatting issues in your browser?  If so please list the browser type, version, and parent OS you are using.
 
 ### Databases
@@ -69,12 +70,6 @@ This page contains a checklist of things to test, and questions to answer, befor
   * `_____` Did all your previous tests get saved, and are they listed?
   * `_____` Do the tests in "Scheduled Tests" have all the hosts that were being tested to in the previous version?
   * `_____` Do the tests in "Scheduled Tests" have the same test parameters as in the previous version?
-
-### Cacti SNMP Monitoring
-  * `_____` Did the page ask you to authenticate before entering information?  Were you able to authenticate with root or other administrator credentials?  Note your browser may cache this.
-  * `_____` Can you still use the cacti administration interface?
-  * `_____` Are all the devices you configure previously still configured?
-  * `_____` If you created accounts previously, can they still login?
 
 ### Graphs
   * `_____` Do the list of configured tests appear in the graphs? Is the information correct?
@@ -134,12 +129,11 @@ This page contains a checklist of things to test, and questions to answer, befor
   * `_____` Are you able to perform tests to remote and local targets?
   * `_____` Were any errors observed in either step?
 
-### NDT/NPAD
+### NDT
   * `_____` Does the system have a functional Web100 kernel (verify with ‘uname –a’)
   * `_____` Do the web pages load?
   * `_____` Can you complete an NDT test (note that your browser will need Java installed)
   * `_____` Are the results consistent (e.g. another subjective test – use your knowledge of the local network).
-  * `_____` Can you complete an NPAD test (note that your browser will need Java installed)
   * `_____` Are the results consistent (e.g. another subjective test – use your knowledge of the local network).
 
 ### Command Line Tools
