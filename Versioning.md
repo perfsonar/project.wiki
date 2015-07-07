@@ -95,8 +95,8 @@ Examples:
 
 Below is a chart that walks through a realistic life cycle for a software release and how the number is reflected in the git tags and various package versions:
 
-| Event | Git Tag | RPM Version | Debian Version |
-|-------|---------|-------------|----------------|
+| Event | Git&nbsp;Tag | RPM&nbsp;Version | Debian&nbsp;Version |
+|-------|--------------|------------------|---------------------|
 | The first alpha for a new major version of the toolkit, 3.5 | 3.5-0.a1 | 3.5-0.0.a1 | 3.5~0.a1-1 |
 | A bugfix for the first alpha | 3.5-1.a1 | 3.5-0.1.a1 | 3.5~1.a1-1 |
 | The first release candidate | 3.5-2.rc1 | 3.5-0.2.rc1 | 3.5~2.rc1-1 |
