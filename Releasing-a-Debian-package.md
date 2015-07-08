@@ -61,6 +61,6 @@ There are 2 things needed for this to happen smoothly:
 * the master branch needs to merge fine with the Debian one
 * the `debian/changelog` must be ready for the next Debian package release:
   * a new changelog entry must be done (unless we released an alpha or an RC, because then we'll reuse the same changelog entry for each RC up to the final, adding more elements to the list when needed)
-  * the version number need to be incremented by the minimum upstream unit (preparing for the next upstream release, beware of RC!)
+  * the version number need to be incremented by something less than the minimum upstream unit, for example adding a `.0` (preparing for the next upstream release, beware of RC!)
   * the distribution field must be set to `UNRELEASED`
   * update your signature with the current timestamp
