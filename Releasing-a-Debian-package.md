@@ -34,16 +34,25 @@ git merge --no-commit --no-ff 3.5-1.rc1
   * with the list of latest upstream changes and Debian specific changes
   * with the correct version and release numbers
   * replacing the `UNRELEASED` distribution with `perfsonar-wheezy-staging`
+  * update your signature with the current timestamp
+* Commit your changes with appropriate message (see above) and a tag
 ```
-git commit
+git commit -a
+git tag debian/wheezy/3.5-1.rc1-1
 ```
-* Check build with `gbp` with commands such as:
+* Check build with `gbp` with commands such as (these are the same commands as used by the Jenkins scripts):
 ```
 tag=debian/wheezy/3.5-1.rc1-1
 ntag=${tag##*\/}
 git-buildpackage -nc --git-force-create --git-ignore-new --git-ignore-branch -S -us -uc --git-verbose --git-builder=/bin/true --git-cleaner=/bin/true --git-export-dir= --git-upstream-tree=tag --git-upstream-tag=${ntag%-*}
 dpkg-buildpackage -uc -us -nc -d -S -i -I --source-option=--unapply-patches
 ```
+* Publish your changes
+```
+git push
+git push --tags
+```
+* Build the source package in Jenkins and, if all goes well, the resulting packages will get automatically added to the staging repository.
 
 ## Further development
 After creating a release, we need to put the Debian branch back into a situation where the SNAPSHOT builds can be generated automatically.
@@ -52,5 +61,6 @@ There are 2 things needed for this to happen smoothly:
 * the master branch needs to merge fine with the Debian one
 * the `debian/changelog` must be ready for the next Debian package release:
   * a new changelog entry must be done (unless we released an alpha or an RC, because then we'll reuse the same changelog entry for each RC up to the final, adding more elements to the list when needed)
-  * the version-release number need to be incremented by one
+  * the version number need to be incremented by the minimum upstream unit (preparing for the next upstream release, beware of RC!)
   * the distribution field must be set to `UNRELEASED`
+  * update your signature with the current timestamp
