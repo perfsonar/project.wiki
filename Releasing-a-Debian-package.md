@@ -44,3 +44,13 @@ ntag=${tag##*\/}
 git-buildpackage -nc --git-force-create --git-ignore-new --git-ignore-branch -S -us -uc --git-verbose --git-builder=/bin/true --git-cleaner=/bin/true --git-export-dir= --git-upstream-tree=tag --git-upstream-tag=${ntag%-*}
 dpkg-buildpackage -uc -us -nc -d -S -i -I --source-option=--unapply-patches
 ```
+
+## Further development
+After creating a release, we need to put the Debian branch back into a situation where the SNAPSHOT builds can be generated automatically.
+
+There are 2 things needed for this to happen smoothly:
+* the master branch needs to merge fine with the Debian one
+* the `debian/changelog` must be ready for the next Debian package release:
+  * a new changelog entry must be done (unless we released an alpha or an RC, because then we'll reuse the same changelog entry for each RC up to the final, adding more elements to the list when needed)
+  * the version-release number need to be incremented by one
+  * the distribution field must be set to `UNRELEASED`
