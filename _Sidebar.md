@@ -25,6 +25,7 @@
 ###Debian
 * [Packaging Guidelines](https://github.com/perfsonar/project/wiki/Debian-Packaging-Guidelines)
 * [Build Instructions](https://github.com/perfsonar/project/wiki/Debian-Build-Instructions)
+* [Releasing a Debian Package](https://github.com/perfsonar/project/wiki/Releasing-a-Debian-package)
 
 ##Release Management
 * [Versioning](https://github.com/perfsonar/project/wiki/Versioning)
