@@ -57,10 +57,13 @@ git push --tags
 ## Further development
 After creating a release, we need to put the Debian branch back into a situation where the SNAPSHOT builds can be generated automatically.
 
-There are 2 things needed for this to happen smoothly:
+There are a few things needed for this to happen smoothly:
 * the master branch needs to merge fine with the Debian one
 * the `debian/changelog` must be ready for the next Debian package release:
   * a new changelog entry must be done (unless we released an alpha or an RC, because then we'll reuse the same changelog entry for each RC up to the final, adding more elements to the list when needed)
-  * the version number need to be incremented by something less than the minimum upstream unit, for example adding a `.0` (preparing for the next upstream release, beware of RC!)
+  * the version number need to be incremented by something equal or less than the minimum upstream unit (preparing for the next upstream release):
+    * if upstream has already decided on the next version number, use that
+    * otherwise add a `.0` the current version
+    * beware of alpha and RC releases that don't necessarily increase numbers in the same pattern, see [Versioning](https://github.com/perfsonar/project/wiki/Versioning)
   * the distribution field must be set to `UNRELEASED`
   * update your signature with the current timestamp
