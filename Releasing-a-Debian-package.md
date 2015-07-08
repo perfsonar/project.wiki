@@ -8,12 +8,12 @@ We'll consider that the upstream source of our package is in the `master` branch
 1. You need to have your git tree up to date, both in the `master` branch and in the `debian/wheezy` branch with no pending changes.
 1. The `master` branch, up to the release tag, is merged into the `debian/wheezy` branch (if there exist any newer commits after the release tags, they must not be merged now).  The merge needs to be cleaned and committed to the `debian/wheezy` branch.
 1. The Debian changelog is updated with:
-* the list of the latest changes
-* the corresponding Debian package version and release numbers, this needs to comply with rules from [Versioning](https://github.com/perfsonar/project/wiki/Versioning)
-* an updated distribution, changed from `UNRELEASED` to `perfsonar-wheezy-staging`
+  * the list of the latest changes
+  * the corresponding Debian package version and release numbers, this needs to comply with rules from [Versioning](https://github.com/perfsonar/project/wiki/Versioning) and also needs to have a version-release number that is bigger than the previously released Debian package so that the upgrade happens smoothly on the user side
+  * an updated distribution, changed from `UNRELEASED` to `perfsonar-wheezy-staging`
 1. Locally commit your changes to actually freeze the Debian release:
-* use a commit message such as: `Releasing Debian package x.y-c`
-* add a git tag corresponding to the Debian version and release numbers and that correctly references the upstream tag (this is important for Jenkins to be able to build the package cleanly)
+  * use a commit message such as: `Releasing Debian package x.y-c`
+  * add a git tag corresponding to the Debian version and release numbers and that correctly references the upstream tag (this is important for Jenkins to be able to build the package cleanly, it will use this tag to build the upstream tarball)
 1. Make sure everything is building fine under `git-buildpackage` environment, that the patches are applied cleanly and that the working tree is clean after the patches are reverted (this is part of the `gbp` build process).  If you build with `gbp` you'll use the same build process as on Jenkins.
 1. When you have confirmed the build is good, push your changes and the new tag to the remote repository.
 1. Launch a build in Jenkins, from the `-source` job, using your newly created tag and using the `force-upstream` flag is you're building for a RC.
@@ -39,6 +39,8 @@ git commit
 ```
 * Check build with `gbp` with commands such as:
 ```
-git-buildpackage -nc --git-force-create --git-ignore-new --git-ignore-branch -S -us -uc --git-verbose --git-builder=/bin/true --git-cleaner=/bin/true --git-export-dir= --git-upstream-tree=tag
+tag=debian/wheezy/3.5-1.rc1-1
+ntag=${tag##*\/}
+git-buildpackage -nc --git-force-create --git-ignore-new --git-ignore-branch -S -us -uc --git-verbose --git-builder=/bin/true --git-cleaner=/bin/true --git-export-dir= --git-upstream-tree=tag --git-upstream-tag=${ntag%-*}
 dpkg-buildpackage -uc -us -nc -d -S -i -I --source-option=--unapply-patches
 ```
