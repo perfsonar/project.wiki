@@ -8,6 +8,7 @@
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
   * 3.5rc1
   * Security review feedback
+  * SSL vulnerability
 
 ## Notes
 
