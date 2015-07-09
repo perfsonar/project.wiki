@@ -20,19 +20,19 @@ The current rotation includes:
 (Please volunteer if you'd like to be added to the rotation!)
 
 # Schedule
-  * January 1-15, 2014: _NA_: Dan, _EU_: Antoine
-  * January 16-31, 2014: _NA_: Brian, _EU_: Ivan
-  * February 1-14, 2014: _NA_: Aaron, _EU_:  Rade
-  * February 15-28, 2014: _NA_: Sowmya, _EU_: Roland
-  * March 1-15, 2014: _NA_: Andy, _EU_: Szymon
-  * March 16-31, 2014: _NA_: Michael, _EU_: Antoine
-  * April 1-15, 2014: _NA_: Dan, _EU_: Ivan
-  * April 16-30, 2014: _NA_: Brian, _EU_: Rade
-  * May 1-15, 2014: _NA_: Aaron, _EU_: ~~Roland~~
-  * May 16-31, 2014: _NA_: Sowmya, _EU_: Szymon
-  * June 1-14, 2014: _NA_: Andy, _EU_: Antoine
-  * June 15-30, 2014: _NA_: Michael, _EU_: Ivan
-  * July 1-15, 2014: _NA_: Dan, _EU_: Rade
-  * July 16-31, 2014: _NA_: Brian, _EU_: Szymon
-  * August 1-15, 2014: _NA_: Sowmya, _EU_: Ivan
-  * August 16-31, 2014: _NA_: Andy, _EU_: Antoine
+  * January 1-15, 2015: _NA_: Dan, _EU_: Antoine
+  * January 16-31, 2015: _NA_: Brian, _EU_: Ivan
+  * February 1-14, 2015: _NA_: Aaron, _EU_:  Rade
+  * February 15-28, 2015: _NA_: Sowmya, _EU_: Roland
+  * March 1-15, 2015: _NA_: Andy, _EU_: Szymon
+  * March 16-31, 2015: _NA_: Michael, _EU_: Antoine
+  * April 1-15, 2015: _NA_: Dan, _EU_: Ivan
+  * April 16-30, 2015: _NA_: Brian, _EU_: Rade
+  * May 1-15, 2015: _NA_: Aaron, _EU_: ~~Roland~~
+  * May 16-31, 2015: _NA_: Sowmya, _EU_: Szymon
+  * June 1-14, 2015: _NA_: Andy, _EU_: Antoine
+  * June 15-30, 2015: _NA_: Michael, _EU_: Ivan
+  * July 1-15, 2015: _NA_: Dan, _EU_: Rade
+  * July 16-31, 2015: _NA_: Brian, _EU_: Szymon
+  * August 1-15, 2015: _NA_: Sowmya, _EU_: Ivan
+  * August 16-31, 2015: _NA_: Andy, _EU_: Antoine
