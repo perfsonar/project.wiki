@@ -24,11 +24,12 @@
 
 ###Debian
 * [Packaging Guidelines](https://github.com/perfsonar/project/wiki/Debian-Packaging-Guidelines)
-* [Releasing a Debian Package](https://github.com/perfsonar/project/wiki/Releasing-a-Debian-package)
-* [Repository structure](https://github.com/perfsonar/project/wiki/Debian-repositories-structure)
+* [Build Instructions](https://github.com/perfsonar/project/wiki/Debian-Build-Instructions)
 
 ##Release Management
 * [Versioning](https://github.com/perfsonar/project/wiki/Versioning)
 * [Using the Issue Tracker](https://github.com/perfsonar/project/wiki/Using-the-Issue-Tracker)
 * [Toolkit Testing Checklist](https://github.com/perfsonar/project/wiki/Toolkit-Testing-Checklist)
 * [Web100 Kernel Release Procedure](https://github.com/perfsonar/project/wiki/Web100-Kernel-Release-Procedure)
+* [Releasing a Debian Package](https://github.com/perfsonar/project/wiki/Releasing-a-Debian-package)
+* [Debian repositories structure](https://github.com/perfsonar/project/wiki/Debian-repositories-structure)
