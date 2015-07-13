@@ -37,6 +37,13 @@ In Debian repository nomenclature, the suites are aliases to the distributions. 
  * the **-testing** suite points to the current alpha, beta or release candidate (the upcoming stable release),
  * the **-unstable** suite points to the snapshot builds released every night.
 
+## Repositories GPG signing
+Our distributions and suites are signed with two distinct keys:
+ * the **perfSONAR Debian Archive Automatic Signing Key (snapshot)** is used for the snapshots and staging repositories, those distributions/suites are signed automatically by our continuous integration systems
+ * the **perfSONAR Debian Archive Main Signing Key** is used for the testing and stable repository, those distributions/suites are signed manually when we release a package or a whole distribution
+
+You can retrieve those keys from the common GPG key servers or from our [repository listing](http://downloads.perfsonar.net/debian/).
+
 ## Usage and configuration
 
 To use any of the previously listed distribution or suite, please refer to our [repository listing](http://downloads.perfsonar.net/debian/).
