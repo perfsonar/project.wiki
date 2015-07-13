@@ -3,13 +3,13 @@
 Here is the details of the different perfSONAR Debian repositories that we host.
 
 Considering our release process and the need to support different Debian distributions and derivatives, we currently have a package repository with the following structure:
- * 5 distributions — versions:
+ * **5 distributions — versions**:
    * perfsonar-wheezy-3.4 — 3.4
    * perfsonar-wheezy-3.5 — 3.5
    * perfsonar-wheezy-staging
    * perfsonar-wheezy-snapshot
    * perfsonar-jessie-snapshot
- * 4 suites:
+ * **4 suites**:
    * perfsonar-wheezy-stable
    * perfsonar-wheezy-testing
    * perfsonar-wheezy-unstable
@@ -25,17 +25,17 @@ We name our distributions with the following schema:
 We have one or two different release per year.  See our [roadmap](https://www.perfsonar.net/project-information/project-roadmap/).
 
 ### The staging repositories
-The staging repositories contains packages that are temporary stored before being released to an numbered distribution (3.4, 3.5, ...).  This is where our packaging and distribution work happens.  This repository shouldn't be used by regular users.
+The staging repositories contains packages that are temporary stored before being released to an numbered distribution (3.4, 3.5, ...).  This is where our packaging and distribution work happens.  **This repository shouldn't be used by regular users.**
 
 ### The snapshot repositories
-The snapshot repositories contains packages build nightly, or at developers demand, through our automated build system.  These packages are a snapshot of the current development code.  This repository is only intended for hosts taking part in the continuous integration tests.
+The snapshot repositories contains packages build nightly, or at developers demand, through our automated build system.  These packages are a snapshot of the current development code.  **This repository is only intended for hosts taking part in the continuous integration tests.**
 
 ## Suites
 In Debian repository nomenclature, the suites are aliases to the distributions.  We are following the same convention as Debian:
 
- * the -stable suite points to the current stable release,
- * the -testing suite points to the current alpha, beta or release candidate (the upcoming stable release),
- * the -unstable suite points to the snapshot builds released every night.
+ * the **-stable** suite points to the current stable release,
+ * the **-testing** suite points to the current alpha, beta or release candidate (the upcoming stable release),
+ * the **-unstable** suite points to the snapshot builds released every night.
 
 ## Usage and configuration
 
