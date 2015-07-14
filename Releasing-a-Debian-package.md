@@ -90,7 +90,7 @@ We'll consider here releasing a set of newly built `bwctl` packages from the sta
 ### Sample commands
 This needs to be run as the `jenkins` user.
 
-* You need to setup GPG agent tunelling, either with the new `--extra-socket` if it works for you, or with `socat`.  Instructions about that probably depends on your local configuration and is difficult to describe here.
+* You need to setup GPG agent tunelling, usually with `socat`.  Instructions about that probably depends on your local configuration and is difficult to describe here.
 * Then, connect to the download server and follow the process.
 * Jenkins cannot push anything to us:
 ```
