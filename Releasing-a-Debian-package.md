@@ -88,7 +88,7 @@ We'll consider here releasing a set of newly built `bwctl` packages from the sta
 1. We tell the continous build server to pull our newly released package and the testing repository content from us before adding any new package to the snapshot or staging repository.
 
 ### Sample commands
-This needs to be run as the `jenkins` user.
+This needs to be run as the `jenkins` user on the master download server.
 
 * You need to setup GPG agent tunelling, usually with `socat`.  Instructions about that probably depends on your local configuration and is difficult to describe here.
 * Then, connect to the download server and follow the process.
