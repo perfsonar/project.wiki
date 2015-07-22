@@ -1,3 +1,36 @@
+# July 9, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Scott, Shawn, Hakan, Andy, Eric, Michael, Dan, Luke, Ivan, Valentin, Antoine, Brian, Joe B.
+  * Apologies: Szymon
+
+## Agenda Topics
+  * Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * 3.5rc1
+  * Security review feedback
+  * SSL vulnerability
+
+## Notes
+* Project Planning
+    * Central Management
+     * Working on docs
+     * Puppet managed node on testbed
+    * BWCTL
+     * On track
+    * Debian
+     * should have 3.5 repo up in a few days
+    * Build System
+     * Fixed a few things, on track
+    * $100 Nodes
+  * 3.5rc1
+   * Number of smaller issues reported, work is in progress
+  * Security review feedback
+   * Consensus was to do rate limiting. No to auth.
+   * Need to more generally look at rate limiting tools
+   * Also talked about endpoint-less test. Action: andy create an issue
+  * SSL vulnerability
+   * Action: Andy to send note to leads
+   
 # July 2, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Dan, Michael, Andy, Brian, Sowmya, Ivan, Hakan, Scott, Szymon, Andrew, Valentin
