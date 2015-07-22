@@ -1,14 +1,12 @@
-# July 9, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# July 23, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: 
-  * Apologies: Szymon
+  * Apologies:
 
 ## Agenda Topics
   * Project Planning
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
   * 3.5rc1
-  * Security review feedback
-  * SSL vulnerability
 
 ## Notes
 
