@@ -1,3 +1,30 @@
+# July 23, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Ivan, John H., Brian, Luke, Dan, Michael, Scott, Valentin, Antoine
+  * Apologies:
+
+## Agenda Topics
+  * Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * 3.5rc2 status
+  * Testing process
+## Notes
+  * Project Planning
+    * Central Management
+      * All documentation at this point. On track
+    * BWCTL
+     * Nothing new, on track
+    * Build/Test System
+     * All testbed hosts doing auto-updates
+     * Working on a few debian repo things
+     * On track
+    * $100 Nodes
+    * On track, getting ready for demo
+  * 3.5rc2 status
+   * Action: Michael to put together strawman for Aug 14th
+  * Testing process
+   * Action: Dan with help from Andy and Antoine going to generate new test matrix and checklist(s).
+
 # July 9, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Scott, Shawn, Hakan, Andy, Eric, Michael, Dan, Luke, Ivan, Valentin, Antoine, Brian, Joe B.
