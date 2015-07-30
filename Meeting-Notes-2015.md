@@ -25,7 +25,7 @@
     * See gui discussion, need to discuss dates when we get back
   * UI help
     * Dan and Michael put together a list of UI issues that would be good to get help on and are good intros to GUI. Dan will send to list
-  * Virtualization annd perfSONAR
+  * Virtualization and perfSONAR
     * Shawn brought up topic. Ivan interested as well. Already a 3.6 issue. We should consider putting together a team for this at next face-to-face.
   
 # July 23, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
