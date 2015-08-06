@@ -1,3 +1,41 @@
+# August 6, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Luke, Michael, Soichi, Sowmya, Brian, Andy
+  * Apologies: John H, Ivan, Dan, Antoine, Szymon
+
+## Agenda Topics
+  * Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * 3.5rc2 status
+  * MeshConfig GUI (Soichi)
+    * https://docs.google.com/document/d/1KR8VXFMsfTdOSsKT6SuPbwIv4XHiH0FXeomjpes71Ec/edit#heading=h.jhzv67vsp6pi
+  * Regular Testing GUI (Michael)
+  
+## Notes
+  * Project Planning
+    * Central Management
+      * Docs at this point. On track.
+    * BWCTL
+      * More or less done. On track.
+    * Build/Test system
+      * On track (Dan on vacation)
+    * New GUI
+      * NTP admin on track
+      * Wireframes to be discussed later
+    * Low cost nodes
+      * Scott running workshop this week
+  * 3.5rc2 status
+    * Goal is to have everything but NTP admin by Aug 14 (next friday)
+    * NTP coming week after, but can test other stuff before then
+    * Should be able to still get RC out in first week of Sep. 
+  * MeshConfig GUI (Soichi)
+    * Soichi sent around doc
+    * Maybe some open questions in general about pS and auth methods supported. Shouldn't block this effort
+    * Action: Soichi, Michael and Andy are going to have some discussion on technology stack. Michael will bring to luke to talk with others about.
+    * Action: Soichi will send some more open questions to list
+  * Regular Testing GUI (Michael)
+   * Action: Michael going to do new mock-up with ability to have multiple hosts in same test
+   
 # July 30, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Dan, Michael, Szymon, Ivan, Shawn, Joe B., Valentin, Andy
