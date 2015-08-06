@@ -1,14 +1,12 @@
-# August 6, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# August 13, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: 
-  * Apologies: John H, Ivan
+  * Apologies: 
 
 ## Agenda Topics
   * Project Planning
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
   * 3.5rc2 status
-  * MeshConfig GUI (Soichi)
-    * https://docs.google.com/document/d/1KR8VXFMsfTdOSsKT6SuPbwIv4XHiH0FXeomjpes71Ec/edit#heading=h.jhzv67vsp6pi
 
 ## Notes
 
