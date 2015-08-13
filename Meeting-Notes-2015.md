@@ -1,7 +1,7 @@
 # August 13, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Trupti, Shawn, Soichi, Sowmya, Michael
-  * Apologies: Szymon, Antoine, Ivan, Soraya, Luke
+  * Apologies: Szymon, Antoine, Ivan, Soraya, Luke, Brian
 
 ## Agenda Topics
   * Project Planning
