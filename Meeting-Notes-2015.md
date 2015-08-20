@@ -1,3 +1,36 @@
+# August 20, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Soichi, John, Eric, Luke, Marian, Sowmya, Michael, Dan, Brian, Szymon, Shawn
+  * Apologies: 
+
+## Agenda Topics
+  * Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * 3.5rc2 status
+  * MeshConfig GUI
+  
+## Notes
+  * Project Planning
+    * Central Management
+      * Working on docs
+    * BWCTL
+      * Mark Feit, new Internet2 hire, starting on Auf 31st
+    * Build System
+      * New EL7 repo up
+      * Dan re-evaluating monitoring schedule
+    * New GUI
+      * Remaining 3.5 tasks should be done by Friday
+    * Low cost nodes
+      * Workshop success. Some shipping issues tho.
+      * Investigating hardware failures
+      * Will be working on docs in coming weeks
+  * 3.5rc2 status
+    * Reaming schanges should be done tomorrow
+    * Andy has already built packages of waht is done and resolved some minor packaging issues
+  * MeshConfig GUI
+    * Decided to go with node.js per Soichi's plan
+    * We will need to look at developing standards for choosing technologies in the future 
+  
 # August 13, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Trupti, Shawn, Soichi, Sowmya, Michael
