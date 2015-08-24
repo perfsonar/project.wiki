@@ -21,13 +21,14 @@ This page contains a checklist of things to test, and questions to answer, befor
   * `_____` Could you log in as root on the console with a blank password?
   * `_____` Did addressing the host (e.g. DHCP, Static) work as expected?
   * `_____` Were you prompted to create a web administrator on first login?
+  * `_____` Were you prompted to disable root SSH on first login?
+
+## Upgrade Checklist
 
 ### Upgraded Installation
   * `_____` Could you use existing accounts to access the machine?
   * `_____` Were services you enabled (e.g. SSH) available after the upgrade?
   * `_____` Did host addressing work as expected (e.g. DHCP, Statuc, Hostname)?
-
-## Upgrade Checklist
 
 ### GUI/Display
   * `_____` If you got to http://*myhost* are you taken to the new web interface?
@@ -41,21 +42,22 @@ This page contains a checklist of things to test, and questions to answer, befor
   * `_____` Is cassandra running (/sbin/service cassandra status)?
   * `_____` Is postgresql running (/sbin/service postgresql status)?
 
+### Configuration GUI
+  * `_____` Click _Configuration_. Did the page ask you to authenticate before entering information?  Were you able to authenticate with root or other administrator credentials? \
+  * `_____` Is the page using https?
+
 ### Administrative Information
-  * `_____` Did the page ask you to authenticate before entering information?  Were you able to authenticate with root or other administrator credentials?
   * `_____` Are the labels, prompts, and pop-ups clear and informative?
   * `_____` Does the "Host Information" match what it was before the upgrade?
   * `_____` Is the list of communities the host participates in the same as before the upgrade?
   * `_____` Are the FAQ and documentation up-to-date?
 
 ### NTP
-  * `_____` Did the page ask you to authenticate before entering information?  Were you able to authenticate with root or other administrator credentials? Note your browser may cache this.
   * `_____` Did your previous NTP configuration get preserved? This can be checked in the NTP Administrative GUI
   * `_____` Did any custom NTP servers you had added get saved?
   * `_____` Was NTP restarted after saving and does an 'ntpq -p' show the new hosts?
 
 ### Enabled Services
-  * `_____` Did the page ask you to authenticate before entering information?  Were you able to authenticate with root or other administrator credentials?  Note your browser may cache this.
   * `_____` Are the labels, prompts, and pop-ups clear and informative?
   * `_____` Does the list of which services are enabled match what it was before the upgrade?
   * `_____` Are the services listed as enabled actually running, and are those listed as disabled, not running? Can be checked via the "Services On This Node" link.
@@ -65,7 +67,6 @@ This page contains a checklist of things to test, and questions to answer, befor
   * `_____` Is nscd enabled?
 
 ### Scheduled Tests
-  * `_____` Did the page ask you to authenticate before entering information?  Were you able to authenticate with root or other administrator credentials?  Note your browser may cache this.
   * `_____` Are the labels, prompts, and pop-ups clear and informative?
   * `_____` Did all your previous tests get saved, and are they listed?
   * `_____` Do the tests in "Scheduled Tests" have all the hosts that were being tested to in the previous version?
