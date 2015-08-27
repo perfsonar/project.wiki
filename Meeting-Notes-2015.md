@@ -1,3 +1,44 @@
+# August 27, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Brian, Sowmya, Shawn, Rade, Szymon, Soraya, Scott, Dan, Michael, Luke, John H., Michael (from Scamper)
+  * Apologies: 
+  
+## Agenda Topics
+  * Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * 3.5rc2 status
+  * MeshConfig GUI
+  * RegularTesting mock-up
+  * October meeting
+  * Scamper
+  
+## Notes
+  * Project Planning
+    * Central Management
+    * Build/Test system
+      * Waiting for word from GEANT that Debian repos are good
+    * New GUI
+      * Fixed some bugs this morning
+      * Need to decide on /toolkit
+      * Need to talk about updates docs
+    * Small nodes
+      * Updating scripts
+      * Action: Sowmaya will update CentOS TesPoint bundle to include MeshConfig-Agent. The CentralManagement should include the JSONBuilder and GUIAgent.
+      * Action: Need to talk to Antoine when he gets back about the state of 3.5 Debian RPMs
+  * 3.5rc2 status
+    * Michael and Andy fixed some bugs this morning
+    * Action: Andy will update apache config to point new-gui at /toolkit and work with Michael as needed
+    * Action: Szymon will review documentation pages and figure out what he can get done by Wednesday vs. what he needs help with.
+    * Action: Andy will update docs with listing of important files. 
+  * RegularTesting mock-up
+    * Suggested we limit the options people have more. Maybe have a pulldown of presets with an "Other.." option that accepts custom input
+    * Might be nice to have a button that provides a full listing of tests as opposed to having to click on each host (still keep host-centric as primary)
+    * This is 3.5.1 or3.5 work (TBD) 
+  * October meeting
+    * Starting next week we need to start figuring out homework assignments for face-to-face
+  * Scamper
+    * Something we can explore further in the future
+
 # August 20, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Soichi, John, Eric, Luke, Marian, Sowmya, Michael, Dan, Brian, Szymon, Shawn
