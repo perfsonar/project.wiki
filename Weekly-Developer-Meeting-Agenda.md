@@ -6,8 +6,9 @@
 ## Agenda Topics
   * Project Planning
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
-  * 3.5rc2 status
+  * 3.5 status
   * October face-to-face homework assignments
+    * https://docs.google.com/document/d/1G0vae4y5K5Orqrb965bwd7bBYjhPpYQ60VJPAFqNrsk/edit
 
 ## Notes
 
