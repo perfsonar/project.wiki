@@ -1,3 +1,34 @@
+# September 3, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Mark, Ivan, Soichi, Brian, Luke, Dan, Michael, Valentin, Sowmya, Antoine, Ivana, Trupti
+  * Apologies: Rade (field work for AMRES)
+
+## Agenda Topics
+  * Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * 3.5 status
+  * October face-to-face homework assignments
+    * https://docs.google.com/document/d/1G0vae4y5K5Orqrb965bwd7bBYjhPpYQ60VJPAFqNrsk/edit
+
+## Notes
+  * Project Planning
+    * BWCTL
+     * Mark getting started at I2, more later
+    * Build/Test System
+     * Looking at moving Debian repos to some more production-grade hosts
+     * Antoine will remove old "endpoint" package
+    * Low cost nodes
+     * Brought up 3 issues with vendor. USB issue has workaround. Power issues and dead on arrival host did not have workarounds. Looking at some newer models.
+     * Dan has write-up for site about 75% done.
+   * 3.5.1
+    * Michael started adding GUI stuff to smartsheet since that is all but decided
+  * 3.5 status
+   * RC2 out as of yesterday
+   * Antoine to update Debian packages, will announce that and updated bundles
+  * October face-to-face homework assignments
+    * https://docs.google.com/document/d/1G0vae4y5K5Orqrb965bwd7bBYjhPpYQ60VJPAFqNrsk/edit
+    * Action: Everyone review doc and add ideas by C.O.B. next Tuesday. Brian/Andy will clean-up Wednesday. We will review at next week's meeting.
+
 # August 27, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Brian, Sowmya, Shawn, Rade, Szymon, Soraya, Scott, Dan, Michael, Luke, John H., Michael (from Scamper)
