@@ -1,6 +1,6 @@
 # September 10, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
-  * Attendees: Andy, Shawn, Soraya, John H., Rade, Hakan, Mark, Ivan, Valentin, Soichi, Trupti, Dan, Michael 
+  * Attendees: Andy, Antoine, Shawn, Soraya, John H., Rade, Hakan, Mark, Ivan, Valentin, Soichi, Trupti, Dan, Michael 
   * Apologies: Luke
 
 ## Agenda Topics
