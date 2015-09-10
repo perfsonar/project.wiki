@@ -1,3 +1,35 @@
+# September 10, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Shawn, Soraya, John H., Rade, Hakan, Mark, Ivan, Valentin, Soichi, Trupti, Dan, Michael 
+  * Apologies: Luke
+
+## Agenda Topics
+  * Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * 3.5 status
+    * Release date and letting the community know it's coming
+    * Test setup
+  * October face-to-face homework assignments
+    * https://docs.google.com/document/d/1G0vae4y5K5Orqrb965bwd7bBYjhPpYQ60VJPAFqNrsk/edit
+
+## Notes
+  * Project Planning
+    * Low cost nodes
+      * Testing autoconfig and updating instructions
+  * 3.5
+    * Release email
+      * Action: Write release email, send out to perfsonar-dev. It should amongst other things: 
+        * Mention Debian and bundles. 
+        * Link to docs on UI
+        * Highlight resource usage
+        * Highlight the big changes coming and their value
+    * Testbed
+      * Action: Andy will look at some of the issues and get help from dan and Ivan on their respective organization's hosts
+  * October face-to-face homework assignments
+    * See assignments in https://docs.google.com/document/d/1G0vae4y5K5Orqrb965bwd7bBYjhPpYQ60VJPAFqNrsk/edit
+    * If you name is next to something then you will need to a) provide a cost estimate and b) highlight the value to the project. the cost estimate may be a menu of options depending on the task. 
+    * Leads will start discussing some of the philosophical topics
+
 # September 3, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Mark, Ivan, Soichi, Brian, Luke, Dan, Michael, Valentin, Sowmya, Antoine, Ivana, Trupti
