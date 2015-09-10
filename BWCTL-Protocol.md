@@ -184,15 +184,17 @@ Size: 4 bytes
 ```
 
 Tools:
-|Iperf|0x01|
-|:----|:---|
-|Nuttcp|0x02|
-|Thrulay|0x04|
-|Iperf3|0x08|
-|Ping |0x10|
-|Traceroute|0x20|
-|Tracepath|0x40|
-|Owamp|0x80|
+
+| Value | Tool |
+| ----- | ---- |
+| `0x01` | Iperf |
+| `0x02` | Nuttcp |
+| `0X04` | Thrulay |
+| `0x08` | Iperf3 |
+| `0x10` | Ping |
+| `0x20` | Traceroute |
+| `0x40` | Tracepath |
+| `0x80` | OWAMP |
 
 NOTE: Multiple tools can be included in the bit mask by doing a bitwise OR of
 the tool values
@@ -209,10 +211,12 @@ Size: 3 bytes
 ```
 
 Modes:
-| Open | 0x000001 |
-|:-----|:---------|
-| Authenticated | 0x000002 |
-| Encrypted | 0x000004 |
+
+| Value | Meaning |
+| ----- | ------- |
+| `0x000001` | Open |
+| `0x000002` | Authenticated |
+| `0x000004` | Encrypted |
 
 NOTE: Multiple modes can be included in the bit mask by doing a bitwise OR of
 the mode values
@@ -229,12 +233,16 @@ Size: 1 byte
 ```
 
 Values:
-| 0x00 | Ancient version of the client/server. Don't support any tools except iperf |
-|:-----|:---------------------------------------------------------------------------|
-| 0x01 | Supports multiple testing tools, output format, output units, parallel streams and bandwidth >4G |
-| 0x02 | Supports omit parameterfor bandwidth tests (only applicable to iperf3), and the verbose flag |
-| 0x04 | Supports reversing the test direction (i.e. sending from server B to server A), and endpoint-less tests |
-| 0x05 | Supports setting the TOS bits                                              |
+
+| Value | Protocol Traits |
+| ----- | --------------- |
+| `0x00` | Ancient version of the client/server. Don't support any tools except iperf |
+| `0x01` | Supports multiple testing tools, output format, output units, parallel streams and bandwidth >4G |
+| `0x02` | Supports omit parameterfor bandwidth tests (only applicable to iperf3), and the verbose flag |
+| `0x03` | Does not appear to have been used |
+| `0x04` | Supports reversing the test direction (i.e. sending from server B to server A), and endpoint-less tests |
+| `0x05` | Supports setting the TOS bits |
+| `0x06` | Supports setting the maximum segment size for iperf3 and nuttcp |
 
 NOTE: Each protocol version supports all the earlier options
 
@@ -250,12 +258,14 @@ Size: 1 byte
 ```
 
 Possible Values:
-| Invalid | 0xFF |
-|:--------|:-----|
-| OK/Accepted | 0x00 |
-| Rejected | 0x01 |
-| Failed  | 0x02 |
-| Unsupported | 0x04 |
+
+| Value | Meaning |
+| ----- | ------- |
+| `0x00` | OK or accepted |
+| `0x01` | Rejected |
+| `0x02` | Failed |
+| `0x04` | Not supported |
+| `0xFF` | Invalid |
 
 ### ServerGreeting Message
 Size: 32 bytes
@@ -435,8 +445,8 @@ Bandwidth Test Request:
    +-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
 100|    Verbose    | Reverse Flow  |  No Endpoint  |               |
    +-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
-104|                            Unused                             |
-   +-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
+104|   Maximum Segment Size [1]    |            Unused             |
+   +-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-++-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
 108|    Out Fmt    | bandwidth-exp |   Omit Time   |     Units     |
    +-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
 112|                                                               |
@@ -445,6 +455,8 @@ Bandwidth Test Request:
 124|                                                               |
    +-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
 ```
+
+<sup>1</sup> Unused prior to protocol version `0x06`.
 
 Latency Test Request:
 ```
