@@ -7,7 +7,7 @@
   * Project Planning
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
   * 3.5 status
-    * Release date and letting the community know it's coming
+    * Should we disable the "create a sudo user" prompt if root login is allowed but only with ssh keys? (Andy)
   * Face-to-Face agenda bash
     * homework assignments: https://docs.google.com/document/d/1G0vae4y5K5Orqrb965bwd7bBYjhPpYQ60VJPAFqNrsk/edit
 
