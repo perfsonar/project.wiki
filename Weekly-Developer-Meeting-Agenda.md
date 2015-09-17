@@ -11,6 +11,7 @@
     * Discuss requiring login with https
   * Face-to-Face agenda bash
     * homework assignments: https://docs.google.com/document/d/1G0vae4y5K5Orqrb965bwd7bBYjhPpYQ60VJPAFqNrsk/edit
+    * agenda: https://docs.google.com/document/d/17ntOyykPwGQvAVFxMkH_aFYQlsYMXjdkYTnLxmL1dXk/edit
 
 ## Notes
 
