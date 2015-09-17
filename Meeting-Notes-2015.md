@@ -1,3 +1,29 @@
+# September 17, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Rade, Antoine, Trupti, Valentin, Szymon, Mark, Soraya, Michael, Dan, Ivan, Brian, Rade, Shawn, Luke, Eric
+  * Apologies: 
+
+## Agenda Topics
+  * Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * 3.5 status
+    * Should we disable the "create a sudo user" prompt if root login is allowed but only with ssh keys? (Andy)
+    * Discuss requiring login with https
+  * Face-to-Face agenda bash
+    * homework assignments: https://docs.google.com/document/d/1G0vae4y5K5Orqrb965bwd7bBYjhPpYQ60VJPAFqNrsk/edit
+
+## Notes
+  * Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * 3.5 status
+    * Should we disable the "create a sudo user" prompt if root login is allowed but only with ssh keys? (Andy)
+      * Action: Andy will create an issue, probably 3.5.1
+    * Discuss requiring login with https
+      * Action: Michael will shuffle scripts so can access auth version at new url.
+  * Face-to-Face agenda bash
+    * homework assignments: https://docs.google.com/document/d/1G0vae4y5K5Orqrb965bwd7bBYjhPpYQ60VJPAFqNrsk/edit
+    * Action: All should review agenda by next week
+
 # September 10, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Antoine, Shawn, Soraya, John H., Rade, Hakan, Mark, Ivan, Valentin, Soichi, Trupti, Dan, Michael 
