@@ -1,3 +1,31 @@
+# September 24, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Shawn, Mark, Ivan, Soraya, Szymon, Brian, Scott, Antoine, Valentin, Dan, Sowmya
+  * Apologies: Trupti
+
+## Agenda Topics
+  * Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * 3.5 status
+    * bwctl2 issue on Debian: https://github.com/perfsonar/bwctl/issues/25
+  * Face-to-Face agenda bash
+    * homework assignments: https://docs.google.com/document/d/1G0vae4y5K5Orqrb965bwd7bBYjhPpYQ60VJPAFqNrsk/edit
+    * agenda: https://docs.google.com/document/d/17ntOyykPwGQvAVFxMkH_aFYQlsYMXjdkYTnLxmL1dXk/edit
+
+## Notes
+
+ * Project Planning
+    * Low cost nodes
+      * On track. Moving around some infrastructure. 
+  * 3.5 status
+    * bwctl2 issue on Debian: https://github.com/perfsonar/bwctl/issues/25
+        * Suggested fix fine
+    * On track for 9/28
+  * Dev Dashboard
+    * All issues known
+  * Face-to-Face agenda bash
+    * See agenda.
+
 # September 17, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Rade, Antoine, Trupti, Valentin, Szymon, Mark, Soraya, Michael, Dan, Ivan, Brian, Rade, Shawn, Luke, Eric
