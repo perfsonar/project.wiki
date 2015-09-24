@@ -7,6 +7,7 @@
   * Project Planning
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
   * 3.5 status
+    * bwctl2 issue on Debian: https://github.com/perfsonar/bwctl/issues/25
   * Face-to-Face agenda bash
     * homework assignments: https://docs.google.com/document/d/1G0vae4y5K5Orqrb965bwd7bBYjhPpYQ60VJPAFqNrsk/edit
     * agenda: https://docs.google.com/document/d/17ntOyykPwGQvAVFxMkH_aFYQlsYMXjdkYTnLxmL1dXk/edit
