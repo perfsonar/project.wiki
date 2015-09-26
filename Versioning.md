@@ -91,6 +91,10 @@ Examples:
 * 3.4.2~1.rc1-1
 * 3.5-1
 
+One can test Debian package version number precedence with the following command (should return 0 if the comparison is true):
+
+    dpkg --compare-versions 3.5-1 gt 3.5~4.rc2-1; echo $?
+
 #Example Release Life Cycle
 
 Below is a chart that walks through a realistic life cycle for a software release and how the number is reflected in the git tags and various package versions:
