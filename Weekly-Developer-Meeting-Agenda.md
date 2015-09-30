@@ -1,4 +1,4 @@
-# September 31, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# October 1, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: 
   * Apologies: 
@@ -6,8 +6,8 @@
 ## Agenda Topics
   * Project Planning
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
-  * 3.5 status
-  * Face-to-Face agenda bash
+  * 3.5 release recap
+  * TechEx
     * homework assignments: https://docs.google.com/document/d/1G0vae4y5K5Orqrb965bwd7bBYjhPpYQ60VJPAFqNrsk/edit
     * agenda: https://docs.google.com/document/d/17ntOyykPwGQvAVFxMkH_aFYQlsYMXjdkYTnLxmL1dXk/edit
 
