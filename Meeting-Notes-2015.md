@@ -1,3 +1,34 @@
+# October 1, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: John, Hakan, Ivan, Rade, Mark, Trupti, Brian, Michael, Luke, Shawn, Soraya
+  * Apologies: Szymon
+
+## Agenda Topics
+  * Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * 3.5 release recap
+  * TechEx
+    * homework assignments: https://docs.google.com/document/d/1G0vae4y5K5Orqrb965bwd7bBYjhPpYQ60VJPAFqNrsk/edit
+    * agenda: https://docs.google.com/document/d/17ntOyykPwGQvAVFxMkH_aFYQlsYMXjdkYTnLxmL1dXk/edit
+
+## Notes
+  * Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+    * Add LS GUI and docs heading
+  * 3.5 release recap
+     * ~984 hosts have updated according to GUI
+     * Fixed issue related to upgrading witha n old owamp install
+     * Fixed display issue of MTU and capacity on graphs
+     * Looking into main page not handling v4/v6 graph links properly
+     * Looking into potential MeshConfig issues
+     * Looking into potential regular traceroute and ping issuer
+  * TechEx
+    * Agenda set
+    * NetCoder BOF on Tuesday night. Accepting 5 minute lightning talks if people are interested.   
+    * Thursday meeting at convention center
+    * Likely do a Wednesday dinner
+
+
 # September 24, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Shawn, Mark, Ivan, Soraya, Szymon, Brian, Scott, Antoine, Valentin, Dan, Sowmya
