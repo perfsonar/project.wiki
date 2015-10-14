@@ -4,9 +4,13 @@
   * Apologies:
 
 ## Agenda Topics
-  * Project Planning
+  * 3.5.1 Project Planning
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
-  * 3.5.1
+  * 3.6 Project Planning
+    * List of projects: https://docs.google.com/document/d/1EPCjIgOaaXPTHtTODqMjq6TXrqF63C7GyyqEw6Fx5K8/edit
+    * Project Plan template: https://docs.google.com/document/d/1d40FAsQuatVMC4oNcH9tgCjuupL7wGAC5oqNjkf9K7M/edit?usp=sharing
+  * Proximity Sensor (Ivan)
+    * See attachment in Ivan's email
 
 ## Notes
 
