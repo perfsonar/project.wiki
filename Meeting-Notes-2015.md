@@ -1,3 +1,32 @@
+# October 15, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Ivan, Soraya, Scott, Mark, Brian, Dan, Michael, Trupti, Valentin
+  * Apologies: Eric,
+
+## Agenda Topics
+  * 3.5.1 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * 3.6 Project Planning
+    * List of projects: https://docs.google.com/document/d/1EPCjIgOaaXPTHtTODqMjq6TXrqF63C7GyyqEw6Fx5K8/edit
+    * Project Plan template: https://docs.google.com/document/d/1d40FAsQuatVMC4oNcH9tgCjuupL7wGAC5oqNjkf9K7M/edit?usp=sharing
+  * Proximity Sensor (Ivan)
+    * See attachment in Ivan's email
+
+# October 15, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Ivan, Soraya, Scott, Mark, Brian, Dan, Michael, Trupti, Valentin
+  * Apologies: Eric
+
+## Notes
+  * 3.5.1 Project Planning
+    * Mostly just gearing up on projects at this point, things on track
+  * 3.6 Project Planning
+    * Andy shared template, comments added in doc
+    * Plan is to have a few projects ready to talk about next week
+    * Put docs in folder shared by brian (check your email)
+  * Proximity Sensor (Ivan)
+    * See attachment in Ivan's email
+
 # October 1, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: John, Hakan, Ivan, Rade, Mark, Trupti, Brian, Michael, Luke, Shawn, Soraya
