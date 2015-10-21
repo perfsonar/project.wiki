@@ -1,4 +1,4 @@
-# October 15, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# October 22, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: 
   * Apologies:
@@ -7,10 +7,14 @@
   * 3.5.1 Project Planning
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
   * 3.6 Project Planning
-    * List of projects: https://docs.google.com/document/d/1EPCjIgOaaXPTHtTODqMjq6TXrqF63C7GyyqEw6Fx5K8/edit
-    * Project Plan template: https://docs.google.com/document/d/1d40FAsQuatVMC4oNcH9tgCjuupL7wGAC5oqNjkf9K7M/edit?usp=sharing
-  * Proximity Sensor (Ivan)
-    * See attachment in Ivan's email
+    * Google Drive Folder: https://drive.google.com/drive/u/1/folders/0B86OQU3x3qWwN1ZsRFVQbVRYLWc
+    * Documents ready for discussion:
+      * [Automatic Test Configuration](https://drive.google.com/open?id=18sZ_jkvkD51Se71BT-pSvwf_fPptFT8aDOtUZnJmdfE) 
+      * [NAT Traversal](https://drive.google.com/open?id=1jgNYu9TAsMTlxf67OvSNUeo2XyTtPvcvcpPqO4fqC2A)
+      * [ELK](https://drive.google.com/open?id=1YWMOayryWz2TD4JbYLBQmr_ozSIcqAjy4xdAxM9uOTM)
+      * [CentOS 7](https://drive.google.com/open?id=1n9kp378M4fkJRMXI6AoX36LeTJQu_W5SzLB_OoQc_6w)
+      * [Extras Framework](https://drive.google.com/open?id=1WZTlDYx-Ih9JFeF8SoAQc3_OoN71KuRrPSvAOIHPbRk)
+      * [Measurement Scalability Testing](https://drive.google.com/open?id=1hL7VdpLTZNyP1__nbRVt-iC0f55Lm0Lqk6VPqNompug)
 
 ## Notes
 
