@@ -15,6 +15,7 @@
       * [CentOS 7](https://drive.google.com/open?id=1n9kp378M4fkJRMXI6AoX36LeTJQu_W5SzLB_OoQc_6w)
       * [Extras Framework](https://drive.google.com/open?id=1WZTlDYx-Ih9JFeF8SoAQc3_OoN71KuRrPSvAOIHPbRk)
       * [Measurement Scalability Testing](https://drive.google.com/open?id=1hL7VdpLTZNyP1__nbRVt-iC0f55Lm0Lqk6VPqNompug)
+      * [Maddash Updates](https://docs.google.com/document/d/1OR7sj45RJUcwEBXmO9UsWCX6ydFZpO12sm6G66oiYr4/edit?usp=sharing)
 
 ## Notes
 
