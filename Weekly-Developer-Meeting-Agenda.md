@@ -1,24 +1,20 @@
-# October 22, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# October 29, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: 
-  * Apologies: Michael Johnson
+  * Apologies:
 
 ## Agenda Topics
-  * 3.5.1 Project Planning
-    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
   * 3.6 Project Planning
-    * Google Drive Folder: https://drive.google.com/drive/u/1/folders/0B86OQU3x3qWwN1ZsRFVQbVRYLWc
-    * Documents ready for discussion:
-      * [Automatic Test Configuration](https://drive.google.com/open?id=18sZ_jkvkD51Se71BT-pSvwf_fPptFT8aDOtUZnJmdfE) 
-      * [NAT Traversal](https://drive.google.com/open?id=1jgNYu9TAsMTlxf67OvSNUeo2XyTtPvcvcpPqO4fqC2A)
-      * [ELK](https://drive.google.com/open?id=1YWMOayryWz2TD4JbYLBQmr_ozSIcqAjy4xdAxM9uOTM)
-      * [CentOS 7](https://drive.google.com/open?id=1n9kp378M4fkJRMXI6AoX36LeTJQu_W5SzLB_OoQc_6w)
-      * [Debian port](https://drive.google.com/open?id=1OwrrI8YXeB6j1rhjP37REpxTQeH4n28Vsj8Z5h-HeVo)
-      * [Extras Framework](https://drive.google.com/open?id=1WZTlDYx-Ih9JFeF8SoAQc3_OoN71KuRrPSvAOIHPbRk)
-      * [Measurement Scalability Testing](https://drive.google.com/open?id=1hL7VdpLTZNyP1__nbRVt-iC0f55Lm0Lqk6VPqNompug)
-      * [Charts](https://docs.google.com/document/d/1FlOSteGro0Yi7pwirsZYq1AGY_5wYjXf-AOsCpVY-7Y/edit?usp=sharing)
-      * [Maddash](https://docs.google.com/document/d/1OR7sj45RJUcwEBXmO9UsWCX6ydFZpO12sm6G66oiYr4/edit?usp=sharing)
-      * [NDT](https://docs.google.com/document/d/1FHAzgAd7q4kpyhAp_2WzqJqL70tPqEro2zA5rGF2K-U/edit?usp=sharing)
+    * Overview
+      * Google Drive Folder: https://drive.google.com/drive/u/1/folders/0B86OQU3x3qWwN1ZsRFVQbVRYLWc
+      * Combined Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+    * Discuss Specific Documents
+      * [Metadata](https://docs.google.com/document/d/1wGGBhMMepqhF4uUuS3UOpQgzvidVJem8UQmOnQseZ4w/edit?usp=sharing)
+      * [Endpoint Selection](https://docs.google.com/document/d/1FX0ehgGc7ZhtctDaoCT2dBq3JThE1GArTSykr70fYls/edit?usp=sharing)
+      * [LS Privacy](https://docs.google.com/document/d/1PNyDeFkD7e4TcChZar5c2ckMKw78wfYfCDvzys08ZLw/edit?usp=sharing)
+      * [LS Optimization](https://docs.google.com/document/d/1JOS4OCyhD_biGUOmWzOP3tN6ZrcCX17Jx0uJsjVJ0D8/edit?usp=sharing) 
+    * Next steps
+    
 
 ## Notes
 
