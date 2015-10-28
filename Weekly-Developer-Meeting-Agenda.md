@@ -6,8 +6,8 @@
 ## Agenda Topics
   * 3.6 Project Planning
     * Overview
-      * Google Drive Folder: https://drive.google.com/drive/u/1/folders/0B86OQU3x3qWwN1ZsRFVQbVRYLWc
-      * Combined Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+      * [Google Drive Folder](https://drive.google.com/drive/u/1/folders/0B86OQU3x3qWwN1ZsRFVQbVRYLWc)
+      * [Combined Smartsheet](https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw)
     * Discuss Specific Documents
       * [Metadata](https://docs.google.com/document/d/1wGGBhMMepqhF4uUuS3UOpQgzvidVJem8UQmOnQseZ4w/edit?usp=sharing)
       * [Endpoint Selection](https://docs.google.com/document/d/1FX0ehgGc7ZhtctDaoCT2dBq3JThE1GArTSykr70fYls/edit?usp=sharing)
