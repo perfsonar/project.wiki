@@ -8,6 +8,7 @@
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
   * 3.6 Project Planning
     * [Node Access Workflow](https://docs.google.com/document/d/1ANWBBjvtTuvYA-lKy4oJDkDJjr98ZUjwDsRKxy8EbYQ/edit?usp=sharing)
+    * [MDVPN](https://docs.google.com/document/d/1Ge41Jq6s3R783h1p1lneNO0BAfUMxp9gX8RKVioVhYM/edit?pli=1)
     * BWCTL2 Update
     
 
