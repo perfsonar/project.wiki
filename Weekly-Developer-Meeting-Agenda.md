@@ -1,16 +1,12 @@
-# Novemeber 5, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# Novemeber 12, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: 
-  * Apologies: Andy (possibly)
+  * Apologies: 
 
 ## Agenda Topics
   * 3.5.1 Project Planning
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
-  * 3.6 Project Planning
-    * [Node Access Workflow](https://docs.google.com/document/d/1ANWBBjvtTuvYA-lKy4oJDkDJjr98ZUjwDsRKxy8EbYQ/edit?usp=sharing)
-    * [MDVPN](https://docs.google.com/document/d/1PA8YowhFrhE57t0J_HorgPVOrxpYRjMXszeD952tj2c)
-    * BWCTL2 Update
-    
+  
 
 ## Notes
 
