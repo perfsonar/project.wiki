@@ -1,3 +1,28 @@
+# November 12, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Ivan, Mark, Brian, Dan, Michael, Luke, Valentin, Antoine, Rade, Szymon, Eric, Soraya
+  * Apologies: 
+
+## Agenda Topics
+  * 3.5.1 Project Planning
+    * Regular Testing GUI
+     * Progressing
+    * Unit Tests
+     * Push back dates a bit
+    * Packaging
+     * Push back a few days
+    * Build
+     * On track
+    * Debian
+     * Esmond and MaDDash packages. On track. 
+  * Steering group call
+    * Technical roadmap has no major issues, some higher-level strategy to discuss
+    * Doing survey, probably delayed until December
+    * Thursday after Thanksgiving 3.6 spreadsheet will be ready
+  * Debian and RPM package in sync
+    * Make sure sync Debian and RedHat package release
+  * BWCTL progress
+
 # October 15, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Ivan, Soraya, Scott, Mark, Brian, Dan, Michael, Trupti, Valentin
