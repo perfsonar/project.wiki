@@ -1,3 +1,43 @@
+# Novemeber 19, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Mark, Ivan, Soraya, Eric, Michael, Dan, Luke
+  * Apologies: Andy
+
+## Agenda Topics
+  * 3.5.1 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+
+    * Regular Testing GUI
+        * Node role stuff progressing nicely, hopefully done end of this week
+        * Need to review existing bug reports and figure out which to slot for 3.5.1
+
+    * Unit Testing
+        * Not much progress, Andy out
+
+    * Esmond
+        * Done
+
+    * Package Cleanup
+        * Looks like no progress  
+
+    * Build System
+        * No progress on final debian repositories
+
+    * Testbed
+        * Not much progress
+  
+    * Debian port
+        * Added Debian 8 as build target in jenkins
+        * Debian 8 packages hoping finished by end of week, same packages as exist now for Debian 7
+
+    * OPPD
+        * iperf3 support partially added, still being worked on
+
+    * Smartsheet is updated so that 3.6 schedule is now pulled from the "Organize it all Sheet", changes should be made there and will be reflected automatically
+
+
+
+
 # November 12, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Ivan, Mark, Brian, Dan, Michael, Luke, Valentin, Antoine, Rade, Szymon, Eric, Soraya
