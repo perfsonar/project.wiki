@@ -6,6 +6,7 @@
 ## Agenda Topics
   * 3.5.1 Project Planning
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * MQ Technology (Shawn)
   * Update on scheduler prototype (Mark)
 
 ## Notes
