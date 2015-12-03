@@ -1,3 +1,42 @@
+# December 3, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Soraya, Mark, Shawn, Dan, Michael, Ivan, Hakan, Antoine, Scott, Eric, Sowmya
+  * Apologies: Szymon, Brian
+
+## Agenda Topics
+  * 3.5.1 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * MQ Technology (Shawn)
+  * Update on scheduler prototype (Mark)
+
+## Notes
+  * 3.5.1 Project Planning
+    * New GUI
+      * Role and access control getting finished up
+      * May have to push out new regular_testing backend
+      * Michael went through issue tracker on graph and toolkit and updated things
+    * Unit testing
+      * Finished LS Registration Daemon, work on meshconfig and regular_testing next
+    * Build system
+      * Working on debian repos
+    * Testbed
+      * Working on cleaning-up orange
+    * Debian
+      * Debian 7 packages ported to Debian 8
+      * MaDDash packages ready for Debian 7 and 8
+      * Esmond for debian 7, will be for debian 8 once we merge djrf-api branch
+    * OPPD
+      * Needs some beta testing with implementation
+      * Need OPPD to store measurements
+  * MQ Technology (Shawn)
+    * Curious if perfsonar will be using an MQ technology in the future
+    * IU uses RabbitMQ
+    * LS played with ActiveMQ and RabbitMQ
+    * RabbitMQ seems to be the group consensus
+  * Update on scheduler prototype (Mark)
+    * Mark showed scheduler being able to take a task, give it to scheduler and actually run job
+    * no resource negotiation yes, that will be in protocol doc 
+ 
 # Novemeber 19, 2015 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Mark, Ivan, Soraya, Eric, Michael, Dan, Luke
