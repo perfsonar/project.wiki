@@ -35,7 +35,10 @@ git checkout master; git pull
 git checkout debian/wheezy; git pull
 git merge --no-commit --no-ff 3.5-1.rc1
 ```
-* Solve any occurring conflict
+* Solve any occurring conflict and commit the merge
+* Apply all quilt patches and see if it needs updating
+  * Correct the patches if need be
+  * Add or remove patches if need be
 * Update the ``debian/changelog``
   * with the list of latest upstream changes and Debian specific changes
   * with the correct version and release numbers
