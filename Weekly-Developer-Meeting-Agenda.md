@@ -6,6 +6,10 @@
 ## Agenda Topics
   * 3.5.1 Project Planning
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * Plan to merge development branches into master to prepare packaging
+    * https://github.com/perfsonar/toolkit/tree/3.5.1
+    * https://github.com/perfsonar/perl-shared/tree/3.5.1
+    * https://github.com/esnet/esmond/tree/drf-api
 
 ## Notes
 
