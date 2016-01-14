@@ -1,3 +1,47 @@
+# January 14, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Mark, Szymon, Hakan, Soraya, Sowmya, Scott, Ivan, Andy, Brian, Michael, Dan
+  * Apologies: 
+
+## Agenda Topics
+  * 3.5.1 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * 3.6 Tasks
+  * 3.5.1 Issues
+  * Plan to merge development branches into master to prepare packaging
+    * https://github.com/perfsonar/toolkit/tree/3.5.1
+    * https://github.com/perfsonar/perl-shared/tree/3.5.1
+    * https://github.com/esnet/esmond/tree/drf-api
+  
+## Notes
+  * 3.5.1 Project Planning
+    * GUI on track
+    * Unit testing and package clean-up on track
+    * Build system on track
+    * Debian just has esmond left. Blocking on a merge by Andy.
+  * 3.6 Tasks
+    * Action: Soraya will move crossed out stuff in "organize it all" to 3.7 heading. She'll then move 3.6 and 3.7 over to the main sheet.
+    * Action: Once Soraya is done with the above, everyone should review and put dates where their name is
+  * 3.5.1 Issues
+    * Action: Andy and Michael will review 3.5.1 issues and stick into smartsheet
+  * Plan to merge development branches into master to prepare packaging
+    * Action: Michael will merge toolkit and perl-shared 3.5.1 branches into master.
+
+## Where
+Please click this URL to start or join. https://ESNet.zoom.us/j/222169727
+
+Join from a dial-in phone:
+> Dial: +1 (415) 762-9988 or +1 (646) 568-7788
+> Meeting ID: 222 169 727
+> International numbers available: https://ESNet.zoom.us/zoomconference
+
+Join from a H.323/SIP room system:
+
+> Dial: 4.34.125.155 (US East) or 4.35.64.154 (US West)
+> Meeting ID: 222 169 727
+
+For example: 222169727@4.34.125.155
+
 # January 7, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Mark, Szymon, Shawn, Michael, Luke, Brian, Ivan, Antoine, Eric, Jingle Bell
