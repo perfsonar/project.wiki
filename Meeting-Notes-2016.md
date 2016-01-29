@@ -1,3 +1,40 @@
+# January 28, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Scott, Mark, Dan, Michael, Brian, Eric, Ivan, Hakan, Ivan, Sowmya, Antoine, Valentin
+  * Apologies: 
+
+## Agenda Topics
+  * 3.5.1 and 3.6 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+    * New UI
+     * Putting finishing touches on regular testing
+     * Want another week to finish some more stuff
+    * Unit Tests
+     * No update
+    * Packaging
+     * Work started on regualr_testing, hope to have more next week
+     * Antoine may be making some changes to bwctl and owamp to bring in line with Debian standards. Andy and Antoine will coordinate offline how we want this to affect redhat. 
+    * Build system
+     * Displaying unit test for ls-registration-daemon
+    * Testbed
+     * Debugging iperf3 issue on IU Debian host. Dan will contact Bruce.
+    * Debian
+     * Decided central management and toolkit will stay in beta for 3.5.1
+    * OPPD
+     * Hakan working on esmond. 
+  * SSL configuration
+    * Suggestion from Michael to review SSL cipher configuration
+    * Agreed it was a good idea
+  * pScheduler Update
+    * Working on test designs for ping and traceroute and data validation
+  
+
+## Notes
+  * 3.5.1 and 3.6 Project Planning
+    * New GUI
+      * Fixed a bunch of issues related to scaling, internationalizaion, etc
+      * Looking at interface lookup speed
+      
 # January 14, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Mark, Szymon, Hakan, Soraya, Sowmya, Scott, Ivan, Andy, Brian, Michael, Dan
