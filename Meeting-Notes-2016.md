@@ -1,3 +1,30 @@
+# February 4, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Luke, Dan, Scott, Michael, Eric, Valentin, Rade, Sowmya, Mark, Szymon, Ivan, Hakan
+  * Apologies: Antoine, Brian
+
+## Agenda Topics
+  * 3.5.1 and 3.6 Project Planning
+    * New GUI
+      * On track to finish first part of next week
+    * Packaging
+      * On track to finish early part of next week
+    * Build system and testbed
+      * Testing new iperf3 that fixes a testbed issue
+    * Debian
+      * Have esmond working on debian 7
+      * Will look at all the changes Andy has made for redhat next week, hopefully brings stuff more in line with Debian
+    * LS
+      * Sowmya is testing some fixes that take advantage of new Mongo features to make stuff more efficient
+  * Toolkit test parameter limits 
+    * Agreed not a huge priority for 3.5.1 since BWCTL and OWAMP enforce limits but would be nice to prevent people from creating tests doomed to fail
+    * Action: Michael will create issue for this, may do some super-easy stuff for 3.5.1 but otherwise will be 3.6
+    * Action: Szymon will create documentation issue for defining common test profiles
+  * Review Toolkit SSL configuration https://github.com/perfsonar/toolkit/issues/97
+    * Sounds like moderate is the best course of action
+    * Valentin notes they use it on a production web server and have never had issue. Also noted SSL Labs has page you can use to check your site.
+    * Action: Michael will implement moderate recommendation and send to list what changed
+
 # January 28, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Scott, Mark, Dan, Michael, Brian, Eric, Ivan, Hakan, Ivan, Sowmya, Antoine, Valentin
