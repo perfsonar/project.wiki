@@ -50,7 +50,7 @@ The perfSONAR Team
 # Step 4: Build Kernel
 **Assignee:** Kernel Release Manager
 
-The next step is to path and build the kernel. A mock setup is highly recommended for performing the build. Technical details and instructions for building the kernel can be found here: [ToolkitBuildingFAQs](ToolkitBuildingFAQs.md).
+The next step is to path and build the kernel. A mock setup is highly recommended for performing the build. Technical details and instructions for building the kernel can be found [here](CentOS-Build-Instructions).
 
 # Step 5: Sign the RPMs
 ```
