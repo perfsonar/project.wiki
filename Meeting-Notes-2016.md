@@ -1,3 +1,38 @@
+# February 11, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Rade, Scott, Mark, Brian, Ivan, Antoine, Valentin, Szymon, Sowmya, Hakan
+  * Apologies:
+
+## Agenda Topics
+  * 3.5.1 and 3.6 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * 3.5.1 testing and RC schedule
+  * Ames workshop
+  * SLL configuration
+  
+## Notes
+  * 3.5.1 and 3.6 Project Planning
+    * GUI
+     * Need a few more days to work up some issues,probably can be done during RC
+    * Packaging
+     * Mostly done, Andy will start pushing stuff to the stagingrepo
+    * Debian
+     * Going through redhat changes and merging
+    * OPPD
+     * Esmond working, packages built
+    * Open issues
+    * Michael lookinga t GUI issue and Andy looking as db cleaner issue, both non-blocking
+  * 3.5.1 testing and RC schedule
+    * Andy to push to staging repo today, will also send out new ISOs
+  * Ames workshop
+   * Talking about measurement
+   * Lots of interest in integrating tools (pScheduler)
+   * Interest in traceroute data from stonybrook
+   * scamper is available for Debian 8 and CentOS 7
+   * Interest discussion with RIPE
+  * SSL configuration
+   * Will use Mozilla intermediate
+  
 # February 4, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Luke, Dan, Scott, Michael, Eric, Valentin, Rade, Sowmya, Mark, Szymon, Ivan, Hakan
