@@ -9,6 +9,7 @@
   * 3.5.1 status
     * Do we include ls-registration-daemon in the central-management bundle?
     * De we release a new version of i2utils?
+    * Do we package mesh-config-agent perfSONAR_PS::MeshConfig module as a libperfsonar-meshconfig-perl library?
 
 ## Notes
 
