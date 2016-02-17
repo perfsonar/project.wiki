@@ -7,6 +7,8 @@
   * 3.5.1 and 3.6 Project Planning
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
   * 3.5.1 status
+    * Do we include ls-registration-daemon in the central-management bundle?
+    * De we release a new version of i2utils?
 
 ## Notes
 
