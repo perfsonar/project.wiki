@@ -1,3 +1,31 @@
+# February 18, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Dan, Michael, Brian, Eric, Antoine, Ivan, Shawn, Szymon, Valentin, Scott, Sowmya, Mark, Rade, Hakan
+  * Apologies:
+
+## Agenda Topics
+  * 3.5.1 and 3.6 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * 3.5.1 status
+    * Do we include ls-registration-daemon in the central-management bundle?
+    * De we release a new version of i2utils?
+    * Do we package mesh-config-agent perfSONAR_PS::MeshConfig module as a libperfsonar-meshconfig-perl library?
+  * MeshConfig Future 
+  
+## Notes
+  * 3.5.1 and 3.6 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * 3.5.1 status
+    * Do we include ls-registration-daemon in the central-management bundle? 
+     * Yes. Andy will add for redhat, Antoine for Debian
+    * De we release a new version of i2utils?
+     * Yes
+    * Do we package mesh-config-agent perfSONAR_PS::MeshConfig module as a libperfsonar-meshconfig-perl library?
+     * Not for now
+  * MeshConfig Future
+    * Discussed some options for adding private LSes, central MAs, and custom options for new tools
+    * Action: Andy will create some issues and get them added into the 3.6 smartsheet
+
 # February 11, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Rade, Scott, Mark, Brian, Ivan, Antoine, Valentin, Szymon, Sowmya, Hakan
