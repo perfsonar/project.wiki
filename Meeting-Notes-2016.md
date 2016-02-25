@@ -1,3 +1,40 @@
+# February 25, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Dan, Michael, Luke, Mark, Antoine, Ivan, Shawn, Valentin, Scott, Sxymon, Sowmya, Brian
+  * Apologies:
+
+## Agenda Topics
+  * 3.5.1 and 3.6 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * 3.5.1 status
+  * TWAMP
+  * pScheduler Update
+
+## Notes
+  * 3.5.1 and 3.6 Project Planning
+    * New GUI
+      * Andy and Michael are working on fixing caching
+      * Szymon and Michael will coordinate on docs
+    * Testbed
+      * Dan looking at Debian upgrade issue
+    * Debian
+      * All is ready to go, just testing as part of rc  
+    * LS
+      * Sowmya testing some LS changes on ESnet
+    * Open Issues
+      * Only two issues left, both opened yesterday. Andy and Michael are looking, should be fixed in next couple days
+  * 3.5.1 status
+   * A couple smaller issues
+   * Action: Will make the final decision next thursday
+  * TWAMP
+   * There is a patch for OWAMP that needs to be evaluated
+   * Does nto necessarily need to be in OWAMP, but may be path of least resistance
+   * Currently no open source TWAMP tools, but lots of vendors have TWAMP implemented (just not open clients)
+   * Action: Mark will review TWAMP patch
+   * Action: Leads will evaluate cost of various options
+  * pScheduler Update
+   * Mark gave overview of pScheduler
+
 # February 18, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Dan, Michael, Brian, Eric, Antoine, Ivan, Shawn, Szymon, Valentin, Scott, Sowmya, Mark, Rade, Hakan
