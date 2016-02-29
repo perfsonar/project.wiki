@@ -33,11 +33,11 @@ The current rotation includes:
   * January 16-31, 2016: _NA_: Brian, _EU_: Szymon
   * February 1-15, 2016: _NA_: Michael, _EU_: Ivan
   * February 15-29, 2016: _NA_: Andy (Swapped w/ Dan), _EU_: Antoine
-  * March 1-15, 2016: _NA_: Andy, _EU_: Rade
+  * March 1-15, 2016: _NA_: Dan (Swapped with Andy), _EU_: Rade
   * March 16-31, 2016: _NA_: Sowmya, _EU_: Szymon
   * April 1-15, 2016: _NA_: Brian, _EU_: Ivan
   * April 16-30, 2016: _NA_: Michael, _EU_:  Antoine
-  * May 1-15, 2016: _NA_: Dan, _EU_: Rade
+  * May 1-15, 2016: _NA_: Andy (Swapped with Dan), _EU_: Rade
   * May 16-31, 2016: _NA_: Andy, _EU_: Szymon
   * June 1-15, 2016: _NA_: Sowmya, _EU_: Ivan
   * June 16-30, 2016: _NA_: Brian, _EU_: Antoine
