@@ -44,5 +44,5 @@ The current rotation includes:
   * November 16-30, 2016: _NA_: Dan, _EU_: Szymon
   * December 1-15, 2016: _NA_: Andy, _EU_: Ivan
   * December 15-31, 2016: _NA_: Sowmya, _EU_: Antoine
-  * January 1-15, 2016: _NA_: Mark, _EU_: Rade
-  * January 15-30, 2016: _NA_: Brian, _EU_: Szymon
+  * January 1-15, 2017: _NA_: Mark, _EU_: Rade
+  * January 15-30, 2017: _NA_: Brian, _EU_: Szymon
