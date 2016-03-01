@@ -5,12 +5,12 @@ There will be two primary support people at all times, on a .5 month rotation. C
 
 The current rotation includes:
 
-  * Jason Zurawski (Currently Supportis Emeritus)
   * Andy Lake
   * Sowmya Balasubramanian
   * Brian Tierney
   * Dan Doyle
   * Michael Johnson
+  * Mark Feit
   * Ivan Garnizov
   * Rade Martinovic
   * Szymon Trocha
