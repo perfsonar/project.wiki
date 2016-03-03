@@ -1,3 +1,22 @@
+# March 3, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Hakan, Mark, Szymon, Ivan, Trupti, Brian, Sowmya, Scott
+  * Apologies: Antoine, Luke
+
+## Agenda Topics
+  * 3.5.1 and 3.6 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * 3.5.1 release today?
+  * What next?
+
+## Notes
+  * 3.5.1 and 3.6 Project Planning
+    * GUI docs should be ready later today
+    * We will release 3.5.1 today
+  * What next?
+    * Everyone knows there tasks
+    * May rename 3.6 to 4.0
+
 # February 25, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Dan, Michael, Luke, Mark, Antoine, Ivan, Shawn, Valentin, Scott, Sxymon, Sowmya, Brian, Joe B., Trupti
