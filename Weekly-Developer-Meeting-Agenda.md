@@ -1,11 +1,20 @@
 # March 10, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
-  * Attendees: 
-  * Apologies: Andy, Antoine, Szymon, Hakan, Rade (Geant Symposium)
+  * Attendees: Shawn, Brian, Mark, Sowmya, Ivan, Dan, Luke, Soichi
+  * Apologies: Andy, Antoine, Szymon, Hakan, Rade (Geant Symposium), Michael
 
 ## Agenda Topics
   * 3.6 Project Planning
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+
+    * Not many updates, lots of people out, GEANT symposium
+
+    * Brian going to make pass at moving some of open issues into relevant projects, like charting enhancements
+
+  * 3.5.1 release feedback
+    * Not enough clear warning about big changes like FHS moving or synchronized updates
+    * Issues with IP auth based central MAs not working, patch pushed out shortly to address in 3.5.1.1
+    * Possible issues with auto updates to 3.5.1.1 on Debian, still being investigated
 
 ## Notes
 
