@@ -1,7 +1,6 @@
 #Useful Links
 
 ##Project Planning
-* [3.5 Project Plan](https://github.com/perfsonar/project/wiki/3.5-Project-Plan)
 * [Weekly Meeting Agenda](https://github.com/perfsonar/project/wiki/Weekly-Developer-Meeting-Agenda)
 * [Latest Meeting Notes](https://github.com/perfsonar/project/wiki/Meeting-Notes-2016)
 
