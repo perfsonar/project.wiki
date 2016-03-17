@@ -1,3 +1,32 @@
+# March 17, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees:Andy, Ivan, Luke, Dan, Michael, Mark, Ivan, Scott, Valentin
+  * Apologies: Antoine
+
+## Agenda Topics
+  * 3.6 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * Graph security fixes
+  * Toolkit hostname display issue https://github.com/perfsonar/toolkit/issues/106
+
+## Notes
+  * 3.6 Project Planning
+    * Additional Node Metadata
+      * Meeting next week
+    * Charts
+      * Michael started reviewing charts
+    * Endpoint selection
+      * Ivan will send some of exploratory task around
+    * LS Search optimization
+      * Sowmya has started on that
+    * pScheduler
+      * Continues to move forward 
+  * Graph security fixes
+    * Action: Michael will fix these and we will do a new graphs package in a few days
+  * Toolkit hostname display issue https://github.com/perfsonar/toolkit/issues/106
+    * Action: Create issue about creating .example or .default files so developers don't edit them
+    * Action: Make sure noreplace is working the way we think it is and dropping the file back in place
+
 # March 10, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Shawn, Brian, Mark, Sowmya, Ivan, Dan, Luke, Soichi
