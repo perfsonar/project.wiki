@@ -7,6 +7,7 @@
   * 3.6 Project Planning
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
   * Graph security fixes
+  * Toolkit hostname display issue https://github.com/perfsonar/toolkit/issues/106
 
 ## Notes
 
