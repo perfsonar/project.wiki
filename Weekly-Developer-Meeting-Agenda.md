@@ -1,12 +1,12 @@
-# March 24, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/4:00PM CET
+# March 31, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/4:00PM CET
 
   * Attendees:
-  * Apologies: Antoine 
+  * Apologies: 
 
 ## Agenda Topics
   * 3.6 Project Planning
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
-  * Recap of 3.5.1 issues
+
 
 ## Notes
 
