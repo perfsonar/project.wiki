@@ -1,3 +1,42 @@
+# March 24, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/4:00PM CET
+
+  * Attendees: Shawn, Mark, Andy, Ivan, Brian, Valentin, Soichi, Dan, Michael. Soichi, Hakan, 
+  * Apologies: Antoine 
+
+## Agenda Topics
+  * 3.6 Project Planning
+  * Recap of 3.5.1 issues
+  * pScheduler Update
+
+## Notes
+  * 3.6 Project Planning
+    * Additional node metadata
+      * Meeting today after call
+    * MeshConfig GUI
+      * Up for testing. RPM for 6 and 7 ready
+      * Need to talk to Antoine for Debian
+      * Dan plans to throw on testbed
+      * Initially relying on the LS, but within WLCG some people don't publish for policy reasons
+    * Charts
+      * Mostly been working on XSS vulnerability for 3.5.1
+      * Familiarizing with react
+    * LS Search Optiomization
+      * Sowmya working on getting elastic working
+    * MDVPN Monitoring
+      * Waiting on some pScheduler info
+    * pScheduler
+      * Cleaning some stuff upa nd starting tool implementations
+    * MeshConfig enhancements
+        * Action: Create some issues for adding multiple mas and custom options for meshconfig
+  * Recap of 3.5.1 issues
+   * Debian updae issue Antoine sent around. Relatively low impact.
+   * lsregistraion issue that was pretty high impact
+   * sysctl issue thatw as medium impact.
+   * Action: Dan is going to work on getting a nagios instance running and Andy will help come up with some checks
+   * Action: Other integration 
+  * pScheduler Update
+   * Looking at limits
+
 # March 17, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees:Andy, Ivan, Luke, Dan, Michael, Mark, Ivan, Scott, Valentin
