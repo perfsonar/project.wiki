@@ -1,4 +1,13 @@
-# Introduction
+## End user documentation
+
+The results of the experimentation of running perfSONAR on low cost hardware is [documented on our docs website.](http://docs.perfsonar.net/low_cost_nodes.html).
+
+Below is information that predates the redaction of the above documentation.  It is kept for historical reasons only.
+
+
+***
+
+### Exploration
 
 > Here is a summary of various projects exploring the use of perfSONAR on low-cost hardware.
 
