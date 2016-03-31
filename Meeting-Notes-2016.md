@@ -1,3 +1,40 @@
+# March 31, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/4:00PM CET
+
+  * Attendees: Andy, Mark, Hakan, Ivan, Antoine, Eric, Brian, Jorge, Sowmya, Luke, Dan, Michael, Valentin, Szymon
+  * Apologies: 
+
+## Agenda Topics
+  * 3.6 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  
+    * Action; Attach link to smartsheet
+    * Action: Start google document got agenda
+## Notes
+  * 3.6 Project Planning
+    * Build system
+      * Unit tests added for toolkit by Michael
+      * Action: Andy come up with some low hanging fruit nagios test
+    * Additional Node Metadata
+      * Had first meeting, progressing
+    * Charts
+      * Michael fixed XSS bug, testing display issue. Should be ready for RPM soon.
+    * CentOS 7
+      * Valentin starting
+    * Debian 8
+      * Some package clean-up
+    * LS Search optimization
+      * Publisher working, doing subscriber now
+    * pScheduler
+      * Mark has traceroute mostly working, Andy has owping mostly working
+    * MeshConfig
+      * Hakan started looking at issues
+    * Exploratory: VMs
+      * Agreed we will not do VM images right now
+    * Exploratory: endpointSelection
+      * Ivan sent email, is finished. Will copy to google doc and put in folder.
+  * May developer meeting
+    * Action: Andy to start google document with agenda
+
 # March 24, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/4:00PM CET
 
   * Attendees: Shawn, Mark, Andy, Ivan, Brian, Valentin, Soichi, Dan, Michael. Soichi, Hakan, 
