@@ -6,6 +6,8 @@
 ## Agenda Topics
   * 3.6 Project Planning
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * Agenda Bash for May Dev Meeting
+    * https://docs.google.com/document/d/1oD12fPiFAsUqsJ5yiYzU1rTAm50R6FHkDfculLncGD0/edit#heading=h.1vq55rze51zi
   * pScheduler Limits (Mark)
 
 ## Notes
