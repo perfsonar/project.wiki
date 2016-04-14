@@ -1,3 +1,49 @@
+# April 14, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Ivan, Jorge, Mark, Dan, Michael, Valentin, Antoine, Sowmya, Kinsley Dougherty
+  * Apologies: Szymon, Brian
+
+## Agenda Topics
+  * 3.6 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * Agenda Bash for May Dev Meeting
+    * https://docs.google.com/document/d/1oD12fPiFAsUqsJ5yiYzU1rTAm50R6FHkDfculLncGD0/edit#heading=h.1vq55rze51zi
+  * pScheduler Limits (Mark)
+
+## Notes
+  * 3.6 Project Planning
+    * Build system
+     * Michael doing some unit test stuff with mock, will share with Sowmya
+    * MeshConfig GUI
+     * Working with Dan on testing 
+     * Valentin will help with Debian packages
+    * Charts
+     * Working with usability and web designer person
+    * CentOS 7
+     * Got testpoint packages built, some small issues
+     * Tried esmond, has a few issues
+     * Not using Jenkins yet
+    * Debian 8
+     * Decided to put tools in Debian repo. Antoine is leading that effort. 
+    * Endpoint Selection
+     * Andy starting next week on traceroute work
+    * LS Search Optimization
+     * Test elastic instance will be up today
+    * pScheduler
+     * Did some refactoring
+     * Cleaning up CLI
+    * Mesh Config enhancements
+     * Will likely close IPv6 issue
+     * Hakan starting on stats script
+    * Other Issues
+    * Please add your dates if name next to issue
+  * Agenda Bash for May Dev Meeting
+    * Nobody had items to add, but everyone should add questions in comments that they wish to see answered. Do this by end of day Friday.
+    * Monday Andy and Brian will look at agenda and try to assign timeslots. We can review next week.
+    * Decided to add pScheduler day to talk about stuff
+  * pScheduler Limits (Mark)
+    * See Mark's slides
+
 # March 31, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/4:00PM CET
 
   * Attendees: Andy, Mark, Hakan, Ivan, Antoine, Eric, Brian, Jorge, Sowmya, Luke, Dan, Michael, Valentin, Szymon
