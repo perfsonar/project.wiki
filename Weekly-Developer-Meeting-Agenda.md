@@ -1,4 +1,4 @@
-# April 21, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# April 28, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees:
   * Apologies: Szymon
@@ -6,9 +6,6 @@
 ## Agenda Topics
   * 3.6 Project Planning
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
-  * Review agenda for May meeting
-    * https://docs.google.com/document/d/1oD12fPiFAsUqsJ5yiYzU1rTAm50R6FHkDfculLncGD0/edit#heading=h.1vq55rze51zi
-
 
 ## Notes
 
