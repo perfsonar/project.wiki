@@ -1,3 +1,27 @@
+# April 28, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Luke, Dan, Michael, Brian, John H, Ivan, Mark, Hakan, Valentin, Scott, Shawn, Jorge, Valentin, Szymon
+  * Apologies:
+
+## Agenda Topics
+  * 3.6 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * CentOS 7 testpoint support
+## Notes
+  * 3.6 Project Planning
+    * Build System
+       * No update
+    * Node metadata
+     * Updated ls to grab dmidecode info
+    * Automatic test config
+     * Dan and andy been playing with GUI. Dan more to update next week.
+    * Charts
+     * Messing with dependencies, trying to get past Node.js learning curve
+     * Action: Move toolkit issues to own heading
+    * Andy disconnected so missed the rest
+  * CentOS 7 testpoint support
+    * tools we can do early, but should probably wait on testpoint so we don't have to support regular-testing
+
 # April 14, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Ivan, Jorge, Mark, Dan, Michael, Valentin, Antoine, Sowmya, Kinsley Dougherty
