@@ -22,6 +22,52 @@
   * CentOS 7 testpoint support
     * tools we can do early, but should probably wait on testpoint so we don't have to support regular-testing
 
+# April 21, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Ivan, Eric, Mark, Scott, Brian, Valentin, Rade, Pete Robinson, Jorge, Soraya, Hakan, Luke, Michael, Dan, Sowmya, Kingsley, Antoine
+  * Apologies: Szymon
+
+## Agenda Topics
+  * 3.6 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * Review agenda for May meeting
+    * https://docs.google.com/document/d/1oD12fPiFAsUqsJ5yiYzU1rTAm50R6FHkDfculLncGD0/edit#heading=h.1vq55rze51zi
+  * pScheduler command-line
+
+## Notes
+  * 3.6 Project Planning
+    * Note: Next week Kingsley wills tart doing the smartsheet for Soraya
+    * Build system
+      * Some movement on unit tests
+    * Node metadata
+      * Will update at May meeting
+    * Charts
+      * Michael meeting with usability person today.
+      * Playing around with react stuff, found some issues and working with ESnet guys to resolve
+      * Michael will review graphs issues and will try to add dates. Some will be handled by the react stuff. Could make subtasks of react stuff
+    * CentOS 7
+      * has many of packages built, few outstanding issue on list
+    * Debian 8
+      * Talking to official Debian repo manager
+    * Endpoint selection
+      * Starting on traceroute analysis design
+      * Scott will update bootstrap dates
+    * Extras framework
+      * Will revisit after May meeting
+    * LS search optimization
+      * Elastic search instance deployed on ESnet
+    * MaDDash 2.0
+      * Andy needs o get in touch with Gabrielle
+    * MD-VPN 
+      * Moving auto-test configuration to future release section
+    * pScheduler
+      * CLI working now
+      * trace and owping tools progressing
+  * Review agenda for May meeting
+    * See google doc
+  * pScheduler command-line
+    * Mark presented slides
+
 # April 14, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Ivan, Jorge, Mark, Dan, Michael, Valentin, Antoine, Sowmya, Kinsley Dougherty
