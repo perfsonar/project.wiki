@@ -1,3 +1,5 @@
+[![Build Status (Debian)](https://perfsonar-dev3.grnoc.iu.edu/jenkins/buildStatus/icon?job=ls-registration-daemon-debian-source)](https://perfsonar-dev3.grnoc.iu.edu/jenkins/view/Debian/job/ls-registration-daemon-debian-source/)
+
 ## Building Debian packages for perfSONAR
 Debian packaging for perfSONAR tools is described in [Debian Packaging Guidelines](https://github.com/perfsonar/project/wiki/Debian-Packaging-Guidelines).
 
