@@ -1,3 +1,36 @@
+# May 5, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Mark, Antoine, Scott, Marcos, Jorge, Shawn, Sowmya, Dan, Michael, Luke, Valentin
+  * Apologies: Brian, Ivan
+
+## Agenda Topics
+  * 3.6 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+
+## Notes
+  * 3.6 Project Planning
+    * Build system
+     * EL7 builds repo now setup by Andy, Dan transitioning packages to that
+     * Dan worked/working through a few issues with Valentin, Andy and Antoine
+    * Metadata
+     * New LS reg daemon grabbing dmidecode info
+    * Charts
+     * Talking to ESnet guys on a few missing features
+     * Usability person done
+     * Web designer started
+    * Toolkit
+     * Subproject added to smartsheet
+    * CentOS 7
+     * A good chuck of packages done, will do pull request to merge into master
+     * Some Jenkins build issues but esmond builds locally
+     * MaDDash next
+    * Endpoint selection
+     * Prep for next week
+    * LS optimization and privacy 
+     * not much to update, will resume next week
+    * pScheduler
+     * Traceroute working, working on paris-traceroute today
+
 # April 28, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Luke, Dan, Michael, Brian, John H, Ivan, Mark, Hakan, Valentin, Scott, Shawn, Jorge, Valentin, Szymon
