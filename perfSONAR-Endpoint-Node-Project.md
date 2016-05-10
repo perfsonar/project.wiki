@@ -44,5 +44,6 @@ If you have any questions or comments please contact one of the following:
   * John Hicks - (jhicks at internet2.edu)
   * Antoine Delvaux - (adelvaux at man.poznan.pl)
   * Michael Johnson - (mj82 at grnoc.iu.edu)
+  * Scott Chevalier - (schevali at iu.edu)
 
 Or just write to the perfSONAR users group:  perfsonar-user at internet2.edu
