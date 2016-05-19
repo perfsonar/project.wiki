@@ -1,3 +1,36 @@
+# May 19, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Scott, Hakan, Mark, Jorge, Sowmya, Antoine, Luke, Michael
+  * Apologies: Brian, Dan, Eric
+
+## Agenda Topics
+  * 3.6 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+
+## Notes
+  * 4.0 Project Planning
+   * Auto test configuration
+    * Brian has a few people that want to test
+   * Charts
+    * Michael working on getting base infrastructure in place
+   * CentOS 7
+    * Valentin starting on toolkit, has some initial pull requests submitted
+   * Debian 8
+    * Antoine working on ARM64 build
+   * Endpoint selection
+    * Andy committed initial code to github in the pslocate repo
+   * LS search optimization
+    * Updated ps-east and ps-west to test fixes for issues with renews
+    * Tweaking prune threshold and DB cleanup as well
+    * Will look at adding more hosts to elasticsearch cache after that is cleared-up
+   * pScheduler
+    * Started on limits prototype. Will show next week.
+   * Meshconfig enhancements
+    * Hakan working on stats
+  * Jenkins and GitHub proposal
+   * Antoine suggested we explore using GitHub accounts to manage jenkins authorization. The private cert was the hold-up before but that has been addressed. 
+   * Group thought at high-level it sounded good, but need Dan to hammer out details
+  
 # May 5, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Mark, Antoine, Scott, Marcos, Jorge, Shawn, Sowmya, Dan, Michael, Luke, Valentin
