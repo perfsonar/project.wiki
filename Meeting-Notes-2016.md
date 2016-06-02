@@ -1,3 +1,93 @@
+# June 2, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Scott, Dan, Michael, Andy, Hakan, Mark, Ivan, Brian
+  * Apologies: Szymon, Luke
+
+## Agenda Topics
+  * 4.0 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+   
+## Notes
+  * 4.0 Project Planning
+    * Build System
+      * Github auth working for jenkins
+   * MeshConfigGUI
+      * A few interested testers
+      * Need to touchbase on mod_wsgi
+   * Charts
+      * Progresisng
+   * Kernel
+      * Ran into some issue with latest kernel, but finishing
+   * CentOS 7
+      * Pull request for toolkit package
+   * ELK
+      * Dan doing some ELK for anoteh rproject, some synergy there 
+   * LS
+      * Andy and Sowmya debugging duplicate host issue. Pushed out some small fixes as a result. Looks like progress 
+   * pScheduler
+     * Working on Ping tool.
+   * Mesh Config
+     * Andy working on some updates
+     * Hakan uploaded first version of stats tool
+     
+# May 26 , 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+## Notes
+
+  * Build System
+    * a bit behind schedule on debian repository
+    * not much progress on unit testing
+
+  * Additional Node metadata
+    * most low hanging fruit has been dealt with
+    * lots blocked on VM task 
+    * several things dropped from original scope
+
+  * Automatic Test Configuration
+    * mesh config gui doesn't play well with esmond on the same machine on EL6, Soichi working on it
+    
+  * Graphs
+    * moving a bit slowly, running into limitations on graphs and working with esnet devs to add desired features
+    * design work finished
+
+  * Toolkit
+    * ability to select tools, a few more options shown up
+
+  * CentOS7
+    * pull request pending for review of htpasswd file instead of shadow auth
+    * need to update documentation for how to manage accounts in new style
+    * talk about incorporating user management into the webui
+
+  * Debian8
+    * not much to report here   
+
+  * ELK
+    * not much to report here
+
+  * Extras Framework
+    * hasn't started yet
+
+  * LS Search Optimization
+    * going more slowly than expected
+    * issue with duplicate records, meeting later to try and figure that out
+    * fixed bug with timestamps not updating
+    * I2 considering standing up some LS mirrors, not finalized yet
+
+  * pScheduler
+    * time spent on limits
+    * plan to knock out round trip time
+    * question about support for pre-emption support, might be difficult but desired
+  
+  * Mesh Config Enhancements
+    * no updates
+
+  * Jenkins Build Authentication
+    * Dan and Antoine to work on moving perfsonar-dev3 auth from apache basic to github based
+
+  * New Kernel
+    * Michael working on building new kernel, not applying cleaning but working through them. So far not too bad.
+   
+
 # May 19, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Scott, Hakan, Mark, Jorge, Sowmya, Antoine, Luke, Michael
