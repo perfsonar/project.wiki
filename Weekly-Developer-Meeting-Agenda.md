@@ -19,7 +19,7 @@ Join from a dial-in phone:
 
 Join from a H.323/SIP room system:
 
-> Dial: 4.34.125.155 (US East) or 4.35.64.154 (US West)
+> Dial: 162.255.36.11 (US East) or 162.255.37.11 (US West)
 > Meeting ID: 222 169 727
 
-For example: 222169727@4.34.125.155
+For example: 222169727@162.255.36.11
