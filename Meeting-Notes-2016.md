@@ -1,3 +1,53 @@
+# June 9, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Hakan, Ivan, Brian, Mark, Sowmya, Shawn, Rade, Valentin, Luke, Dan, Michael
+  * Apologies: Szymon
+
+## Agenda Topics
+  * 4.0 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * iperf3 follow-up
+  * pScheduler limits
+  
+## Notes
+  * 4.0 Project Planning
+    * Build System
+      * No update
+    * Metadata
+      * No update
+    * Auto Test Config
+      * MeshConfig GUI, want to deploy on OSG. Shawn working on that.
+    * Charts
+      * Visual design mostly done
+      * New react lib coming that will help
+    * Toolkit
+      * New Update
+    * CentOS 7
+      * Working on NetInstall ISOs. Need to update repo path.
+    * Debian 8
+      * No updates
+    * ELK
+      * Doing same thing on another project, so some synergies
+    * Endpoint Selection
+      * No updates
+    * Extras
+      * Action: Leads to discuss 
+    * LS Search Optimization
+      * Getting back up to speed from vacation
+      * Will push out LS update today and let people to know when to update
+    * MaDDash 2.0
+      * Andy met with gabriele, updated smartsheet withs ome more specific tasks
+    * pScheduler
+      * Working on paris-traceroute, need a different test likely since output is vastly different
+      * Working on some CentOS 7 issues  
+  * iperf3 follow-up
+    * Announcement went out yesterday
+    * I2, GEANT and ESnet have all updated to patched version
+  * pScheduler
+    * Discussed what we want to do about machines way offset. Decided that a second or two will be tolerated but for now not much more than that
+    * Discussed automatically removing tests that fail too often. Decided not to do this.
+    * Limits shown
+
 # June 2, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Scott, Dan, Michael, Andy, Hakan, Mark, Ivan, Brian
