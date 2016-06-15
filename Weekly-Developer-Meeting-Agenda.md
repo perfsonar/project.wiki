@@ -8,6 +8,7 @@
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
   * I2 Lookup Service Update (Mark)
   * pScheduler Limits follow-up (Mark)
+  * Additional pScheduler test ideas (Mark)
 
 ## Notes
 
