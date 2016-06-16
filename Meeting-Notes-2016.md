@@ -1,3 +1,58 @@
+# June 16, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Hakan, Mark, Ivan, Eric, Scott, Luke, Michael, Dan, Valentin
+  * Apologies: Szymon, Sowmya
+
+## Agenda Topics
+  * 4.0 Project Planning
+  * I2 Lookup Service Update (Mark)
+  * pScheduler Limits follow-up (Mark)
+  * Additional pScheduler test ideas (Mark)
+
+## Notes
+  * 4.0 Project Planning
+    * Build System
+     * No updates
+     * CentOS 7 host in test bed
+    * Metadata
+     * No updates
+    * Auto Test Configuration
+     * Debian packaging remaining, people starting to test
+    * Charts
+     * Ne ESnet chart library coming out
+     * Working on pulling data on the client side
+     * May need to adjust schedule
+    * Toolkit
+     * Lisa been working on advanced tab
+    * CentOS 7
+     * Added pull requests on ISO
+    * Debian 8
+      * No updates
+    * ELK
+      * No updates
+    * Endpoint Selection
+      * No updates
+    * Extras
+      * No updates
+    * LS Search Optimization
+      * New LS version out
+    * MaDDash
+      * A bunch of progress on this front. Generalized rules, have config file, integrated with meshconfig
+      * Add a few small UI updates to utilize this is next task
+      * Also will do a 1.5 release with features done for I2
+    * pScheduler
+      * Mostly working on implementing limits
+    * MeshConfig
+      * No updates
+    * Issues
+      * No updates
+  * I2 Lookup Service Update (Mark)
+    * Progressing
+  * pScheduler Limits follow-up (Mark)
+    * A few syntax updates
+  * Additional pScheduler test ideas (Mark)
+     * NTP tool? if mark has time
+
 # June 9, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Hakan, Ivan, Brian, Mark, Sowmya, Shawn, Rade, Valentin, Luke, Dan, Michael
