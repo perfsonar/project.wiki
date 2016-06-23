@@ -1,3 +1,54 @@
+# June 23, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Ivan, Szymon, Hakan, Luke, Dan, Michael, Antoine
+  * Apologies: Valentin, Brian, 
+
+## Agenda Topics
+  * 4.0 Project Planning
+  * MaDDash 2.0 Preview (Andy)
+  * TWAMP
+
+## Notes
+  * 4.0 Project Planning
+    * Build System
+     * Nu updates, Antoine on travel
+    * Metadata
+     * No updates
+    * Auto Test Configuration
+     * No updates
+    * Charts
+     * Going well, updatingt o new chart library
+     * Figured out a way to plot failure on correct test type
+     * Rest of it should fall in place, but date may not be 7/12
+    * Toolkit
+     * Lisa working on test result listing
+    * CentOS 7
+     * No updates
+    * Debian 8
+      * No updates
+    * ELK
+      * Started on proof of concept, may have something to show next week
+    * Endpoint Selection
+      * No updates
+    * Extras
+      * No updates
+    * LS Search Optimization
+      * Sowmya tackling subscribe issues next week
+    * MaDDash
+      * See demo, UI integration done
+    * pScheduler
+      * Mark working on limits
+    * MeshConfig
+      * No updates
+    * Issues
+      * No updaes
+  * MaDDash 2.0 Preview (Andy)
+    * Show new interface
+    * Suggestion on limiting who can see certain solutions
+    * Suggestion on looking at analyzing patterns across multiple dashboards
+  * TWAMP
+    * Confirmed no new discussion since February and will make sure it is on project managers plate for future release 
+    
 # June 16, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Hakan, Mark, Ivan, Eric, Scott, Luke, Michael, Dan, Valentin
