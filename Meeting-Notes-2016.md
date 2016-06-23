@@ -11,7 +11,7 @@
 ## Notes
   * 4.0 Project Planning
     * Build System
-     * Nu updates, Antoine on travel
+     * No updates, Antoine on travel this past week
     * Metadata
      * No updates
     * Auto Test Configuration
