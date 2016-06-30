@@ -1,3 +1,61 @@
+# June 30, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Hakan, Mark, Valentin, Ivan, Brian, Szymon, Eric, Antoine, Luke, Dan, Michael
+  * Apologies: 
+
+## Agenda Topics
+  * 4.0 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * LS stability
+    * Impact of LS stability on nodes visibility in ServiceDirectory
+    * Possible actions to improve
+    * ps-west
+  * Java 8 for Debian and Ubuntu
+    * Needed for MaDDash 2.0?
+    * Not available in official Debian and Ubuntu repos.
+## Notes
+* 4.0 Project Planning
+    * Build System
+     * No updates, won't block release
+    * Metadata
+     * Action: Brian and Andy will review what is left to be done
+    * Auto Test Configuration
+     * No updates
+    * Charts
+     * Visual design mostly done
+     * Working through library issues
+    * Toolkit
+     * No updates
+    * CentOS 7
+     * migration scripts working
+     * action: andy needs to merge to get to 100%
+    * Debian 8
+      * 3.5.1 can probably move to final
+    * ELK
+      * No updates
+    * Endpoint Selection
+      * No updates
+    * Extras
+      * Action: Decided to do that. Andy will carve
+    * LS Search Optimization
+      * Working on subscribe stuff more
+    * MaDDash
+      * Adding some features based on feedback. Main one right now is native email notifications
+      * Acion: Andy and Michael will coordinate on a new default color pallete
+      * Action: Andy will hand to Jeff Hagley to test as well
+    * pScheduler
+      * Limits wrapping-up
+    * MeshConfig
+      * No updates
+    * Issues
+      * No updates
+  * LS stability
+    * ps-east had memory issue, that was fixed
+    * Action: Sowmya to take GEANT LS out of bootstrap until updated
+    * Action: Sowmya to request DNS redirect of ps-west to ps-east temporarily and remove ps-west from bootstrap for weekend
+  * Java 8 for Debian and Ubuntu
+    * Action: Andy to explore 1.7, if too hard fallback to one of Antoine's suggestions
+
 # June 23, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Ivan, Szymon, Hakan, Luke, Dan, Michael, Antoine
