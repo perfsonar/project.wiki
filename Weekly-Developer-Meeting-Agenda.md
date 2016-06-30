@@ -9,6 +9,9 @@
   * LS stability
     * Impact of LS stability on nodes visibility in ServiceDirectory
     * Possible actions to improve
+  * Java 8 for Debian and Ubuntu
+    * Needed for MaDDash 2.0?
+    * Not available in official Debian and Ubuntu repos.
 
 ## Notes
 
