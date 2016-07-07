@@ -1,3 +1,53 @@
+# July 7, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Dan, Michael, Antoine, Kingsley, Hakan, Dan, Michael, Mark, Valentin
+  * Apologies: Sowmya, Brian, Luke
+
+## Agenda Topics
+  * 4.0 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * Security Issue
+  * Preparing for 4.0 upgrade
+    * Will bwctl be kept for backward compatibility?
+    * Will centralized MA need to be upgraded to 4.0 at the same time the MP are upgraded to 4.0?
+
+## Notes
+  * 4.0 Project Planning
+    * Build System
+      * Dates have been updated
+    * Additional node Metadata
+      * Need to review what if anything needs to be done
+    * Charts
+      * Pushed back dates, been dealing with React issues
+    * Auto Test Config
+      * Action: Andy to reach out to Soichi 
+    * Toolkit
+      * Lisa working on test listing
+    * CentOS 7
+      * Valentin has working migration scripts and documented on wiki
+    * Debian 8
+      * Dates updated
+    * ELK
+      * No updates
+    * Endpoint Selection
+      * No updates
+    * Extras
+      * Andy needs to finish this
+    * LS Search optimization
+      * See sowmya email. New LS version next week with configurable memory settings.
+    * MaDDash
+      * Andy implemented selectable colors in webui. Also changed default colors to more color-blind friendly versions
+    * pScheduler
+      * Early stages with Debian
+      * Met with pundit guys
+      * Finishing up limits
+  * Security updates
+    * Issues reported
+    * Antoine and Andy got patches and packages built this morning
+    * Andy will work with Antoine and Luke to get message out today
+   * Preparing for 4.0 upgrade
+     * MA will be backward compatible
+
 # June 30, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Hakan, Mark, Valentin, Ivan, Brian, Szymon, Eric, Antoine, Luke, Dan, Michael
