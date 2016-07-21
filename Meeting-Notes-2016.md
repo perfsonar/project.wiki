@@ -1,3 +1,37 @@
+# July 21, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Shawn, Valentin, Hakan, Mark, Ivan, Antoine, Dan, Michael, Eric, Brian 
+  * Apologies: Szymon
+
+## Agenda Topics
+  * 4.0 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * Esmond and CORS discussion (added by Michael)
+
+## Notes
+  * 4.0 Project Planning
+    * Node metadata
+      * Action: Andy needs to verify with Brian if anything left to do
+    * Charts
+      * Closed a few issues, moviing forward
+    * CentOS 7
+      * Action: Valentin will send around ISOs
+      * Action: Dan will get CentOS 7 VM
+    * LS Search Optimization
+      * Sowmya closed issues, added some detail to a few more
+    * MaDDash 2.0
+      * In testing phase, Andy has give to a handful of people
+      * Will do wider RC next week assuming all goes well
+    * pScheduler
+      * Did first interdomain test
+      * Limits are ready, rething one aspect potentially
+      * Dan working on throughput test
+      * Andy cleaning-up latency
+    * Documentation
+      * Andy added documentation task, please review
+  * Esmond and CORS discussion (added by Michael)
+   * Action: Michael will submit a pull request with change to Apache config
+
 # July 7, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Dan, Michael, Antoine, Kingsley, Hakan, Dan, Michael, Mark, Valentin
