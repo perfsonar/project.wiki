@@ -1,3 +1,33 @@
+# July 28, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Mark, Ivan, Scott, Dan, Michael, Brian, Valentin, Hakan, Antoine, Luke
+  * Apologies: 
+
+## Agenda Topics
+  * 4.0 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+
+## Notes
+  * 4.0 Project Planning
+    * Build System
+    * Metadata
+      * Action: Verify there is a gui issue
+      * Action: Move to future
+      * Action: Verify there is a json vs ls sync issue
+    * Auto Test Config
+      * Action: Needs to get ahold of Soichi
+    * Charts
+      * Wondering what status of cache is
+      * Action: Double check CORS pull request
+    * Toolkit
+      * Closed a few issues, Michael needs to check on OWAMP list
+    * CentOS 7
+      * All packages built, want to push a few into staging
+    * MaDDash
+      * Fixed a few more bugs, waiting to hear on colors
+    * pScheduler
+      * Initial docker container setup, people can experiment
+
 # July 21, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Shawn, Valentin, Hakan, Mark, Ivan, Antoine, Dan, Michael, Eric, Brian 
