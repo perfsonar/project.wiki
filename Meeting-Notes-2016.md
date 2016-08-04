@@ -1,3 +1,34 @@
+# August 4, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Szymon, Dan, Michael, Jorge, Mark, Eric, Hakan, Antoine, Sowmya
+  * Apologies: 
+
+## Agenda Topics
+  * 4.0 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+
+## Notes
+  * 4.0 Project Planning
+    * Charts
+      * On track for having something working soon
+    * CentOS 7
+      * Seems to be working, Andy been testing. Valentin on vacation.
+    * LS Search
+      * Sowmya back from travel, fixings ome stuff up
+    * MaDDash
+      * testing going really well. A few visual tweaks based on feedback and doc updates
+    * pScheduler
+      * Runs on toolkits now. CentOS 6 in Internet2-repo-nightly, can do yum update or yum install. CentOS 7 works, but currently RPMs in repo don't because Jenkins did something funny with them. 
+      * Bundles should all work by end of day.
+      * Archiving to esmond works
+      * Error messaging re-worked
+      * Docker image
+      * Working on install docs
+  * RC1 status
+    * Have pScheduler working on toolkits. CentOS 7 seems to be working. Regular testing and getting charts are next big things
+  * Pundit archiver meeting
+    * Mark and pundit team met earlier in week. Result was very positive, went well. Jorge confirms.
+      
 # July 28, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Mark, Ivan, Scott, Dan, Michael, Brian, Valentin, Hakan, Antoine, Luke
