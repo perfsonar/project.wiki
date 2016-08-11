@@ -1,3 +1,41 @@
+# August 11, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Luke, Michael, Andy, Shawn, Hakan, Mark, Soraya, Antoine, Sowmya
+  * Apologies: Szymon, Brian, Dan
+
+## Agenda Topics
+  * 4.0 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * RC1 status
+  * Presentation at DEFCON
+
+## Notes
+  * 4.0 Project Planning
+    * MeshConfig GUI
+      * Shawn has been testing
+      * Action: Andy will bring up support situation with Brian for future leads call
+    * Charts
+      * Still on track
+    * LS
+      * Working on clean-up threads, work progressing
+    * MaDDash
+      * Lots of good feedback, just a few tweaks and docs left
+    * pScheduler
+      * Mark working on powstream
+      * Works out of nightly now but does not do regular testing
+      * Andy working on meshconfig, Mark working on changes for powstream, so on track for getting regular testing in the mix
+    * MeshConfig
+      * andy working on prep for pScheduler
+      * Shawn asked good questions about how meshconfig will handle custom props and setting MAs
+    * Misc Issues
+      * andy bumping priority of ls reg getting changes without restart
+    * Docs
+      * pscheduler user guide on wiki
+  * RC1 status
+    * Summary of above, marching toward regular testing support in pScheduler.
+  * Presentation at DEFCON
+    * Recap of what was discussed on mailing list mostly
+
 # August 4, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Szymon, Dan, Michael, Jorge, Mark, Eric, Hakan, Antoine, Sowmya
