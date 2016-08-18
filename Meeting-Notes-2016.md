@@ -1,3 +1,43 @@
+# August 18, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Brian, Mark, Marcos, Sowmya, Antoine, Szymon, Eric
+  * Apologies:
+
+## Agenda Topics
+  * 4.0 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * RC1 status
+
+## Notes
+  **Lots of people on vacation so have sections where lead attended and had updates**
+  * 4.0 Project Planning
+    * Auto Test Configuration
+      * Need to figure our short-term and long-term support model
+      * Action: Andy will take a closer look at code and see what it takes to update what we need
+    * LS Search optimization
+      * Working on cache deployment and clean-up in subscriber
+    * MaDDash
+      * A few minor tasks, more or less good to go
+    * pScheduler
+      * powstream just about working. mark handed-over to andy Tuesday, should be committed today
+    * MeshConfig
+      * Andy started on pscheduler work right before starting on powstream. Will swap back in after powstream done
+
+## Where
+Please click this URL to start or join. https://ESNet.zoom.us/j/222169727
+
+Join from a dial-in phone:
+> Dial: +1 (415) 762-9988 or +1 (646) 568-7788
+> Meeting ID: 222 169 727
+> International numbers available: https://ESNet.zoom.us/zoomconference
+
+Join from a H.323/SIP room system:
+
+> Dial: 162.255.36.11 (US East) or 162.255.37.11 (US West)
+> Meeting ID: 222 169 727
+
+For example: 222169727@162.255.36.11
+
 # August 11, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Luke, Michael, Andy, Shawn, Hakan, Mark, Soraya, Antoine, Sowmya
