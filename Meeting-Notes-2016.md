@@ -1,3 +1,39 @@
+# August 25, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Brian, Valentin, Mark, Andy, Soraya, Luke, Michael, Dan, Antoine
+  * Apologies: Hakan
+
+## Agenda Topics
+  * 4.0 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * RC1 status
+
+## Notes
+  * 4.0 Project Planning
+    * MeshConfig GUI
+      * Andy still needs to review this
+    * Charts
+      * Charts on track, hopefully have something to show next week
+    * Toolkit
+      * NIC counters on dashboard
+      * Add new metadata to GUI
+    * CentOS 7
+      * perl-shared needs a merge
+    * Debian 8
+      * New version of ls-registration-daemon
+    * ELK
+      * Dan just got back from vacation
+    * pScheduler
+      * Background stuff working
+      * Have powstream dashboard
+    * MeshConfig
+      * Working on pscheduler support
+    * Misc Issues
+      * LS now picks-up changes without restart
+  * RC1 status
+    * On track
+    * Would like to have all major changes committed by two weeks from tomorrow
+
 # August 18, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Brian, Mark, Marcos, Sowmya, Antoine, Szymon, Eric
