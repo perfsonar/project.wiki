@@ -1,3 +1,30 @@
+# September 1, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Szymon, Valentin, Mark, Brian, Ivan, Antoine
+  * Apologies:
+
+## Agenda Topics
+  * 4.0 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * RC1 status
+
+## Notes
+  * 4.0 Project Planning
+    * MeshConfig
+      * Andy needs to look at effort
+    * Graphs
+      * Hit a few snags, Michael thinks he has some ideas to get around it
+    * CentOS 7
+      * need to update mesh
+    * pScheduler
+      * Fixing bugs
+    * meshConfig
+     * working with pscheduler
+     * also takesover local tasks for things like GUI and manual tests
+     * Incidentally Toolkit GUI now working with pScheduler
+  * RC1 status
+    * In good shape, andy will likely push RPMs to staging next week so testbed hosts can start testing
+
 # August 25, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Brian, Valentin, Mark, Andy, Soraya, Luke, Michael, Dan, Antoine
