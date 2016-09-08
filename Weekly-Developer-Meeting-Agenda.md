@@ -6,6 +6,7 @@
 ## Agenda Topics
   * 4.0 Project Planning
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+    * Charts demo: http://perfsonar-dev.grnoc.iu.edu/perfsonar-graphs/?source=140.182.44.162&dest=ps-test.bldc.grnoc.iu.edu&url=http%3A%2F%2Fperfsonar-dev.grnoc.iu.edu%2Fesmond%2Fperfsonar%2Farchive%2F
   * RC1 status
 
 ## Notes
