@@ -1,3 +1,25 @@
+# September 15, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Scott C, Scott H, Valentin, Ivan, Mark, Hakan, Rade, Brian, Szymon, Antoine, Michael, Dan
+  * Apologies:
+
+## Agenda Topics
+  * 4.0 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * RC1 status
+  
+## Notes
+  * RC1 status
+    * Discussed recent emails of people pointing at staging being surprised by update. Agreed they shouldn't be and that if anything this only affects a handful of hosts.
+    * >30 hosts in lookup service running 4.0
+    * Seems to be going quite well, cleaning-up a few packaging issues
+    * Shooting for next thursday
+    * Debian will hopefully be ready by then
+    * Andy working on isos, ran into a few packaging issues
+  * 4.0 Project Planning
+    * Ran through items, not much discussed beyond what was in rc1 status
+    * Will need to evaluate RC2 tasks that we know and as they come in to make sure we are still on track
+
 # September 1, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Szymon, Valentin, Mark, Brian, Ivan, Antoine, Eric, Dan, Michael, Luke
