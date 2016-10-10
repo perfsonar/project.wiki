@@ -7,7 +7,7 @@
   * RC status
   * 4.0 Project Planning
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
-
+  * should we make ping and traceroute background tasks? 
 
 ## Notes
 
