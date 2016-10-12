@@ -5,10 +5,9 @@
 
 ## Agenda Topics
   * RC status
+    * RC and GA schedule, with attention to how much we want to dodge SC and the holidays.  (Mark)
   * 4.0 Project Planning
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
-    * RC and GA schedule, with attention to how much we want to dodge SC and the holidays.  (Mark)
-  * should we make ping and traceroute background tasks? 
 
 ## Notes
 
