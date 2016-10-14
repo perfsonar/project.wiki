@@ -1,11 +1,10 @@
-# October 13, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# October 20, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: 
   * Apologies:
 
 ## Agenda Topics
   * RC status
-    * RC and GA schedule, with attention to how much we want to dodge SC and the holidays.  (Mark)
   * 4.0 Project Planning
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
 
