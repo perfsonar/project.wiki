@@ -1,3 +1,32 @@
+# October 13, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Matt, Ivan, Hakan, Scott H, Eric, Scott C, Luke, Michael, Dan, Antoine, Valentin
+  * Apologies: Brian
+
+## Agenda Topics
+  * RC status
+    * RC and GA schedule, with attention to how much we want to dodge SC and the holidays.  (Mark)
+  * 4.0 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+
+## Notes
+  * RC status
+    * Top priority is getting things stable. Right now they aren't as stable as we'd like them but a slew of changes coming in that could fix that. 
+    * Likely final will not be out by pre-SC, more likely end of November early december but we need to see how next few weeks go
+  * 4.0 Project Planning
+    * MeshConfig GUI
+      * Andy exchanging emails with Shawn and Soichi today about when Soichi can start. Looks like there is a good chance we can get something.
+    * Charts
+      * Moved around dates, picking back up on it now
+    * Debian
+      * In touch with Debian repo developer about getting a few of the basic packages into the main repo
+    * pScheduler
+      * Mostly bug fixes, focusing on stabilizing 
+    * MeshConfig
+      * Andy focusing on this and gettings tuff to point where we are happy with it
+    * Docs
+      * Szymon making lots of progress on docs
+
 # September 15, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Scott C, Scott H, Valentin, Ivan, Mark, Hakan, Rade, Brian, Szymon, Antoine, Michael, Dan
