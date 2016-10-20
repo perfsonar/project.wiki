@@ -1,3 +1,21 @@
+# October 20, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Scott H, Eric, Ivan, Mark, Luke, Dan, Michael, Hakan, Szymon, Jorge, Antoine
+  * Apologies:
+
+## Agenda Topics
+  * RC status
+  * 4.0 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+
+## Notes
+  * RC status
+    * Still planning to do something for 10/31
+    * Mark is working on default limits feature, everything else basically bug fixes
+    * Will remind people of release scheduler when we do rc2 announcement
+  * 4.0 Project Planning
+    * Updates mostly captured in discussion above
+  
 # October 13, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Matt, Ivan, Hakan, Scott H, Eric, Scott C, Luke, Michael, Dan, Antoine, Valentin
