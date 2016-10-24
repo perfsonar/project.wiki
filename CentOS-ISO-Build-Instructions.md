@@ -8,7 +8,7 @@ This page contains information about building the NetInstall and Full Install IS
 First you will need to install some pre-requisite packages by running the following on your build host:
 
 ```bash
-yum install genisoimage yum yum-utils createrepo mkisofs wget git
+yum install genisoimage yum yum-utils createrepo mkisofs wget git syslinux
 ```
     
 Next you will need to checkout the [toolkit-building](http://github.com/perfsonar/toolkit-building) git repository:
