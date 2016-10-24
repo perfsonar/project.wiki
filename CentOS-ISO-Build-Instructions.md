@@ -45,10 +45,9 @@ The first command builds an x86_64 ISO and the second builds an i386 ISO. The IS
 Building the Full Install ISO requires first building a chroot environment. You only need to do this the first time you build the ISO on the host. You may use the same chroot for multiple run of the ISO building script.  In the **toolkit-building** directory, run the following command::
 
 ```
-./build_chroot.sh /path/to/chroot/directory x86_64
-./build_chroot.sh /path/to/chroot/directory i686
+./build_chroot.sh /path/to/chroot/directory x86_64 7
 ```
-This will create a new chroot environments for both x86_64 and i686(i386). **NOTE: For 32-bit architectures you must give i686 when building the chroot as you will not get all the necessary packages if you specify i386**.
+This will create a new CentOS 7 chroot environments for x86_64. **NOTE: For 32-bit architectures you must give i686 when building the chroot as you will not get all the necessary packages if you specify i386**.
 
 **NOTE**: /proc and /dev are mounted in the chroot environment, so don't just do an
 "rm -rf" of the directory if you want to get rid of it. Make sure you unmount
