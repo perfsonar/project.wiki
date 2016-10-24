@@ -32,8 +32,7 @@ This branch points at additional testing yum repositories used for the pre-relea
 To build the NetInstall, from the **toolkit-building** directory run the following **as root**::
 
 ```bash
-./scripts/build_netinstall.sh --arch x86_64
-./scripts/build_netinstall.sh --arch i386
+./scripts/build_netinstall.sh --arch x86_64 --os-version 7 --ps-version 4.0rc1
 ```
     
 The first command builds an x86_64 ISO and the second builds an i386 ISO. The ISOs can be found in the toolkit-building/resources directory. There is also an optional --iso option that can be specified to point at a different CentOS ISO than the default. The default action is to download the CentOS netinstall image from linux.mirrors.es.net and place it in the toolkit-building/resources directory if it doesn't already exist.
@@ -64,8 +63,7 @@ rm -rf /path/to/chroot/directory
 To build the Full Install ISO, from the **toolkit-building** directory run the following **as root**:
 
 ```bash
-./build_fulldvd.sh --arch x86_64 --chroot /path/to/chroot/directory
-./build_fulldvd.sh --arch i386 --chroot /path/to/chroot/directory
+./build_fulldvd.sh --arch x86_64 --chroot /path/to/chroot/directory --os-version 7 --ps-version 4.0rc1
 ```
 
-The commands above will place ISOs for the target architecture in the toolkit-building/resources directory when complete. There is also an optional --iso option that can be specified to point at a different CentOS ISO than the default. The default action is to download the CentOS minimal install image from linux.mirrors.es.net and place it in the toolkit-building/resources directory if it doesn't already exist.
+The command above will place ISOs for the target architecture in the toolkit-building/resources directory when complete. There is also an optional --iso option that can be specified to point at a different CentOS ISO than the default. The default action is to download the CentOS minimal install image from linux.mirrors.es.net and place it in the toolkit-building/resources directory if it doesn't already exist.
