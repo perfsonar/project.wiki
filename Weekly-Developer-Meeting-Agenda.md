@@ -1,13 +1,13 @@
-# October 27, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# November 3, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
-  * Attendees: 
+  * Attendees:
   * Apologies:
 
 ## Agenda Topics
   * 4.0 Project Planning
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
   * RC status
-  * Informal survey on keeping or removing pScheduler's `psc` alias
+
 
 ## Notes
 
