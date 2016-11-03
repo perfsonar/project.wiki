@@ -1,4 +1,4 @@
-# November 10, 2016 Conference Call 2:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CET
+# November 10, 2016 Conference Call 4:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CET
 
   * Attendees:
   * Apologies:
