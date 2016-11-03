@@ -1,3 +1,36 @@
+# November 3, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Mark, Brian, Shawn, Luke, Dan, Michael, Scott H, Scott C, Matt, Eric, Valentine
+  * Apologies: Sowmya, Antoine
+
+## Agenda Topics
+  * 4.0 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * Graph walkthrough
+
+## Notes
+  * 4.0 Project Planning
+    * MeshConfig GUI
+      * Leads will discuss
+    * Charts
+      * Need to figure out how to display retransmits
+      * Will look at in detail at end of call
+    * Debian 8
+      * Valentine working on rebuilding packages
+    * Endpoint selection
+      * Scott working on documentation
+    * pScheduler
+      * Finishing up infinite limits
+      * Need to address some known issues
+      * Eric will check on 3.5 to 4.0 issues
+    * MeshConfig
+      * Andy fixing last couple bugs
+      * Fixed a few things Shawn found this morning
+  * Chart discussion
+    * Look at how to display more host details? Not clear exactly what details we want to show. Graphs could do it directly or could try to link to services directory.
+    * Units on packet loss not clear.
+    * Need to think about how to label different types of loss
+    
 # October 20, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Scott H, Eric, Ivan, Mark, Luke, Dan, Michael, Hakan, Szymon, Jorge, Antoine
