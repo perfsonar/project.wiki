@@ -1,9 +1,10 @@
-# November 17, 2016 Conference Call 4:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CET
+# December 1, 2016 Conference Call 4:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CET
 
   * Attendees:
-  * Apologies: Szymon
+  * Apologies:
 
 ## Agenda Topics
+  * Dashboard Walkthrough
   * 4.0 Project Planning
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
   * Graph Walkthrough
