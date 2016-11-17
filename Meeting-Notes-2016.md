@@ -1,3 +1,28 @@
+# November 17, 2016 Conference Call 4:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CET
+
+  * Attendees: Scott H, Scott C, Valentin, Matt Z, Andy, Ivan, Antoine, Luke, Dan, Brian, Mark
+  * Apologies: Szymon
+
+## Agenda Topics
+  * Dashboard review
+  * 4.0 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+
+## Notes
+  * Dashboard review
+    * Lots of fixes the past week, grid has been all over the map. OWAMP finally looking OK this morning, let's see if it lasts
+    * Should probably communicate with users schedule shortly after thanksgiving
+    * We want rc3 release ready
+  * Smartsheet
+    * MeshConfigGUI
+      * Soichi approved, wants to meet soon
+    * Debian 8
+      * Working on building new packages
+    * Misc Issues
+      * lots of little stuff fixed, more to do
+    * Docs
+      * Szymon made some updates
+
 # November 3, 2016 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Mark, Brian, Shawn, Luke, Dan, Michael, Scott H, Scott C, Matt, Eric, Valentine
