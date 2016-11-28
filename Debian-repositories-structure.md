@@ -77,6 +77,10 @@ The download server contains the following repos:
 
 ## Packages flow
 A regular perfSONAR Debian package usually follows this road:
- * nightly and development builds are published to the -snapshot repos and signed with the automatic key
- * release builds are published to the -staging repos and signed with the automatic key
- * after being tested, release packages are pushed to the -release repos and signed with the main signing key
+ * On the Jenkins server:
+   * nightly and development builds are published to the -snapshot repos and signed with the automatic key
+   * release builds are published to the -staging repos and signed with the automatic key
+   * repo contents is automatically pushed to a dedicated space on the download server
+ * On the download server:
+   * -snapshot and -staging repos are copied from the the dedicated space and published
+   * after being tested, release packages are copied to the -release repos and signed with the main signing key
