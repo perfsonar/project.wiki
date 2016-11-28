@@ -52,3 +52,31 @@ You can retrieve those keys from the common GPG key servers or from our [reposit
 ## Usage and configuration
 
 To use any of the previously listed distribution or suite, please refer to our [repository listing](http://downloads.perfsonar.net/debian/).
+
+# Repositories and packages workflow
+For the purpose of the package building, the repositories are split on 2 different machines: the Jenkins building host and the download server.  The packages build by Jenkins are stored only on the Jenkins host repositories and signed by the Automatic Signing Key.  The packages are then synced to the download server where they are available for user to install and can be released to the release repositories and then signed with the Main Signing Key.
+
+The Jenkins building server contains the following repos:
+ * perfsonar-wheezy-snapshot
+ * perfsonar-wheezy-staging
+ * perfsonar-jessie-snapshot
+ * perfsonar-jessie-staging
+
+The download server contains the following repos:
+ * synced from the Jenkins server:
+   * perfsonar-wheezy-snapshot
+   * perfsonar-wheezy-staging
+   * perfsonar-jessie-snapshot
+   * perfsonar-jessie-staging
+ * assembled on the download server itself:
+   * perfsonar-wheezy-3.5
+   * perfsonar-jessie-3.5
+   * perfsonar-wheezy-4.0
+   * perfsonar-jessie-4.0
+   * all the suites (-stable, -testing and -unstable, which are just aliases)
+
+## Packages flow
+A regular perfSONAR Debian package usually follows this road:
+ * nightly and development builds are published to the -snapshot repos and signed with the automatic key
+ * release builds are published to the -staging repos and signed with the automatic key
+ * after being tested, release packages are pushed to the -release repos and signed with the main signing key
