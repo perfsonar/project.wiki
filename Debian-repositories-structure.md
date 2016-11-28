@@ -3,17 +3,21 @@
 Here is the details of the different perfSONAR Debian repositories that we host.
 
 Considering our release process and the need to support different Debian distributions and derivatives, we currently have a package repository with the following structure:
- * **6 distributions — versions**:
-   * perfsonar-wheezy-3.4 — 3.4
+ * **8 distributions — versions**:
    * perfsonar-wheezy-3.5 — 3.5
+   * perfsonar-wheezy-4.0 — 4.0
    * perfsonar-wheezy-staging
    * perfsonar-wheezy-snapshot
+   * perfsonar-jessie-3.5 — 3.5
+   * perfsonar-jessie-4.0 — 4.0
    * perfsonar-jessie-staging
    * perfsonar-jessie-snapshot
- * **4 suites**:
+ * **6 suites**:
    * perfsonar-wheezy-stable
    * perfsonar-wheezy-testing
    * perfsonar-wheezy-unstable
+   * perfsonar-jessie-stable
+   * perfsonar-jessie-testing
    * perfsonar-jessie-unstable
 
 ## Distributions and versions
