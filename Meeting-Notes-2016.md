@@ -1,3 +1,30 @@
+# December 1, 2016 Conference Call 4:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CET
+
+  * Attendees: Andy, Matt, Ivan, Antoine, Valentin, John S., Brian, Marcos, Luke, Hakan, Dan, Mark
+  * Apologies:
+
+## Agenda Topics
+  * Dashboard Walkthrough
+  * 4.0 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * Graph Walkthrough
+
+## Notes
+  * Dashboard Walkthrough
+    * OWAMP looking better, number of performance fixes this week
+    * Now focusing on throughput meshes
+    * Action: Andy will start google doc where we can capture what vectors we need to cover for testbed nodes
+  * 4.0 Project Planning
+    * MeshConfig GUI
+      * Soichi starting soon, Andy exchanged some emails and created some issues last week
+    * Debian 8
+      * Jenkins issues, now resolved
+      * Continuing to test builds
+    * Docs
+      * Szymon pushed more updates this week
+ * GEANT issues
+   * GEANT wants issues #33, #159 and #165 of pscheduler fixed. All related to control traffic selecting an interface
+
 # November 17, 2016 Conference Call 4:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CET
 
   * Attendees: Scott H, Scott C, Valentin, Matt Z, Andy, Ivan, Antoine, Luke, Dan, Brian, Mark
