@@ -1,24 +1,21 @@
-# December 8, 2016 Conference Call 4:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CET
+# December 15, 2016 Conference Call 4:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CET
 
-  * Attendees: Dan, Luke, Hakkan, Valentin, Syzmon, Ivan, Scott Harris, Scott Chevalier, John Simpki, Mark, Brian
-  * Apologies: Andy, Michael
+  * Attendees: 
+  * Apologies: 
 
 ## Agenda Topics
   * Dashboard Walkthrough
-       - Things still improving
-       - Known issues - umich host not on nightly, pd0 being left behind to test archival fall behind, ps-deb-2 known issues with debian 8 being worked through
   * 4.0 Project Planning
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
-        - some amount of unclaimed items in "Misc Open Issues"
+  * Test plan
+    * Jetstream (Luke)
+    * Define large test meshes  (Luke)
+    * Update toolkit testing checklist (Szymon)
+    * Define “parameter space” to test for each testing tool (Andy)
+    * Small-node test plan (Scott C., Dan)	
+    * Create plan for performance evaluation (Dan)
   * Graph Walkthrough
-       - Michael not present, did one on Tuesday showcasing packet loss, will be doing another next week
-  * Luke's test plan draft
-       - High level idea document for outlining the exact things that need to be tested for 4.0 release readiness
-       - Luke to send something out for a meeting in next few days, leads to pick person from organization to meet and work on fleshing out details
-  * Attendance for face to face
-       - Brian sent out doc with known people attending
-       - maybe: Soichi and one other from GÉANT
-
+  
 ## Notes
 
 ## Where
