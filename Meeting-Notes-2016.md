@@ -1,3 +1,53 @@
+# December 15, 2016 Conference Call 4:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CET
+
+  * Attendees: Andy, Antoine, Ivan, Scott H., Luke, Dan, Michael, Valentin, Brian, Marcos, Hakan, Mark, Shawn
+  * Apologies: Matt, Szymon
+
+## Agenda Topics
+  * Dashboard Walkthrough
+  * 4.0 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * Test plan
+    * Jetstream (Luke)
+    * Define large test meshes  (Luke)
+    * Update toolkit testing checklist (Szymon)
+    * Define “parameter space” to test for each testing tool (Andy)
+    * Small-node test plan (Scott C., Dan)	
+    * Create plan for performance evaluation (Dan)
+  * Graph Walkthrough
+
+## Notes
+  * Dashboard Walkthrough
+  * 4.0 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+    * Skipped because busy schedule
+  * Test plan
+    * Jetstream (Luke)
+      * Pretty easily get 50,000 CPU hours. Luke will but in request,
+      * Can create L2 domains and plenty of public IPs
+    * Define large test meshes  (Luke)
+      * Will start on doc soon
+    * Update toolkit testing checklist (Szymon)
+      * Created a google doc, hopefully done Mon or Tuesday
+      * Action: Brian will create google folder
+    * Define “parameter space” to test for each testing tool (Andy)
+      * https://docs.google.com/document/d/1moqNerKUkqROYFFxn3RKhI7PiaHWtCKnhq8w6khgWOA/edit?usp=sharing
+      * Action: Dan will get meshconfig in git
+      * Action: Andy will add tests to mesh at pace of few a day
+    * Small-node test plan (Scott C., Dan)	
+      * Dan and scott working on this
+    * Create plan for performance evaluation (Dan)
+      * https://docs.google.com/document/d/19ApLZmnNkiBo-hFS_-y0Ngay5YLskwj1p54GF9algVM/edit
+      * Use ganglia to look at server stats
+      * Also look at pscheduler stats, mark already added to API
+      * Subtracting out iperf CPU might be interesting
+      * Should also look at CheckMK. Shawn showed their setup
+  * Graph Walkthrough
+      * Michael will look at agnet paremetr for duplicate meshes
+      * Tooltips seem a bit overloaded
+      * Working on adding more metrics
+  * *NO MEETING NEXT WEEK*
+
 # December 8, 2016 Conference Call 4:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CET
 
   * Attendees: Dan, Luke, Hakkan, Valentin, Syzmon, Ivan, Scott Harris, Scott Chevalier, John Simpki, Mark, Brian
