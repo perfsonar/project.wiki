@@ -12,6 +12,7 @@
     * Define large test meshes  (Luke)
     * Update toolkit testing checklist (Szymon)
     * Define “parameter space” to test for each testing tool (Andy)
+      * https://docs.google.com/document/d/1moqNerKUkqROYFFxn3RKhI7PiaHWtCKnhq8w6khgWOA/edit?usp=sharing
     * Small-node test plan (Scott C., Dan)	
     * Create plan for performance evaluation (Dan)
   * Graph Walkthrough
