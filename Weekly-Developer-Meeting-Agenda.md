@@ -5,6 +5,7 @@
 
 ## Agenda Topics
   * Dashboard Walkthrough
+  * Face-to-face agenda bash
   * 4.0 Project Planning
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
   * Test plan
