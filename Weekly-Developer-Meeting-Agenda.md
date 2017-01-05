@@ -1,4 +1,4 @@
-# January 5, 2017 Conference Call 4:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CET
+# January 12, 2017 Conference Call 4:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CET
 
   * Attendees: 
   * Apologies: 
@@ -7,7 +7,6 @@
   * Dashboard Walkthrough
   * Face-to-face agenda bash
     * https://docs.google.com/document/d/1SQ-AvErpGw-QtoywcUHQ2f-CMPPOZeY6yV9KQ3PhAVA/edit?usp=sharing
-  * Repo distribution system failure
   * 4.0 Project Planning
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
   * Test plan
