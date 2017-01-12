@@ -20,8 +20,8 @@ The current rotation includes:
 (Please volunteer if you'd like to be added to the rotation!)
 
 # Schedule
-  * January 1-15, 2016: _NA_: Mark, _EU_: Rade
-  * January 16-31, 2016: _NA_: Brian, _EU_: Szymon
+  * January 1-15, 2017: _NA_: Mark, _EU_: Rade
+  * January 16-31, 2017: _NA_: Brian, _EU_: Szymon
   * February 1-15, 2017: _NA_: Michael, _EU_: Ivan
   * February 15-28, 2017: _NA_: Dan, _EU_: Antoine
   * March 1-15, 2017: _NA_: Andy, _EU_: Rade
