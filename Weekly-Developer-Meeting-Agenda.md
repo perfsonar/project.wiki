@@ -5,8 +5,6 @@
 
 ## Agenda Topics
   * Dashboard Walkthrough
-  * Face-to-face agenda bash
-    * https://docs.google.com/document/d/1SQ-AvErpGw-QtoywcUHQ2f-CMPPOZeY6yV9KQ3PhAVA/edit?usp=sharing
   * 4.0 Project Planning
     * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
     * 4.0rc3 Issues: https://github.com/issues?page=1&q=is%3Aopen+is%3Aissue+user%3Aperfsonar+milestone%3A4.0rc3&utf8=%E2%9C%93
