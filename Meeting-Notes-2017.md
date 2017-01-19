@@ -1,3 +1,40 @@
+# January 19, 2017 Conference Call 4:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CET
+
+  * Attendees: Andy, Mark Dan, Michael, Brian, Scott C.,Hakan, Ivan, Valentin, Matt Z., Antoine, Rade
+  * Apologies: 
+
+## Agenda Topics
+  * Dashboard Walkthrough
+  * 4.0 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+    * 4.0rc3 Issues: https://github.com/issues?page=1&q=is%3Aopen+is%3Aissue+user%3Aperfsonar+milestone%3A4.0rc3&utf8=%E2%9C%93
+    * 4.0 Issues: https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+user%3Aperfsonar+milestone%3A4.0
+  * Release Schedule
+  * Test plan
+    * Jetstream (Luke)
+    * Define large test meshes  (Luke)
+    * Update toolkit testing checklist (Szymon)
+      * https://docs.google.com/document/d/1qpE2Y9hodc25XsH9dYh4NsE6KQ5syzPDUkg7CdOrXPU/edit?usp=sharing
+    * Define “parameter space” to test for each testing tool (Andy)
+      * https://docs.google.com/document/d/1moqNerKUkqROYFFxn3RKhI7PiaHWtCKnhq8w6khgWOA/edit?usp=sharing
+    * Small-node test plan (Scott C., Dan)	
+    * Create plan for performance evaluation (Dan)
+  * Graph Walkthrough
+  
+## Notes
+  * Dashboard Walkthrough
+    * Issues all seem to be known
+  * 4.0 Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+    * 4.0rc3 Issues: https://github.com/issues?page=1&q=is%3Aopen+is%3Aissue+user%3Aperfsonar+milestone%3A4.0rc3&utf8=%E2%9C%93
+    * 4.0 Issues: https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+user%3Aperfsonar+milestone%3A4.0
+  * Release Schedule
+     * Aiming for week of Jan 30 for RC3
+  * Test plan
+    * More people should try GUI and go through Szymon's checklist
+  * Graph Walkthrough
+    * Axes updates
+
 # January 5, 2017 Conference Call 4:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CET
 
   * Attendees: Andy, Scott, Mark, Eric, Ed, Scott C, Scott H., Szymon, Michael, Matt Z., Marcos 
