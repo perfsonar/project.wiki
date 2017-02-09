@@ -37,11 +37,11 @@
          - limits issue uncovered with Mark and Scott's testbed related to ipv6 and "bogons" in limits file
     * 4.0 Issues: https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+user%3Aperfsonar+milestone%3A4.0
   * Dashboard Walkthrough
-         - added nuttcp mesh, seems to be working as far as running the tests go but is not archiving correctly and so dashboard shows all bad
-         - udp tests having issues with German host (Dan to work with Ivan to resolve, think it's declared wrong in test config)
-         - udp tests also having issues with ps deb 4.0 to ps deb 3.5, looks like the "could not decode JSON" error from bad version of iperf, Dan + Antoine to follow up
-         - trace mesh showing consistent issues with qalab host, looks to be a timeout issue with tracepath, should set up a second mesh that is using traceroute instead of tracepath
-         - owamp mesh looking good except for a few issues with german host. Mark to double check on the randslip changes to see if that is impacting, otherwise may need Andy to take a look at test
+    - added nuttcp mesh, seems to be working as far as running the tests go but is not archiving correctly and so dashboard shows all bad
+    - udp tests having issues with German host (Dan to work with Ivan to resolve, think it's declared wrong in test config)
+    - udp tests also having issues with ps deb 4.0 to ps deb 3.5, looks like the "could not decode JSON" error from bad version of iperf, Dan + Antoine to follow up
+    - trace mesh showing consistent issues with qalab host, looks to be a timeout issue with tracepath, should set up a second mesh that is using traceroute instead of tracepath
+    - owamp mesh looking good except for a few issues with german host. Mark to double check on the randslip changes to see if that is impacting, otherwise may need Andy to take a look at test
 
   * Test plan
     * Jetstream / large test meshes (Luke)
