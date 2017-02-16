@@ -1,3 +1,47 @@
+# February 16, 2017 Conference Call 4:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CET
+
+  * Attendees: Matt Z., Andy, Marcos, John S., Scott C., Szymon, Ivan, Hakan, Mark, Ed, antoine, Brian, Dan, Michael
+  * Apologies:
+
+## Agenda Topics
+  * 4.0 Project Planning
+    * perfSONAR 4.0rc3 Issues: https://github.com/issues?page=1&q=is%3Aopen+is%3Aissue+user%3Aperfsonar+milestone%3A4.0rc3&utf8=%E2%9C%93
+    * pScheduler 1.0rc3 Issues: https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+user%3Aperfsonar+milestone%3A4.0
+  * Dashboard Walkthrough
+  * Test plan
+    * Jetstream / large test meshes (Luke)
+    * Update toolkit testing checklist (Szymon)
+      * https://docs.google.com/document/d/1qpE2Y9hodc25XsH9dYh4NsE6KQ5syzPDUkg7CdOrXPU/edit?usp=sharing
+    * Define “parameter space” to test for each testing tool (Andy)
+      * https://docs.google.com/document/d/1moqNerKUkqROYFFxn3RKhI7PiaHWtCKnhq8w6khgWOA/edit?usp=sharing
+    * Small-node test plan (Scott C., Dan)     
+    * Create plan for performance evaluation (Dan)
+  * Graph Walkthrough
+  * Distribution - I2 wants to get rid of old EL5 systems that are reaching EOL.
+
+
+## Notes
+* 4.0 Project Planning
+    * On non-pscheduler side, Michael working through some graph issues and Andy has a couple issues to verify
+    * On pscheduler side main thing is figuring out excessive runs
+  * Dashboard Walkthrough
+    * Skip
+  * Test plan
+    * Jetstream / large test meshes (Luke)
+      * Skip (no Luke)
+    * Update toolkit testing checklist (Szymon)
+      * John S and Scott will be testing in near future
+    * Define “parameter space” to test for each testing tool (Andy)
+      * Added ping, traceroute and nuttcp
+    * Small-node test plan (Scott C., Dan)  
+      * Mesh better, a couple orange stragglers   
+    * Create plan for performance evaluation (Dan)
+      * getting ganglia on small nodes
+  * Graph Walkthrough
+    * Added tool to description
+  * Distribution - I2 wants to get rid of old EL5 systems that are reaching EOL.
+    * Might need to upgrade svs3 before 4.0, other still probably fine til after because its el6
+
 # February 9, 2017 Conference Call 4:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CET
 
   * Attendees: Dan, Michael, Luke, Hakan, Ivan, Antoine, Scott, John, Mark, Brian, Ed, Matt, Syzmon, Sowmya
