@@ -14,7 +14,10 @@
       * https://docs.google.com/document/d/1qpE2Y9hodc25XsH9dYh4NsE6KQ5syzPDUkg7CdOrXPU/edit?usp=sharing
     * Define “parameter space” to test for each testing tool (Andy)
       * https://docs.google.com/document/d/1moqNerKUkqROYFFxn3RKhI7PiaHWtCKnhq8w6khgWOA/edit?usp=sharing
-    * Small-node test plan (Scott C., Dan)     
+    * Small-node test plan (Scott C., Dan)    
+      * http://149.165.239.226/maddash-webui/index.cgi?dashboard=INIU%20pS%204.0%20TEST%20Mesh 
+      * Added a pi into the mesh for performance comparison; pS 3.5 on bananian
+      * expand testing to more closely mimic/document testbed? 
     * Create plan for performance evaluation (Dan)
   * Graph Walkthrough
   * Distribution - I2 wants to get rid of old EL5 systems that are reaching EOL.
