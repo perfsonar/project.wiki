@@ -17,6 +17,7 @@
     * Small-node test plan (Scott C., Dan)     
     * Create plan for performance evaluation (Dan)
   * Graph Walkthrough
+  * Distribution - I2 wants to get rid of old EL5 systems that are reaching EOL.
 
 
 ## Notes
