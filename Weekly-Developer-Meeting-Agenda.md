@@ -16,9 +16,9 @@
       * https://docs.google.com/document/d/1moqNerKUkqROYFFxn3RKhI7PiaHWtCKnhq8w6khgWOA/edit?usp=sharing
     * Small-node test plan (Scott C., Dan)    
       * http://149.165.239.226/maddash-webui/index.cgi?dashboard=INIU%20pS%204.0%20TEST%20Mesh 
-      * Added a pi into the mesh for performance comparison; pS 3.5 on bananian
-      * expand testing to more closely mimic/document testbed? 
+      * expanded testing to more closely mimic testbed
     * Create plan for performance evaluation (Dan)
+      * Ganglia: https://perfsonar-testbed-ma.grnoc.iu.edu/ganglia/?r=hour&cs=&ce=&m=load_one&s=by+name&c=Small%2520Nodes&tab=m&vn=&hide-hf=false 
   * Graph Walkthrough
 
 
