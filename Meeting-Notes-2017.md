@@ -1,3 +1,36 @@
+# February 23, 2017 Conference Call 4:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CET
+
+  * Attendees: Scott, Andy, Ivan, Shawn, Marcos, Valentin, Mark, Dan, Michael, Ed, Antoine, Brian, Sowmya
+  * Apologies: Szymon
+
+## Agenda Topics
+  * 4.0 Project Planning
+    * 4.0rc3 Issues: https://github.com/issues?page=1&q=is%3Aopen+is%3Aissue+user%3Aperfsonar+milestone%3A4.0rc3&utf8=%E2%9C%93
+    * 1.0rc3 Issues: https://github.com/issues?page=1&q=is%3Aopen+is%3Aissue+user%3Aperfsonar+milestone%3A1.0rc3&utf8=%E2%9C%93
+    * 4.0 Issues: https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+user%3Aperfsonar+milestone%3A4.0
+    * 1.0 Issues: https://github.com/issues?page=1&q=is%3Aopen+is%3Aissue+user%3Aperfsonar+milestone%3A1.0&utf8=%E2%9C%93
+  * Dashboard Walkthrough
+  * Test plan
+    * Jetstream / large test meshes (Luke)
+    * Update toolkit testing checklist (Szymon)
+      * https://docs.google.com/document/d/1qpE2Y9hodc25XsH9dYh4NsE6KQ5syzPDUkg7CdOrXPU/edit?usp=sharing
+    * Define “parameter space” to test for each testing tool (Andy)
+      * https://docs.google.com/document/d/1moqNerKUkqROYFFxn3RKhI7PiaHWtCKnhq8w6khgWOA/edit?usp=sharing
+    * Small-node test plan (Scott C., Dan)    
+      * http://149.165.239.226/maddash-webui/index.cgi?dashboard=INIU%20pS%204.0%20TEST%20Mesh 
+      * expanded testing to more closely mimic testbed
+    * Create plan for performance evaluation (Dan)
+      * Ganglia: https://perfsonar-testbed-ma.grnoc.iu.edu/ganglia/?r=hour&cs=&ce=&m=load_one&s=by+name&c=Small%2520Nodes&tab=m&vn=&hide-hf=false 
+  * Graph Walkthrough
+
+## Notes
+  * 4.0 Project Planning
+    * Goal: dashboard is cleaned-up, so hoping can keep stable and do rc mid-next week hopefully
+  * Test plan
+    * Action: Dan do a write-up on how we analyze performance data from ganglia and go about setting new min requirements 
+  * Graph Walkthrough
+    * Added tool, retransmits, not a lot of huge changes since last shown
+
 # February 16, 2017 Conference Call 4:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CET
 
   * Attendees: Matt Z., Andy, Marcos, John S., Scott C., Szymon, Ivan, Hakan, Mark, Ed, antoine, Brian, Dan, Michael
