@@ -22,7 +22,6 @@
     * Create plan for performance evaluation (Dan)
       * Ganglia: https://perfsonar-testbed-ma.grnoc.iu.edu/ganglia/?r=hour&cs=&ce=&m=load_one&s=by+name&c=Small%2520Nodes&tab=m&vn=&hide-hf=false 
   * Graph Walkthrough
-  * Binding and the backward compatibility hack (Mark)
 
 
 ## Notes
