@@ -1,18 +1,18 @@
-#Useful Links
+# Useful Links
 
-##Project Planning
+## Project Planning
 * [Weekly Meeting Agenda](https://github.com/perfsonar/project/wiki/Weekly-Developer-Meeting-Agenda)
 * [Latest Meeting Notes](https://github.com/perfsonar/project/wiki/Meeting-Notes-2017)
 
-##Support Rotation
+## Support Rotation
 * [Current Support Schedule](https://github.com/perfsonar/project/wiki/Support-Schedule)
 
-##Writing Code
+## Writing Code
 * [Getting Source Code](https://github.com/perfsonar/project/wiki/Getting-Source-Code)
 * [Coding Guidelines](https://github.com/perfsonar/project/wiki/Coding-Guidelines)
 
-##Building and Packaging 
-###CentOS
+## Building and Packaging 
+### CentOS
 * [Packaging Guidelines](https://github.com/perfsonar/project/wiki/CentOS-Packaging-Guidelines)
 * [ISO Build Instructions](https://github.com/perfsonar/project/wiki/CentOS-ISO-Build-Instructions)
 * [Package Build Instructions](https://github.com/perfsonar/project/wiki/CentOS-Build-Instructions)
@@ -21,11 +21,11 @@
 * [Mock Overview](https://github.com/perfsonar/project/wiki/CentOS-Mock-Overview)
 * [Mock Usage](https://github.com/perfsonar/project/wiki/CentOS-Mock-Overview)
 
-###Debian
+### Debian
 * [Packaging Guidelines](https://github.com/perfsonar/project/wiki/Debian-Packaging-Guidelines)
 * [Build Instructions](https://github.com/perfsonar/project/wiki/Debian-Build-Instructions)
 
-##Release Management
+## Release Management
 * [Versioning](https://github.com/perfsonar/project/wiki/Versioning)
 * [Using the Issue Tracker](https://github.com/perfsonar/project/wiki/Using-the-Issue-Tracker)
 * [Toolkit Testing Checklist](https://github.com/perfsonar/project/wiki/Toolkit-Testing-Checklist)
