@@ -1,7 +1,7 @@
 # March 23, 2017 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/4:00PM CET
 
   * Attendees: 
-  * Apologies: 
+  * Apologies: Szymon
 
 ## Agenda Topics
   * 4.0 Project Planning
