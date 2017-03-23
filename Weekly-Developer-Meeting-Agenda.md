@@ -21,6 +21,7 @@
       * expanded testing to more closely mimic testbed
     * Create plan for performance evaluation (Dan)
       * Ganglia: https://perfsonar-testbed-ma.grnoc.iu.edu/ganglia/?r=hour&cs=&ce=&m=load_one&s=by+name&c=Small%2520Nodes&tab=m&vn=&hide-hf=false 
+    * QA Effort (Michael)
   * Graph Walkthrough
 
 
