@@ -21,7 +21,7 @@
       * Ganglia: https://perfsonar-testbed-ma.grnoc.iu.edu/ganglia/?r=hour&cs=&ce=&m=load_one&s=by+name&c=Small%2520Nodes&tab=m&vn=&hide-hf=false 
     * QA Effort (Michael)
   * Graph Walkthrough
-
+  * TechEx 2017 Call for Participation  (Mark)
 
 ## Notes
 
