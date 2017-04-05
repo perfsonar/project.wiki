@@ -1,7 +1,7 @@
-#Overview
+# Overview
 It's important to be able to map versions of the source code to operating system specific releases of the software. This makes it easier to track changes, support users, find bugs and apply fixes (to name just a few of the benefits). This document defines a scheme for generating git tags to mark releases of software and mapping those tags to specific packaged releases of the software on supported operating systems. 
 
-#Types of Releases
+# Types of Releases
 
 Currently perfSONAR has the following types of releases:
 
@@ -17,7 +17,7 @@ Currently perfSONAR has the following types of releases:
   
 Note that the final release categories are highly-subjective and there may be other considerations not listed above (e.g. marketing) when categorizing a release. The intent though is to layout the framework that needs to be supported in the tagging and version scheme so once these subjective decisions are made, the code and associated packages can be properly labelled. 
 
-#Anatomy of Version Numbers
+# Anatomy of Version Numbers
 
 Given the types of releases listed in the previous section, we need to capture the following information in our versioning scheme:
 
@@ -36,7 +36,7 @@ Repackaging releases define one more number depending on the package type:
 * **relnum** - Is the numbering of the RPM package, incremented only when changes happened in the .spec file.
 * **debian-version** - Is the numbering of the Debian package, incremented only when changes happened in the /debian/ directory.
 
-#Git Tagging
+# Git Tagging
 
 Git tagging is used to mark software as belonging to a particular release. Using the version components in the previous section, tags should take the following forms:
 
@@ -55,9 +55,9 @@ Examples:
 * 3.4.2-1.rc1
 * 3.5
 
-#Package Version Numbers
+# Package Version Numbers
 
-##RPMs
+## RPMs
 RPM version numbers attempt to follow the [conventions](https://fedoraproject.org/wiki/Packaging:NamingGuidelines#Package_Versioning) defined by Fedora for defining pre-releases and final releases. The RPM specific field called *\<relnum\>* always start with 1 (so that it is bigger than the 0 used in the pre-release) and should only be incremented whenever changes happens in the `.spec` file and nowhere else. This leads to the following templates:
 
 * If code is for a **pre-release** (Note: If \<minor-version\> is 0 it may be excluded. All other values MUST be included regardless of value): 
@@ -74,7 +74,7 @@ Examples:
 * 3.4.2-0.1.rc1
 * 3.5-1
 
-##Debian Packages
+## Debian Packages
 Debian package version numbers attempt to follow the [conventions](https://www.debian.org/doc/debian-policy/ch-controlfields.html#s-f-Version) defined by Debian. The Debian specific field called *\<debian-version\>* always start with 1 (so that `-1` is sorted before than the `~` used in the pre-release) and should only be incremented whenever changes happens in the `/debian/` directory and nowhere else. This leads to the following templates:
 
 * If code is for a **pre-release** (Note: If \<minor-version\> is 0 it may be excluded. All other values MUST be included regardless of value): 
@@ -95,7 +95,7 @@ One can test Debian package version number precedence with the following command
 
     dpkg --compare-versions 3.5-1 gt 3.5~4.rc2-1; echo $?
 
-#Example Release Life Cycle
+# Example Release Life Cycle
 
 Below is a chart that walks through a realistic life cycle for a software release and how the number is reflected in the git tags and various package versions:
 
