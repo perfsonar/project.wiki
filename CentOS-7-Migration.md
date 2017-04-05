@@ -1,7 +1,7 @@
 This page describes the migration procedure for moving a Toolkit installation from a CentOS 6 to a CentOS 7 host. It assumes both hosts have the same version of perfSONAR Toolkit installed. If you do not wish to keep any existing data from the CentOS 6 host you may ignore this section and do a normal clean installation. For existing users wishing to migrate their configuration and data to the CentOS 7 installation see the steps below:
 
 
-1. Login in to your CentOS 6 host via SSH or the terminal
+1. Login in to your CentOS 6 host via SSH or the terminal as a user with superuser privileges or that can promote itself to superuser with the `sudo` command
 
 1. Upgrade your CentOS 6 host to the same version of perfSONAR as the CentOS 7 host if you have not already done so. 
 
