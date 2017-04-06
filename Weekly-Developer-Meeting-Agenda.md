@@ -1,26 +1,13 @@
-# March 30, 2017 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# April 6, 2017 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: 
   * Apologies: Szymon
 
 ## Agenda Topics
-  * 4.0 Project Planning
+  * 4.0 Status
     * 4.0 Issues: https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+user%3Aperfsonar+milestone%3A4.0
     * 1.0 Issues: https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+user%3Aperfsonar+milestone%3A1.0
-  * Dashboard Walkthrough
-  * Test plan
-    * Jetstream / large test meshes (Luke)
-    * Update toolkit testing checklist (Szymon)
-      * https://docs.google.com/document/d/1qpE2Y9hodc25XsH9dYh4NsE6KQ5syzPDUkg7CdOrXPU/edit?usp=sharing
-    * Define “parameter space” to test for each testing tool (Andy)
-      * https://docs.google.com/document/d/1moqNerKUkqROYFFxn3RKhI7PiaHWtCKnhq8w6khgWOA/edit?usp=sharing
-    * Small-node test plan (Scott C., Dan)    
-      * http://149.165.239.226/maddash-webui/index.cgi?dashboard=INIU%20pS%204.0%20TEST%20Mesh 
-      * expanded testing to more closely mimic testbed
-    * Create plan for performance evaluation (Dan)
-      * Ganglia: https://perfsonar-testbed-ma.grnoc.iu.edu/ganglia/?r=hour&cs=&ce=&m=load_one&s=by+name&c=Small%2520Nodes&tab=m&vn=&hide-hf=false 
-    * QA Effort (Michael)
-  * Graph Walkthrough
+  * QA Effort (Michael)
   * TechEx 2017 Call for Participation  (Mark)
 
 ## Notes
