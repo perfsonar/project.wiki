@@ -30,7 +30,7 @@ The kernel release manager should then send a note to our user community, lettin
   * **Mailing Lists**
     * perfsonar-announce@perfsonar.net
     * perfsonar-user@internet2.edu
-  * **Subject:** RedHat CVE and New CentOS Kernel
+  * **Subject:** RedHat CVE and New CentOS 6 Kernel
   * **Message:**
 ```
 All;
