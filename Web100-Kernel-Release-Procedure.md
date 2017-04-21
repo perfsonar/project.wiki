@@ -91,9 +91,9 @@ Once all the above steps are complete and things appear to work, the update shou
 ```
 All,
 
-New web100 kernel packages are now available for users of the perfSONAR toolkit. You may run 'yum update' to grab the new kernel. You should restart your host after the upgrade completes. Full details on this particular patch can be found in the previous email.
+New web100 kernel packages are now available for users of the perfSONAR toolkit on CentOS 6. You may run 'yum update' to grab the new kernel. You should restart your host after the upgrade completes. Full details on this particular patch can be found in the previous email.
 
-Note this is just a kernel upgrade and the other perfSONAR packages have NOT been updated. Please let us know if you have any questions or issues.
+NOTE: The perfSONAR project will not be applying the web100 patch to any kernels released after October 17, 2017. This patch is only for CentOS 6 as the web100 patch is not compatible with the kernel released for CentOS 7.
 
 Thank you,
 The perfSONAR Team
