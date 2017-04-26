@@ -7,7 +7,6 @@ The current rotation includes:
 
   * Andy Lake
   * Sowmya Balasubramanian
-  * Brian Tierney
   * Dan Doyle
   * Michael Johnson
   * Mark Feit
@@ -15,7 +14,6 @@ The current rotation includes:
   * Szymon Trocha
   * Antoine Delvaux
   * Valentin Vidic
-  * John Hicks
 
 (Please volunteer if you'd like to be added to the rotation!)
 
@@ -33,16 +31,16 @@ The current rotation includes:
   * June 1-15, 2017: _NA_: Andy, _EU_: Ivan
   * June 16-30, 2017: _NA_: Sowmya, _EU_: Antoine
   * July 1-15, 2017: _NA_: Mark, _EU_:  Valentin
-  * July 16-31, 2017: _NA_: Brian, _EU_: Szymon
-  * August 1-15, 2017: _NA_: Michael, _EU_: Ivan
-  * August 16-31, 2017: _NA_: Dan, _EU_: Antoine
-  * September 1-15, 2017: _NA_: Andy, _EU_: Valentin
-  * September 15-30, 2017: _NA_: Sowmya, _EU_: Szymon
-  * October 1-15, 2017: _NA_: Mark, _EU_:  Ivan
-  * October 16-31, 2017: _NA_: Brian, _EU_: Antoine
-  * November 1-15, 2017: _NA_: Michael, _EU_: Valentin
-  * November 16-30, 2017: _NA_: Dan, _EU_: Szymon
-  * December 1-15, 2017: _NA_: Andy, _EU_: Ivan
-  * December 15-31, 2017: _NA_: Sowmya, _EU_: Antoine
-  * January 1-15, 2018: _NA_: Mark, _EU_: Valentin
-  * January 15-30, 2018: _NA_: Brian, _EU_: Szymon
+  * July 16-31, 2017: _NA_: Michael, _EU_: Szymon
+  * August 1-15, 2017: _NA_: Dan, _EU_: Ivan
+  * August 16-31, 2017: _NA_: Andy, _EU_: Antoine
+  * September 1-15, 2017: _NA_: Sowmya, _EU_: Valentin
+  * September 15-30, 2017: _NA_: Mark, _EU_: Szymon
+  * October 1-15, 2017: _NA_: Michael, _EU_:  Ivan
+  * October 16-31, 2017: _NA_: Dan, _EU_: Antoine
+  * November 1-15, 2017: _NA_: Andy, _EU_: Valentin
+  * November 16-30, 2017: _NA_: Sowmya, _EU_: Szymon
+  * December 1-15, 2017: _NA_: Mark, _EU_: Ivan
+  * December 15-31, 2017: _NA_: Michael, _EU_: Antoine
+  * January 1-15, 2018: _NA_: Dan, _EU_: Valentin
+  * January 15-30, 2018: _NA_: Andy, _EU_: Szymon
