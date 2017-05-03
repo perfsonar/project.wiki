@@ -5,10 +5,8 @@
 
 ## Agenda Topics
   * 4.0 Status
-    * 4.0 Issues: https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+user%3Aperfsonar+milestone%3A4.0
-    * 1.0 Issues: https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+user%3Aperfsonar+milestone%3A1.0
   * QA Effort
-
+  * ZenHub for project management (Andy)
 ## Notes
 
   
