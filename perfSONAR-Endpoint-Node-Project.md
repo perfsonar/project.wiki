@@ -5,7 +5,7 @@ As more of these projects begin to surface and people began to share ideas, it h
 
 The PEN project will provide the community with support for an inexpensive device capable of performing throughput and latency testing. The end goal of this project is to make deploying large numbers of perfSONAR equipped nodes a possibility without breaking the bank.
 
-Our target is to have a single well-supported device with software packages and necessary documentation available in the perfsonar 3.5 release timeframe (June 2015). Support for additional devices and further enhancements, bug fixes, etc. will continue after that.
+Our target is to share examples of well-supported devices with software packages and necessary documentation available in the perfsonar 4.0 release timeframe (April 2017). Support for additional devices and further enhancements, bug fixes, etc. will continue after that.
 
 # Goals
   * Provide the community with support for perfSONAR nodes that are small in form and inexpensive.
@@ -31,13 +31,13 @@ Our target is to have a single well-supported device with software packages and 
 
 # Deliverables
   * Hardware recommendations
-  * perfSONAR lite and other software solutions including OS
+  * perfSONAR tools/testpoint bundles and other software solutions including OS
   * Documentation including centralized MA solutions
 
-We intend to demonstrate a prototype of the first PEN device at the upcoming Link - Internet2 Global Summit in Washington DC, April 26-30
+See existing Deployment examples at http://docs.perfsonar.net/deployment_examples.html
 
 # Contact
-If you have any questions or comments please contact one of the following:
+If you have any questions, deployment examples to share, or comments please contact one of the following:
 
   * Brian Tierney - (bltieney at es.net)
   * Dan Doyle - (daldoyle at grnoc.iu.edu)
