@@ -5,7 +5,7 @@
 
 ## Agenda Topics
   * 4.0 Status
-  * QA Effort
+  * QA Effort - [Planning Document](https://docs.google.com/document/d/1O3zqjj1yzExuw6q4Y42AK0U8FivSFw2vtHBefgLdUOE/edit?usp=sharing)
   * ZenHub for project management (Andy)
 ## Notes
 
