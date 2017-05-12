@@ -28,8 +28,8 @@ The current rotation includes:
   * April 16-30, 2017: _NA_: Brian, _EU_:  Antoine
   * May 1-15, 2017: _NA_: Michael, _EU_: Szymon
   * May 16-31, 2017: _NA_: Dan, _EU_: Valentin
-  * June 1-15, 2017: _NA_: Andy, _EU_: Ivan
-  * June 16-30, 2017: _NA_: Sowmya, _EU_: Antoine
+  * June 1-15, 2017: _NA_: Andy, _EU_: Antoine
+  * June 16-30, 2017: _NA_: Sowmya, _EU_: Ivan
   * July 1-15, 2017: _NA_: Mark, _EU_:  Valentin
   * July 16-31, 2017: _NA_: Michael, _EU_: Szymon
   * August 1-15, 2017: _NA_: Dan, _EU_: Ivan
