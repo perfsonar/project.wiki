@@ -10,8 +10,7 @@
   * QA Effort - [Planning Document](https://docs.google.com/document/d/1O3zqjj1yzExuw6q4Y42AK0U8FivSFw2vtHBefgLdUOE/edit?usp=sharing)
   * Face-to-Face Planning
     * [Review Agenda](https://docs.google.com/a/lbl.gov/document/d/1UhQ2WS59-XfgiEh8ZKJIYqr8EKl_vDdnrB89Zo6av58/edit?usp=sharing)
-    * [List of Topics]
-(https://docs.google.com/a/lbl.gov/document/d/17ImRAX9NrVnAaXod9cwc4Dl9GwoAX55qiHfyN5_WEuc/edit?usp=sharing)
+    * [List of Topics](https://docs.google.com/a/lbl.gov/document/d/17ImRAX9NrVnAaXod9cwc4Dl9GwoAX55qiHfyN5_WEuc/edit?usp=sharing)
     
 
 ## Notes
