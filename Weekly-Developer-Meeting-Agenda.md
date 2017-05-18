@@ -1,16 +1,17 @@
-# May 18, 2017 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# May 25, 2017 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: 
-  * Apologies: Szymon
+  * Apologies:
 
 ## Agenda Topics
-  * Mailing list problems
   * 4.0.1 Status
     * [ZenHub board](https://github.com/perfsonar/project#boards?releases=59089fea9672c91bd8d380ab&repos=18309978,32428947,32427528,51416055,49273408,32416099,32189261,32426890,32419674,32417414,20781913,32419455,32427547,32430391,32294455)
   * QA Effort - [Planning Document](https://docs.google.com/document/d/1O3zqjj1yzExuw6q4Y42AK0U8FivSFw2vtHBefgLdUOE/edit?usp=sharing)
   * Face-to-Face Planning
-    * [Review Agenda](https://docs.google.com/a/lbl.gov/document/d/1UhQ2WS59-XfgiEh8ZKJIYqr8EKl_vDdnrB89Zo6av58/edit?usp=sharing)
+    * [Agenda](https://docs.google.com/a/lbl.gov/document/d/1UhQ2WS59-XfgiEh8ZKJIYqr8EKl_vDdnrB89Zo6av58/edit?usp=sharing)
     * [List of Topics](https://docs.google.com/a/lbl.gov/document/d/17ImRAX9NrVnAaXod9cwc4Dl9GwoAX55qiHfyN5_WEuc/edit?usp=sharing)
+  * Ubuntu 16/Debian 9 - Antoine and Valentin
+  * Update GUI and graphs to use LS caches - Michael
     
 
 ## Notes
