@@ -4,7 +4,7 @@
   * Apologies: Szymon
 
 ## Agenda Topics
-  * Introduction of UofM interns
+  * Mailing list problems
   * 4.0.1 Status
     * [ZenHub board](https://github.com/perfsonar/project#boards?releases=59089fea9672c91bd8d380ab&repos=18309978,32428947,32427528,51416055,49273408,32416099,32189261,32426890,32419674,32417414,20781913,32419455,32427547,32430391,32294455)
   * QA Effort - [Planning Document](https://docs.google.com/document/d/1O3zqjj1yzExuw6q4Y42AK0U8FivSFw2vtHBefgLdUOE/edit?usp=sharing)
