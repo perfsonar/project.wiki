@@ -20,19 +20,19 @@
 * 4.0.1 Status
     * Will push out updates for URL timeouts and ICMP traceroute immediately
 * QA Effort 
-* John Simpkins working on checklist and submission procedure for QA checklist
+    * John Simpkins working on checklist and submission procedure for QA checklist
 * Face-to-Face Planning
-* Be sure to email Linda (see web page Eric shared) so she can get headcount
+    * Be sure to email Linda (see web page Eric shared) so she can get headcount
 * Ubuntu 16/Debian 9 - Antoine and Valentin
-* Ubuntu 16 is pretty straightforward and can be done in 4.0.1 timeframe
-* Debian 9 looks straight-forward except for Django version on esmond. Need to investigate that.
-* Debian 9 not even officialy out until this summer, so definitely 4.1 timeframe.
+    * Ubuntu 16 is pretty straightforward and can be done in 4.0.1 timeframe
+    * Debian 9 looks straight-forward except for Django version on esmond. Need to investigate that.
+    * Debian 9 not even officialy out until this summer, so definitely 4.1 timeframe.
 * Update GUI and graphs to use LS caches - Michael
-* Shared slides presenting issues
-* Updating clients will be straight-forward, need to test LS caches at scale will probably be biggest challenge
+    * Shared slides presenting issues
+    * Updating clients will be straight-forward, need to test LS caches at scale will probably be biggest challenge
 * Apache security updates
-* Discussed whether it made sense to have things like testpoint pull in apache fixes
-* Group agreed we should pull into perfsonar-toolkit-security package
+    * Discussed whether it made sense to have things like testpoint pull in apache fixes
+    * Group agreed we should pull into perfsonar-toolkit-security package
     
 # May 18, 2017 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
