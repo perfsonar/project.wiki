@@ -1,3 +1,44 @@
+# June 1, 2017 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Mark, Andy, Scott H., Michael, Dan, Ivan, Valentin, Matt Z., Szymon, Brian, Eric, Ed., Marcos
+  * Apologies: Antoine
+
+## Agenda Topics
+  * 4.0.1 Status
+    * [ZenHub board](https://github.com/perfsonar/project#boards?releases=59089fea9672c91bd8d380ab&repos=18309978,32428947,32427528,51416055,49273408,32416099,32189261,32426890,32419674,32417414,20781913,32419455,32427547,32430391,32294455)
+    * Anything from last sprint we want to release immediately?
+  * QA Effort - [Planning Document](https://docs.google.com/document/d/1O3zqjj1yzExuw6q4Y42AK0U8FivSFw2vtHBefgLdUOE/edit?usp=sharing)
+  * Face-to-Face Planning
+    * [Meeting Details](http://its.umich.edu/enterprise/wifi-networks/network-speed-testing/perfsonar/developers-workshop)
+    * [Agenda](https://docs.google.com/a/lbl.gov/document/d/1UhQ2WS59-XfgiEh8ZKJIYqr8EKl_vDdnrB89Zo6av58/edit?usp=sharing)
+    * [List of Topics](https://docs.google.com/a/lbl.gov/document/d/17ImRAX9NrVnAaXod9cwc4Dl9GwoAX55qiHfyN5_WEuc/edit?usp=sharing)
+  * Measurement Archive Performance Improvements - Mark, Andy, Valentin
+  * TSDS Archiver - Dan, Andy
+  * Stable Tesh Mesh vs Nightly Test Mesh - Andy/Brian
+
+    
+
+## Notes
+  * 4.0.1 Status
+    * New RPMs going out with pscheduler-server fix
+    * May do another set with traceroute and IPv6 fixes
+  * QA Effort - [Planning Document](https://docs.google.com/document/d/1O3zqjj1yzExuw6q4Y42AK0U8FivSFw2vtHBefgLdUOE/edit?usp=sharing)
+    * Toolkit, esmond archiver and throughput plugins progressing
+    * Dan will look at writing a script to exercise pscheduler + iperf3 options
+  * Face-to-Face Planning
+    * Today is last day for hotel block
+    * Items to add to agenda:
+        * Improved traceroute visualization
+        * Possibly an item about campus deployment
+  * Measurement Archive Performance Improvements - Mark, Andy, Valentin
+    * testing shows python initialization primary cause of load
+    * agrrement on adding a streaming mode where archiver brought up once and fed jobs
+  * TSDS Archiver - Dan, Andy
+    * Main goal is to get feet wet with TSDS, not ready to migrate anything in 4.1 timeframe
+    * Issues created to write archiver, update nagios plugins and graphs
+  * Stable Tesh Mesh vs Nightly Test Mesh - Andy/Brian
+    * Action: Michael/Andy will prepare something ina  couple weeks to talk about testing
+
 # May 25, 2017 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Scott, Andy, Shawn, Mark, Dan, Michael, Luke, Ed, Valentin, Eric, Matt, Antoine, Adilah, Brian, Szymon
