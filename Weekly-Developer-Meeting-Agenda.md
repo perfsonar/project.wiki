@@ -1,7 +1,7 @@
-# June 1, 2017 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# June 15, 2017 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: 
-  * Apologies: Antoine
+  * Apologies:
 
 ## Agenda Topics
   * 4.0.1 Status
@@ -12,9 +12,9 @@
     * [Meeting Details](http://its.umich.edu/enterprise/wifi-networks/network-speed-testing/perfsonar/developers-workshop)
     * [Agenda](https://docs.google.com/a/lbl.gov/document/d/1UhQ2WS59-XfgiEh8ZKJIYqr8EKl_vDdnrB89Zo6av58/edit?usp=sharing)
     * [List of Topics](https://docs.google.com/a/lbl.gov/document/d/17ImRAX9NrVnAaXod9cwc4Dl9GwoAX55qiHfyN5_WEuc/edit?usp=sharing)
-  * Measurement Archive Performance Improvements - Mark, Andy, Valentin
-  * TSDS Archiver - Dan, Andy
-  * Stable Tesh Mesh vs Nightly Test Mesh - Andy/Brian
+  * MaDDash 2.1 - Andy
+  * Graph Enhancements - Michael
+  * Testbed Next Steps - Andy, Michael
 
     
 
