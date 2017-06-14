@@ -16,6 +16,7 @@
   * MaDDash 2.1 - Andy
   * Graph Enhancements - Michael
   * Testbed Next Steps - Andy, Michael
+  * Definition of requirements per-requester limits feature.
 
     
 
