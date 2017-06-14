@@ -7,20 +7,19 @@
   * 4.0.1 Status
     * [ZenHub board](https://github.com/perfsonar/project#boards?releases=59089fea9672c91bd8d380ab&repos=18309978,32428947,32427528,51416055,49273408,32416099,32189261,32426890,32419674,32417414,20781913,32419455,32427547,32430391,32294455)
     * Anything from last sprint we want to release immediately?
+  * 4.1 Planning
+    * [ZenHub board](https://github.com/perfsonar/project#boards?epics:settings=epicsOnly&releases=5908a12d9672c91bd8d38130&repos=93947153,32428947,32427528,51416055,32189261,32416099,75556016,76791408,42536502,32294455,32426890,42556375,32419674,20781913,32417414,32419455,32427547,18309978,91103925,32430391)
   * Lead Update
   * QA Effort - [Planning Document](https://docs.google.com/document/d/1O3zqjj1yzExuw6q4Y42AK0U8FivSFw2vtHBefgLdUOE/edit?usp=sharing)
-  * Face-to-Face Planning
-    * [Meeting Details](http://its.umich.edu/enterprise/wifi-networks/network-speed-testing/perfsonar/developers-workshop)
-    * [Agenda](https://docs.google.com/a/lbl.gov/document/d/1UhQ2WS59-XfgiEh8ZKJIYqr8EKl_vDdnrB89Zo6av58/edit?usp=sharing)
-    * [List of Topics](https://docs.google.com/a/lbl.gov/document/d/17ImRAX9NrVnAaXod9cwc4Dl9GwoAX55qiHfyN5_WEuc/edit?usp=sharing)
   * MaDDash 2.1 - Andy
   * Graph Enhancements - Michael
-  * Testbed Next Steps - Andy, Michael
   * Definition of requirements per-requester limits feature.
 
     
 
 ## Notes
+For June 22 meeting:
+   * Testbed Next Steps - Andy, Michael
 
   
 ## Where
