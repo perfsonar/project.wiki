@@ -1,3 +1,44 @@
+# June 15, 2017 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Mark, Shawn, Ryan, Adilah, Antoine, Erik, Ed, Luke, Michael, Dan
+  * Apologies: Matt Z.
+
+## Agenda Topics
+  * 4.0.1 Status
+    * [4.0.1 ZenHub board](https://github.com/perfsonar/project#boards?releases=59089fea9672c91bd8d380ab&repos=18309978,32428947,32427528,51416055,49273408,32416099,32189261,32426890,32419674,32417414,20781913,32419455,32427547,32430391,32294455)
+    * Anything from last sprint we want to release immediately?
+  * 4.1 Planning
+    * [4.1 ZenHub board](https://github.com/perfsonar/project#boards?releases=5908a12d9672c91bd8d38130&repos=93947153,32428947,32427528,51416055,32189261,32416099,75556016,76791408,42536502,32294455,32426890,42556375,32419674,20781913,32417414,32419455,32427547,18309978,91103925,32430391,49273408)
+  * Lead Update
+  * QA Effort - [Planning Document](https://docs.google.com/document/d/1O3zqjj1yzExuw6q4Y42AK0U8FivSFw2vtHBefgLdUOE/edit?usp=sharing)
+  * MaDDash 2.1 - Andy
+  * Graph Enhancements - Michael
+  * Definition of requirements per-requester limits feature.
+
+## Notes
+  * 4.0.1 Status
+    * Current sprint ends Monday
+    * Next sprint should be last, or we need to push 4.0.1 out. Will likely need to make decisions about what to cut.
+    * No pending changes that need a new rpm to be cut pre-4.0.1
+    * Update went out Monday, python-lru of RPMs got missed though and went out Wed.
+  * 4.1 Planning
+    * Almost all issues plugged-in to github/zenhub from face-rto-face
+    * Leads will review tasks again next week. 
+  * Lead Update
+    * Working on steering committee report and 4.1 planning
+  * QA Effort - [Planning Document](https://docs.google.com/document/d/1O3zqjj1yzExuw6q4Y42AK0U8FivSFw2vtHBefgLdUOE/edit?usp=sharing)
+    * QA items plugged-in for 4.1
+  * MaDDash 2.1 - Andy
+    * Two features: Historical dashboards and Filtering by host
+    * Shawn requested to be able to diff two dashboards at moment in time. Right now diff code takes URL, so may just be able to give diff the URLs
+    * Dan mentioned it would be nice to see worst state or average state (i.e. something to help see when things went wrong)
+  * Graph Enhancements - Michael
+    * See epic issue for list of features
+    * Antoine mentioned need to think about how we add TWAMP
+  * Definition of requirements per-requester limits feature.
+    * Agreed that limiting total duration over a time window is desirable
+    * Want ability to specify limit to specify both to group as a whole as well as any individual in the group
+
 # June 1, 2017 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Mark, Andy, Scott H., Michael, Dan, Ivan, Valentin, Matt Z., Szymon, Brian, Eric, Ed., Marcos
