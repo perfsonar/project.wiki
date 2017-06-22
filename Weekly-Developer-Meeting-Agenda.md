@@ -10,11 +10,11 @@
     * [4.1 ZenHub board](https://github.com/perfsonar/project#boards?releases=5908a12d9672c91bd8d38130&repos=93947153,32428947,32427528,51416055,32189261,32416099,75556016,76791408,42536502,32294455,32426890,42556375,32419674,20781913,32417414,32419455,32427547,18309978,91103925,32430391,49273408)
   * Lead Update
   * QA Effort - [Planning Document](https://docs.google.com/document/d/1O3zqjj1yzExuw6q4Y42AK0U8FivSFw2vtHBefgLdUOE/edit?usp=sharing)
-  * Testbed Next Steps - Andy, Michael
     
 
 ## Notes
-
+For future meeting:
+  * Testbed Next Steps - Andy, Michael
   
 ## Where
 Please click this URL to start or join. https://ESNet.zoom.us/j/222169727
