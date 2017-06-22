@@ -1,3 +1,31 @@
+# June 22, 2017 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Michael, Scott H., Dan, Luke, Mark, Hakan, Ivan
+  * Apologies:
+
+## Agenda Topics
+  * 4.0.1 Status
+    * [4.0.1 ZenHub board](https://github.com/perfsonar/project#boards?releases=59089fea9672c91bd8d380ab&repos=18309978,32428947,32427528,51416055,49273408,32416099,32189261,32426890,32419674,32417414,20781913,32419455,32427547,32430391,32294455)
+  * 4.1 Planning
+    * [4.1 ZenHub board](https://github.com/perfsonar/project#boards?releases=5908a12d9672c91bd8d38130&repos=93947153,32428947,32427528,51416055,32189261,32416099,75556016,76791408,42536502,32294455,32426890,42556375,32419674,20781913,32417414,32419455,32427547,18309978,91103925,32430391,49273408)
+  * Lead Update
+  * QA Effort - [Planning Document](https://docs.google.com/document/d/1O3zqjj1yzExuw6q4Y42AK0U8FivSFw2vtHBefgLdUOE/edit?usp=sharing)
+
+## Notes
+  * 4.0.1 Status
+    * Started new sprint Monday
+    * Decided to do one more sprint after this, then will start packaging and getting ready for RC1
+  * 4.1 Planning
+    * Everything input, too much tasks as expected and people (especially Michael) way oversubscribed
+    * Andy went through today and moved tasks to icebox that he thinks we should drop due to lack of resources. Cut Michael's load in half.
+    * Andy also handed a few thing to Valentin
+    * Project plan is just about there, but need to review with leads
+  * Lead Update
+    * Working on steering committee report and 4.1 project plan
+  * QA Effort - [Planning Document](https://docs.google.com/document/d/1O3zqjj1yzExuw6q4Y42AK0U8FivSFw2vtHBefgLdUOE/edit?usp=sharing)
+    * Michael added some graphs and toolkit tests
+    * Andy added some esmond archiver tests
+
 # June 15, 2017 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Mark, Shawn, Ryan, Adilah, Antoine, Erik, Ed, Luke, Michael, Dan
