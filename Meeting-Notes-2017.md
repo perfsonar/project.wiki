@@ -1,6 +1,6 @@
 # July 27, 2017 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
-  * Attendees: Eric K., Michael, Dan, Mark, Matt, Marcos, Ivan, Ivana
+  * Attendees: Eric K., Michael, Dan, Mark, Matt, Marcos, Ivan, Ivana, Szymon, Scott C.
   * Apologies: Antoine
 
 ## Agenda Topics
