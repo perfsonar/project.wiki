@@ -29,7 +29,7 @@
 * [Versioning](https://github.com/perfsonar/project/wiki/Versioning)
 * [Using the Issue Tracker](https://github.com/perfsonar/project/wiki/Using-the-Issue-Tracker)
 * [Toolkit Testing Checklist](https://github.com/perfsonar/project/wiki/Toolkit-Testing-Checklist)
-* [Graphs GUI Testing Checklist](https://docs.google.com/a/umich.edu/document/d/1UOxBHUquZH3FIxhtQHgJrj5HVJ7BlyAjyzhSiQbkO48/edit?usp=sharing)
+* [Graphs GUI Testing Checklist](https://github.com/perfsonar/project/wiki/Graphs-GUI-Testing-Checklist)
 * [Web100 Kernel Release Procedure](https://github.com/perfsonar/project/wiki/Web100-Kernel-Release-Procedure)
 * [Releasing a Debian Package](https://github.com/perfsonar/project/wiki/Releasing-a-Debian-package)
 * [Debian repositories structure](https://github.com/perfsonar/project/wiki/Debian-repositories-structure)
