@@ -1,3 +1,29 @@
+# July 27, 2017 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Eric K., Michael, Dan, Mark, Matt, Marcos, Ivan, Ivana
+  * Apologies: Antoine
+
+## Agenda Topics
+  * 4.0.1 Status
+    * [4.0.1 ZenHub board](https://app.zenhub.com/workspace/o/perfsonar/project/boards?releases=59089fea9672c91bd8d380ab&repos=32430391,91103925,18309978,32427547,32419455,32417414,20781913,32419674,42556375,32426890,32294455,42536502,76791408,75556016,32416099,32189261,49273408,51416055,32427528,32428947,93947153)
+  * 4.1 Planning
+    * [4.1 ZenHub board](https://app.zenhub.com/workspace/o/perfsonar/project/boards?releases=5908a12d9672c91bd8d38130&repos=32430391,91103925,18309978,32427547,32419455,32417414,20781913,32419674,42556375,32426890,32294455,42536502,76791408,75556016,32416099,32189261,49273408,51416055,32427528,32428947,93947153)
+  * Lead Update
+  * QA Effort - [Planning Document](https://docs.google.com/document/d/1O3zqjj1yzExuw6q4Y42AK0U8FivSFw2vtHBefgLdUOE/edit?usp=sharing)
+
+## Notes
+  * 4.0.1 Status
+    * Email going out today after Andy confirms status of Debian packages with Antoine and Valentin
+  * 4.1 
+    * In two weeks start going through epic issues
+  * Lead update
+    * Not much to report, confirmed 4.0.1 is ready
+  * QA effort
+   * No updates
+  * Meetings next week
+   * Dan will run on Thursday unless not much to discuss
+   * Plan on having Monday and Wednesday meetings, but Dan and Andy out so cancel if not much to discuss
+
 # July 13, 2017 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Valentin, Ivana, Michael, Luke, Ed, Erik, Scott C., Scott H., Mark, Antoine, Hakan, Ivan, Shawn
