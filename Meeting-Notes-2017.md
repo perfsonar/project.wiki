@@ -19,10 +19,10 @@
   * Lead update
     * Not much to report, confirmed 4.0.1 is ready
   * QA effort
-   * No updates
+    * No updates
   * Meetings next week
-   * Dan will run on Thursday unless not much to discuss
-   * Plan on having Monday and Wednesday meetings, but Dan and Andy out so cancel if not much to discuss
+    * Dan will run on Thursday unless not much to discuss
+    * Plan on having Monday and Wednesday meetings, but Dan and Andy out so cancel if not much to discuss
 
 # July 13, 2017 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
