@@ -14,7 +14,7 @@
     * NRP meeting
     * 9/22 CI talk
   * QA Effort - [Planning Document](https://docs.google.com/document/d/1O3zqjj1yzExuw6q4Y42AK0U8FivSFw2vtHBefgLdUOE/edit?usp=sharing)
-  * UMich perfSONAR summer wrap-up presentation
+  * UMich perfSONAR summer wrap-up presentation (Reminder to Andy: Record this part of meeting)
 ## Notes
 For future meeting:
   * Testbed Next Steps - Andy, Michael
