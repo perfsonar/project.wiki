@@ -1,3 +1,35 @@
+# August 10, 2017 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Ryan, Adilah, Scott C., Erik, Mark, Ed, Ivan, Luke, Michael, Szymon
+  * Apologies: Antoine, Valentin, Eric B., Matt Z., Ivana, Dan
+
+## Agenda Topics
+  * UMich perfSONAR summer wrap-up presentation (Reminder to Andy: Record this part of meeting)
+  * 4.0.1 Status
+    * [4.0.1 ZenHub board](https://app.zenhub.com/workspace/o/perfsonar/project/boards?releases=59089fea9672c91bd8d380ab&repos=32430391,91103925,18309978,32427547,32419455,32417414,20781913,32419674,42556375,32426890,32294455,42536502,76791408,75556016,32416099,32189261,49273408,51416055,32427528,32428947,93947153)
+  * 4.0.2
+  * 4.1 Planning
+    * [4.1 ZenHub board](https://app.zenhub.com/workspace/o/perfsonar/project/boards?releases=5908a12d9672c91bd8d38130&repos=32430391,91103925,18309978,32427547,32419455,32417414,20781913,32419674,42556375,32426890,32294455,42536502,76791408,75556016,32416099,32189261,49273408,51416055,32427528,32428947,93947153)
+  * Lead Update
+  * QA Effort - [Planning Document](https://docs.google.com/document/d/1O3zqjj1yzExuw6q4Y42AK0U8FivSFw2vtHBefgLdUOE/edit?usp=sharing)
+
+## Notes
+  * UMich perfSONAR summer wrap-up presentation (Reminder to Andy: Record this part of meeting)
+     * See http://perfsonar-dev.es.net/2017-08-10-Umich-SNMP-Tools.mp4
+  * 4.0.1 Status
+    * On track for Monday or Tuesday release
+  * 4.0.2
+     * Officially going to do 4.0.2 in November (beta before TechEx)
+     * Action: Mark stuff in ZenHub you want in 4.0.2
+  * 4.1 Planning
+    * Will talk more next week
+  * Lead Update
+    * Agreed 4.0.2 a good idea
+    * NRP meeting had lots of perfSONAR mentions
+    * We will give a webinar on 9/22 to CI group on upcoming 4.1. Coordinated by Jason Z.
+  * QA Effort - [Planning Document](https://docs.google.com/document/d/1O3zqjj1yzExuw6q4Y42AK0U8FivSFw2vtHBefgLdUOE/edit?usp=sharing)
+    * Action: We should review 4.1 QA tasks so we are sure everything makes sense. 
+
 # August 3, 2017 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Dan, Mark, Ivan, Scott, Szymon, Erik, Matt, Shawn, Ed
