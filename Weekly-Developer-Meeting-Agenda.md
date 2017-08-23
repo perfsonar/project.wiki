@@ -1,10 +1,9 @@
-# August 17, 2017 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# August 24, 2017 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: 
   * Apologies: 
 
 ## Agenda Topics
-  * 4.0.1 released
   * 4.0.2
     * [4.0.2 ZenHub board](https://app.zenhub.com/workspace/o/perfsonar/project/boards?releases=5989bf5821e99708ec52f000&repos=32430391,91103925,18309978,32427547,32419455,32417414,20781913,32419674,42556375,32426890,32294455,42536502,76791408,75556016,32416099,32189261,49273408,51416055,32427528,32428947)
   * 4.1 Planning
