@@ -1,3 +1,37 @@
+# September 7, 2017 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Mark, Shawn, Matt Z., Erik, Scott C., Szymon, Ivan, Ed, Antoine
+  * Apologies: 
+
+## Agenda Topics
+  * 4.0.2
+    * [4.0.2 ZenHub board](https://app.zenhub.com/workspace/o/perfsonar/project/boards?releases=5989bf5821e99708ec52f000&repos=32430391,91103925,18309978,32427547,32419455,32417414,20781913,32419674,42556375,32426890,32294455,42536502,76791408,75556016,32416099,32189261,49273408,51416055,32427528,32428947)
+  * 4.1 Planning
+    * [4.1 ZenHub board](https://app.zenhub.com/workspace/o/perfsonar/project/boards?releases=5908a12d9672c91bd8d38130&repos=32430391,91103925,18309978,32427547,32419455,32417414,20781913,32419674,42556375,32426890,32294455,42536502,76791408,75556016,32416099,32189261,49273408,51416055,32427528,32428947,93947153)
+  * Lead Update
+    - Look at slides
+  * QA Effort - [Planning Document](https://docs.google.com/document/d/1O3zqjj1yzExuw6q4Y42AK0U8FivSFw2vtHBefgLdUOE/edit?usp=sharing)
+  * TWAMP
+  
+  
+  
+## Notes
+  * 4.0.2
+    * On track
+    * Ed got Ryan back, hopes to have SNMP issues resolved next week
+  * 4.1 Planning
+    * TWAMP effotr started
+    * pSConfig libs progressing
+  * Lead Update
+    * Look at slides for 9/22. Want to add more why, fill-in details and maybe add some stuff from Mark's API talk
+  * TWAMP
+    * Working on implementing powstream version, most of talk centered around on how we need to fit into pscheduler
+    * TWAMP has three sets of timestamps, with each set containing a host and network time: when sender host sent, when reflecter received when sender received.  Can use these three to get an idea of unidirectional delays as well as a rtt (which is a bit different than the addition of the one-ways)
+    * Most important part for plug-in is figuring out how it fits into rtt pscheduler test. Will want protocol but also will likely need some extra fields to capture unidirectional stuff
+    * Might also make sense to put in latency/latencybg test and just capture one way stats. Could do similar and add section for two-way stats
+    * There will likely be a rttbg test to be added as well.
+
+
 # August 10, 2017 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Ryan, Adilah, Scott C., Erik, Mark, Ed, Ivan, Luke, Michael, Szymon
