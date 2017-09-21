@@ -1,3 +1,21 @@
+# September 21, 2017 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+
+  * Attendees: Andy, Mark, Valentin, Luke, Michael, Dan, Ivan, Antoine, Matt, Ivana
+  * Apologies: Szymon
+
+## Agenda Topics
+  * 4.0.2
+    * On track
+  * 4.1 Planning
+    * On track
+  * Lead Update
+    * Looking at doing a requirements workshop, extremely early stages
+  * QA Effort - [Planning Document](https://docs.google.com/document/d/1O3zqjj1yzExuw6q4Y42AK0U8FivSFw2vtHBefgLdUOE/edit?usp=sharing)
+    * No update
+  * Workshop on Tuesday
+    * Went well, had 41 people even with issues of having only 25 slots for the first part
+    * Will likely do some more workshops on different topics
+
 # September 14, 2017 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Ivana, Andy, Mark, Erik, Valentin, Ivan, Matt Z., Hakan, Szymon, Dan, Michael, Ed, Antoine, Luke, Scott C.
