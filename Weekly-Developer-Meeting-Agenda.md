@@ -11,6 +11,8 @@
   * Lead Update
   * QA Effort - [Planning Document](https://docs.google.com/document/d/1O3zqjj1yzExuw6q4Y42AK0U8FivSFw2vtHBefgLdUOE/edit?usp=sharing)
 
+  * GlobalSummit 2018 - CFP is out; do we want to do anything next year?  (Mark) 
+
 ## Notes
 For future meeting:
   * Testbed Next Steps - Andy, Michael
