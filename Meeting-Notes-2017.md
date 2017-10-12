@@ -28,7 +28,7 @@
   * GlobalSummit 2018 - CFP is out; do we want to do anything next year?  (Mark) 
     * agreed we should at least get a slot. Mark will submit. Group of us can work on description if needed at TechEx.
   * Schedule for this meeting going forward (Andy)
-   * Next meeting on 11/2, will be every 2 weeks thereafter
+    * Next meeting on 11/2, will be every 2 weeks thereafter
 
 # September 28, 2017 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
