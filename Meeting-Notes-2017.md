@@ -30,7 +30,6 @@
   * Schedule for this meeting going forward (Andy)
    * Next meeting on 11/2, will be every 2 weeks thereafter
 
-## Where
 # September 28, 2017 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Mark, Szymon, Valentin, Erik, Shawn, Dan, Michael, Antoine, Ivan, Scott C., Ed
