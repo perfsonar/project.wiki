@@ -1,3 +1,18 @@
+  * 4.0.2
+    * On track, will finalize release schedule after TechEx
+  * 4.1 Planning
+    * No major updates
+  * Lead Update
+    * Talked about techex, Cisco testing, centos7 testing, and face-to-face
+  * QA Effort - [Planning Document](https://docs.google.com/document/d/1O3zqjj1yzExuw6q4Y42AK0U8FivSFw2vtHBefgLdUOE/edit?usp=sharing)
+    * No updates
+  * TechEx 2017 - Discussion of comments on slides
+    * Mark taking pass today
+  * GlobalSummit 2018 - CFP is out; do we want to do anything next year?  (Mark) 
+    * agreed we should at least get a slot. Mark will submit. Group of us can work on description if needed at TechEx.
+  * Schedule for this meeting going forward (Andy)
+   * Next meeting on 11/2, will be every 2 weeks thereafter
+
 # September 28, 2017 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: Andy, Mark, Szymon, Valentin, Erik, Shawn, Dan, Michael, Antoine, Ivan, Scott C., Ed
