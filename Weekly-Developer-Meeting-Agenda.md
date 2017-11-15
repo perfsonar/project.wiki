@@ -15,16 +15,28 @@
 
 
 ## Where
-Please click this URL to start or join. https://ESNet.zoom.us/j/222169727
+Join from PC, Mac, Linux, iOS or Android: https://ESnet.zoom.us/j/472902869
 
-Join from a dial-in phone:
-> Dial: +1 (415) 762-9988 or +1 (646) 568-7788
-> Meeting ID: 222 169 727
-> International numbers available: https://ESNet.zoom.us/zoomconference
+Or iPhone one-tap :
+    US: +16699006833,,472902869#  or +16465588656,,472902869# 
+Or Telephone:
+    Dial(for higher quality, dial a number based on your current location)：
+        US: +1 669 900 6833  or +1 646 558 8656 
+    Meeting ID: 472 902 869
+    International numbers available: https://ESnet.zoom.us/zoomconference?m=EbH1q8BQiJQ6w0GZPrU5LGaFilEr5RI6
 
-Join from a H.323/SIP room system:
+Or an H.323/SIP room system:
+    H.323: 
+        162.255.37.11 (US West)
+        162.255.36.11 (US East)
+        221.122.88.195 (China)
+        115.114.131.7 (India)
+        213.19.144.110 (EMEA)
+        202.177.207.158 (Australia)
+        209.9.211.110 (Hong Kong)
+        64.211.144.160 (Brazil)
+        69.174.57.160 (Canada)
+    Meeting ID: 472 902 869
 
-> Dial: 162.255.36.11 (US East) or 162.255.37.11 (US West) or 213.19.144.110 (Europe)
-> Meeting ID: 222 169 727
+    SIP: 472902869@zoomcrc.com
 
-For example: 222169727@162.255.36.11
