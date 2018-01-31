@@ -10,7 +10,7 @@
   * QA Effort - [Planning Document](https://docs.google.com/document/d/1O3zqjj1yzExuw6q4Y42AK0U8FivSFw2vtHBefgLdUOE/edit?usp=sharing)
   * Face-to-Face Meeting Topics 
     * [Google Doc](https://docs.google.com/document/d/14Wcr9I1kSqsEWJNK14s7LlF1ffAsZnDM2CcLcreT0VM/edit?usp=sharing)
-  * micro dependability by Olav Kvittem
+  * micro dependability by Olav Kvittem - UNINETT
     * presentation of visualisation tools and results
     * discussion about opportunity to integrate into perfSONAR
 
