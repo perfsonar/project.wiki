@@ -4,15 +4,15 @@
   * Apologies: 
 
 ## Agenda Topics
+  * micro dependability by Olav Kvittem - UNINETT
+    * presentation of visualisation tools and results
+    * discussion about opportunity to integrate into perfSONAR
   * 4.1 Planning
     * [4.1 ZenHub board](https://app.zenhub.com/workspace/o/perfsonar/project/boards?releases=5908a12d9672c91bd8d38130&repos=32430391,91103925,18309978,32427547,32419455,32417414,20781913,32419674,42556375,32426890,32294455,42536502,76791408,75556016,32416099,32189261,49273408,51416055,32427528,32428947,93947153)
   * Lead Update
   * QA Effort - [Planning Document](https://docs.google.com/document/d/1O3zqjj1yzExuw6q4Y42AK0U8FivSFw2vtHBefgLdUOE/edit?usp=sharing)
   * Face-to-Face Meeting Topics 
     * [Google Doc](https://docs.google.com/document/d/14Wcr9I1kSqsEWJNK14s7LlF1ffAsZnDM2CcLcreT0VM/edit?usp=sharing)
-  * micro dependability by Olav Kvittem - UNINETT
-    * presentation of visualisation tools and results
-    * discussion about opportunity to integrate into perfSONAR
 
 ## Notes
 
