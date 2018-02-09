@@ -2,4 +2,4 @@ The information registered by perfSONAR nodes to the Lookup Service is for one p
 
 This information is then available on perfSONAR services like the [ESnet Service Directory](http://stats.es.net/ServicesDirectory/) and directly on each of the perfSONAR toolkit web interface.
 
-As the information entered is optional and manually introduced by the node administrators, there is interest at looking at the information accuracy and at ways to improve it.
+As the information entered is optional and manually introduced by the node administrators, there is interest at looking at the information accuracy, at ways to improve it and at incentives for node administrators to register more useful information into the Lookup Service.
