@@ -1,0 +1,5 @@
+The information registered by perfSONAR nodes to the Lookup Service is for one part filled in by perfSONAR node administrators and for other parts automatically by the software.  Posting that information to the Lookup Service is recommended, as this helps other perfSONAR users to locate a node, know what kind of measurements are available to run and what kind of performance to expect.  However this registration is not mandatory and one can decide which information is sent to the Lookup Service.
+
+This information is then available on perfSONAR services like the [ESnet Service Directory](http://stats.es.net/ServicesDirectory/) and directly on each of the perfSONAR toolkit web interface.
+
+As the information entered is optional and manually introduced by the node administrators, there is interest at looking at the information accuracy and at ways to improve it.
