@@ -9,7 +9,10 @@
   * Lead Update
   * QA Effort - [Planning Document](https://docs.google.com/document/d/1O3zqjj1yzExuw6q4Y42AK0U8FivSFw2vtHBefgLdUOE/edit?usp=sharing)
   * TechExchange Proposal
-  * Versioning and Branching (Mark)
+  * TechEx CFP
+    * Advanced Networking track
+    * Workshop (Monday instead of Sunday this year)
+  * Versioning and Branching (Mark) - This can wait a couple of weeks if needed.
 
 
 ## Notes
