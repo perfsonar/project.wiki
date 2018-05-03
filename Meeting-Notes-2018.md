@@ -1,3 +1,13 @@
+# May 3, 2018 Conference Call 4:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CET
+
+  * Attendees: Andy, Hakan, Valentin, Dan, Michael, Mark, Ed, Scott, Sowmya
+  * Apologies: 
+
+## Notes
+  * LS Cache Discussion
+    * Action: Michael will start task list of known work to be done related to LS
+    * Action: Sowmya will try to dig-up old LS use cases and send to to dev list
+
 # April 19, 2018 Conference Call 4:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CET
 
   * Attendees: Andy, Hakan, Ivan, Shawn, Ed, Valentin, Antoine, Mark, Matt, Michael, Dan, Scott
