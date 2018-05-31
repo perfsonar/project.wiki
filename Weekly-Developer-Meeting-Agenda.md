@@ -9,6 +9,7 @@
   * Lead Update
   * QA Effort
   * Product comparison (Andy)
+   * https://docs.google.com/spreadsheets/d/1qCRbzkRqdclJmnG_HkRwNrAe64Jx0XtflE_7oZB4PuQ/edit?usp=sharing
   * Projects for 4.2 and Later (Mark)
     * Python 3
     * Powstream replacement
