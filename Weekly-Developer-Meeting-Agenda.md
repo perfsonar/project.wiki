@@ -10,6 +10,9 @@
   * QA Effort
   * Product comparison (Andy)
     * https://docs.google.com/spreadsheets/d/1qCRbzkRqdclJmnG_HkRwNrAe64Jx0XtflE_7oZB4PuQ/edit?usp=sharing
+  * GitHub contingency plans
+    * Regular backup
+    * Alternates, in case Microsoft tries to monetize us
   * Projects for 4.2 and Later (Mark)
     * Python 3
     * Powstream replacement
