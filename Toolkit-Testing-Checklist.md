@@ -29,7 +29,7 @@ This page contains a checklist of things to test, and questions to answer, befor
 ### Upgraded Installation
   * `_____` Could you use existing accounts to access the machine?
   * `_____` Were services you enabled (including SSH and NTP) available after the upgrade?
-  * `_____` Did host addressing work as expected (e.g. DHCP, Statuc, Hostname)?
+  * `_____` Did host addressing work as expected (e.g. DHCP, Static, Hostname)?
 
 ### GUI/Display
   * `_____` If you got to http://*myhost* are you taken to the new web interface?
@@ -44,7 +44,8 @@ This page contains a checklist of things to test, and questions to answer, befor
   * `_____` Is the page using https?
 
 ### Databases
-  * `_____` Is cassandra running (_/sbin/service cassandra status_)?
+  * `_____` Is cassandra running (_systemctl status cassandra_)?
+  * `_____` Is postgresql 9.5 running (_systemctl status postgresql-9.5_)?
 
 ### Launching Configuration GUI
   * `_____` Click **Configuration**. Did the page ask you to authenticate before entering information?  Were you able to authenticate with root or other administrator credentials (perfSONAR web administrator account)? 
@@ -64,11 +65,6 @@ This page contains a checklist of things to test, and questions to answer, befor
 ### Configuration - Enabled Services
   * `_____` Are the labels, prompts, and pop-ups clear and informative?
   * `_____` Does the list of which services are enabled match what it was before the upgrade?
-  * `_____` Are the services listed as enabled actually running, and are those listed as disabled, not running? Can be checked via the **Services** section in the main page.
-  * `_____` Are iptables and other services still running after the upgrade?
-  * `_____` Is the Lookup Service registering the configured address (use **ServicesDirectory** for this check)?
-  * `_____` Are Apache directory indexes disabled?
-  * `_____` Is nscd enabled?
 
 ### Configuration - Scheduled Tests
   * `_____` Are the labels, prompts, and pop-ups clear and informative?
@@ -107,8 +103,6 @@ This page contains a checklist of things to test, and questions to answer, befor
   * `_____` Is you service registered in the sLS? Check _http://stats.es.net/ServicesDirectory/_ after 10 minutes or so. Also note that private addresses may be ignored.
 
 ### Configuration - Enabled Services
-  * `_____` Select **Select only bandwidth services**, it should enable BWCTL. It should disable owamp.
-  * `_____` Select **Select only latency services**, it should enable owamp. It should disable BWCTL.
   * `_____` Individually select and deselect components.
   * `_____` Click **Save**, make sure that everything that should be enabled is started, and everything that should be disabled is stopped.
   * `_____` After entering information, did the page save cleanly?
@@ -154,12 +148,17 @@ This page contains a checklist of things to test, and questions to answer, befor
   * `_____` Do the labels and data in hover box correspond to the graph line in terms of value and time point?
 
 ### Command Line Tools
-  * `_____` Does OWAMP on the command line to a server (use one at Internet2 or ESnet) function as expected?
-  * `_____` Does BWCTL on the command line to a server (use one at Internet2 or ESnet) function as expected?  Please try using –T options for iperf, nuttcp, and iperf3.
-  * `_____` Does pscheduler on the command line to a server (use one at Internet2 or ESnet) function as expected?
+  * `_____` Does OWAMP on the command line to a server function as expected? e.g. `owping lbl-owamp.es.net`
   * `_____` Does traceroute on the command line to a server (use one at Internet2 or ESnet) function as expected?
   * `_____` Does tracepath on the command line to a server (use one at Internet2 or ESnet) function as expected?
   * `_____` Does ping on the command line to a server (use one at Internet2 or ESnet) function as expected?
+
+### pScheduler
+  * `_____` Does the command `pscheduler troubleshoot` complete without finding any problems?
+
+### pSConfig
+  * `_____` Does the command `psconfig remote list` show the URLs that were configured prior to upgrade (or no URLs if this is a fresh install)?
+  * `_____` Does the command `psconfig pscheduler-stats` complete successfully?
 
 ### Documentation
   * `_____` Were you able to find the right documentation wrt tested functionalities?
