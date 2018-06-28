@@ -1,3 +1,23 @@
+# June 28, 2018 Conference Call 4:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CET
+
+  * Attendees: Mark, Andy, Dan, Erik, Sowmya, Scott, Hakan, Antoine, Szymon, Michael
+  * Apologies: 
+
+## Agenda Topics
+  * 4.1 Planning
+    * [4.1 ZenHub board](https://app.zenhub.com/workspace/o/perfsonar/project/boards?releases=5908a12d9672c91bd8d38130&repos=32430391,91103925,18309978,32427547,32419455,32417414,20781913,32419674,42556375,32426890,32294455,42536502,76791408,75556016,32416099,32189261,49273408,51416055,32427528,32428947,93947153)
+  * Lead Update
+  * QA Effort
+
+## Notes
+  * 4.1 Planning
+    * A couple outstanding issues, but will hopefully send email out this afternoon or Friday
+  * Lead Update
+    * looking at steering committee meeting
+  * QA Effort
+    * Michael setup ELK for looking at pscheduler logs
+
+
 # May 3, 2018 Conference Call 4:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CET
 
   * Attendees: Andy, Hakan, Valentin, Dan, Michael, Mark, Ed, Scott, Sowmya
