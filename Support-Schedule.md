@@ -16,7 +16,6 @@ The current rotation includes:
   * Antoine Delvaux
   * Valentin Vidic
 
-(Please volunteer if you'd like to be added to the rotation!)
 
 # Schedule
   * January 1-15, 2018: _NA_: Dan, _EU_: Valentin
