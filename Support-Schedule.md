@@ -7,7 +7,8 @@ The current rotation includes:
 
   * Andy Lake
   * Sowmya Balasubramanian
-  * Dan Doyle
+  * Scott Chevalier
+  * Ed Colone
   * Michael Johnson
   * Mark Feit
   * Ivan Garnizov
@@ -34,13 +35,13 @@ The current rotation includes:
   * July 16-31, 2018: _NA_: Mark, _EU_: Szymon
   * August 1-15, 2018: _NA_: Michael, _EU_: Ivan
   * August 16-31, 2018: _NA_: Andy, _EU_: Antoine
-  * September 1-15, 2018: _NA_: Scott, _EU_: Valentin
-  * September 15-30, 2018: _NA_: Ed, _EU_: Szymon
+  * September 1-15, 2018: _NA_: Ed, _EU_: Valentin
+  * September 15-30, 2018: _NA_: Scott, _EU_: Szymon
   * October 1-15, 2018: _NA_: Sowmya, _EU_:  Ivan
   * October 16-31, 2018: _NA_: Mark, _EU_: Antoine
   * November 1-15, 2018: _NA_: Michael, _EU_: Valentin
   * November 16-30, 2018: _NA_: Andy, _EU_: Szymon
-  * December 1-15, 2018: _NA_: Scott, _EU_: Ivan
-  * December 15-31, 2018: _NA_: Ed, _EU_: Antoine
+  * December 1-15, 2018: _NA_: Ed, _EU_: Ivan
+  * December 15-31, 2018: _NA_: Scott, _EU_: Antoine
   * January 1-15, 2019: _NA_: Sowmya, _EU_: Valentin
   * January 15-30, 2019: _NA_: Mark, _EU_: Szymon
