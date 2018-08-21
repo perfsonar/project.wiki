@@ -5,9 +5,13 @@
 Following the release of perfSONAR 4.1, the development team adopted a more-formal scheme for version control during development.  There are central tenets:
 
  * Any change is to be developed along a branch named after the release for which it is intended.
- * Once the code on the branch is ready to be released, the branch is locked and the release is done.
+ * Once the code on the branch is ready to be released, the branch is closed and the release is done.
  * Changes made in the branch are merged into branches for later releases.
 
+
+# Repository Preparation
+
+After a repository has been cloned, the [standard perfSONAR Git hooks](https://github.com/perfsonar/perfsonar-git-hooks) can be used to do client-side enforcement of branch closures.  Installing the hooks is optional but strongly recommended.
 
 
 # Making a Change
@@ -29,11 +33,36 @@ Following the release of perfSONAR 4.1, the development team adopted a more-form
 
 # Release Procedures
 
-## Locking a Branch
+## Lock the Release Branch
 
-Following a release, the branch being released is considered closed.
+Once a branch is considered ready for release, it is closed to further changes.  Enforcement of this closure happens at two levels:  in the local repository using a hook within the Git repository (which can be bypassed) and administratively within GitHub (which cannot).
 
-## 
+### Closing the Branch in Git
+
+(Note that this process will, at some point, be automated.)
+
+ 1. Make sure the repository has been prepared as described above.
+ 1. Change into the root directory of the repository.
+ 1. `touch BRANCH-CLOSED`
+ 1. `git add BRANCH-CLOSED`
+ 1. `git commit -a -m "Closing branch for release."`
+ 1. `git push`
+
+### Closing the Branch in GitHub
+
+ 1. Log into GitHub using an administrator account.
+ 1. Go to the repository that is to be closed.
+ 1. Select the `Settings` tab.
+ 1. Select `Branches` in the left-side pane.
+ 1. Click `Add Rule`.
+ 1. Apply the rule to the name of the branch being closed (e.g., `9.1`).  Note that wildcards are possible, so the number of rules can be kept down by using them.  (E.g., if all of the 9.x releases are closed, a single `9*` rule would cover all of them.)
+ 1. Select `Include administrators`.
+ 1. Select `Restrict who can push to matching branches`.  Put only the release administrator, `arlake228` on the list.
+ 1. Click `Add`.  Note that the change may take a few minutes to take effect.
+
+## Create Branches for Future Development
+
+**TODO: Flesh this out.**
 
  * `9.0` (Paradigm Shift release)
    * Close the `9.0` branch (see above)
