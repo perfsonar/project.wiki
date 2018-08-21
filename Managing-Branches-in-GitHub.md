@@ -33,7 +33,7 @@ After a repository has been cloned, the [standard perfSONAR Git hooks](https://g
 
 # Release Procedures
 
-## Lock the Release Branch
+## Close the Release Branch
 
 Once a branch is considered ready for release, it is closed to further changes.  Enforcement of this closure happens at two levels:  in the local repository using a hook within the Git repository (which can be bypassed) and administratively within GitHub (which cannot).
 
@@ -43,6 +43,7 @@ Once a branch is considered ready for release, it is closed to further changes. 
 
  1. Make sure the repository has been prepared as described above.
  1. Change into the root directory of the repository.
+ 1. Check out the branch to be closed (`git checkout x.x`). 
  1. `touch BRANCH-CLOSED`
  1. `git add BRANCH-CLOSED`
  1. `git commit -a -m "Closing branch for release."`
