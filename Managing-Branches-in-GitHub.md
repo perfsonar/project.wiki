@@ -61,6 +61,10 @@ Once a branch is considered ready for release, it is closed to further changes. 
  1. Select `Restrict who can push to matching branches`.  Put only the release administrator, `arlake228` on the list.
  1. Click `Add`.  Note that the change may take a few minutes to take effect.
 
+## Merge Changes into Open Future Branches
+
+**TODO: Flesh this out.**
+
 ## Create Branches for Future Development
 
 **TODO: Flesh this out.**
