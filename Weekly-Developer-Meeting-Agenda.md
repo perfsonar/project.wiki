@@ -6,8 +6,10 @@
 ## Agenda Topics
   * 4.1 Status
   * Lead Update
+    * [Steering Committee Slides](https://docs.google.com/presentation/d/1VQDsYHZCH6VA9YkeDgAoHZpRWSeqoUy7ne6cGmjd7qo/edit?usp=sharing)
   * QA Effort
   * Face-to-Face Planning
+    * [Topic Brainstorming Document](https://docs.google.com/document/d/1gJi1mUUcMQqNipyKj7e1MxgulGgZVIyafMjq9opN5a8/edit)
 
 ## Notes
 
