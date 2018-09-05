@@ -1,3 +1,5 @@
+**NOTE:  The Web100 kernel is no longer supported by perfSONAR and should no longer be released.  This page is for historical information only.**
+
 The perfSONAR Toolkit runs a web100 version of the standard CentOS kernel. The perfSONAR team is responsible for patching and building a web100 version of the kernel each time a new kernel gets released. When a new kernel is released by CentOS, all new toolkits created or existing instances that are updated, will receive the non-web100 version of the kernel until we release a web100 version. This will break NDT and NPAD until the new kernel is released.
 
 In order to mitigate problems when a new kernel becomes available we have developed a process for identifying, announcing, and releasing a new kernel. The steps for doing so and the individuals responsible are outlined in this document.
