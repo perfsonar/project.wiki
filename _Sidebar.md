@@ -10,6 +10,7 @@
 ## Writing Code
 * [Getting Source Code](https://github.com/perfsonar/project/wiki/Getting-Source-Code)
 * [Coding Guidelines](https://github.com/perfsonar/project/wiki/Coding-Guidelines)
+* [Managing Branches in GitHub](https://github.com/perfsonar/project/wiki/Managing-Branches-in-GitHub)
 
 ## Building and Packaging 
 ### CentOS
