@@ -35,7 +35,7 @@ Repackaging releases define one more number depending on the package type:
 
 # Git Tagging
 
-Git tagging is used to mark software as belonging to a particular release. Git tags always start with the letter "v" (see [[Managing-Branches-in-GitHub]].  Using the version components in the previous section, tags should take the following forms:
+Git tagging is used to mark software as belonging to a particular release. Git tags always start with the letter "v" (see [Managing Branches in GitHub](https://github.com/perfsonar/project/wiki/Managing-Branches-in-GitHub)).  Using the version components in the previous section, tags should take the following forms:
 
 * If code is for a **pre-release**:
 
