@@ -18,6 +18,8 @@ The following are the basic tenants of the branching strategy.
  * When it is time for release, the release branch will be merged into master and any later release branches. Master will be tagged and the release branch will be closed. No further changes should be made to the closed release branch. A new release branch will be created for the next version and the process will repeat.
 
 ## Naming Conventions
+*See [Versioning](https://github.com/perfsonar/project/wiki/Versioning) for a discussion on perfSONAR versioning*
+
 
 The following naming conventions should be followed when naming **branches**:
 
