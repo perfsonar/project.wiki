@@ -144,6 +144,8 @@ We may make this a requirement at some point, but to make sure the closed state 
    
 # Example Branch Workflow
 
+[[ Managing-Branches-in-GitHub/example.png]]
+
 The diagram above shows an example of the life-cycle of the various branches. Starting from the top of the diagram you'll see we begin with two branches: the *master* branch and the *4.1.0* release branch. We also want to create a *4.2.0* release branch so the next major release can be developed in parallel. This branch is created from the most recent release branch, *4.1.0*, as shown by the black-dotted line at the top going between the two branches. 
 
 Next, an issue is identified that we want to go in versions 4.1.0 and later of the software. A feature branch is created called *issue-1* from the *4.1.0* branch since it is the lowest version we want to have the feature. The solid blue lines in the diagram shows the life-cycle with the first blue arrow being the branch creation, the second being a commit in the issue-1 branch with the change desired and the final blue arrow being a merge back into the *4.1.0* branch. At that point, the *issue-1* branch is closed and no further changes are made to the branch. This process is followed by three dotted blue lines representing merges of this change to other branches. For now we will just look at the first of these lines. This first dotted blue line is a merge of the change into the 4.2.0 branch since we want this fix in that version as well. It is not strictly required for the merger to happen at this point, but it is highly recommended as doing this often will help identify any potential conflicts early in the development process. Speaking of the *4.2.0* branch, let's look at what was happening over there while we worked on issue-1
