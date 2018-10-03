@@ -10,6 +10,7 @@
   * QA Effort
   * Face-to-Face Planning
     * [Topic Brainstorming Document](https://docs.google.com/document/d/1gJi1mUUcMQqNipyKj7e1MxgulGgZVIyafMjq9opN5a8/edit)
+  * Material for perfSONAR displays in Internet2 SC booth
 
 ## Notes
 
