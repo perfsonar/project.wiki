@@ -1,4 +1,4 @@
-# September 6, 2018 Conference Call 4:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CET
+# October 4, 2018 Conference Call 4:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CET
 
   * Attendees: 
   * Apologies: 
@@ -6,10 +6,10 @@
 ## Agenda Topics
   * 4.1 Status
   * Lead Update
-    * [Steering Committee Slides](https://docs.google.com/presentation/d/1VQDsYHZCH6VA9YkeDgAoHZpRWSeqoUy7ne6cGmjd7qo/edit?usp=sharing)
   * QA Effort
+  * LS GCP testing update
   * Face-to-Face Planning
-    * [Topic Brainstorming Document](https://docs.google.com/document/d/1gJi1mUUcMQqNipyKj7e1MxgulGgZVIyafMjq9opN5a8/edit)
+    * [Agenda](https://docs.google.com/document/d/1I1-LXvexzePeZ3z1dtJYePpoq5UoOKvsPjh1zi0y50Q/edit?usp=sharing)
   * Material for perfSONAR displays in Internet2 SC booth
 
 ## Notes
