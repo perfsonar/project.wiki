@@ -51,7 +51,7 @@ The last command will ask for three inputs:
 
   1. Enter your `sudo` password at the first prompt
   1. Enter a name for your Globus endpoint. It is just an identifier used by Globus, the hostname is good choice if you need an idea for a name.
-  1. Enter whether you want the host to be published publicly by Globus. You answer should not affect your ability to test with pScheduler.
+  1. Enter whether you want the host to be published publicly by Globus. Your answer will not affect your ability to test with pScheduler.
 
 After the prompts you will need to wait for the playbook to finish setup. 
 
