@@ -68,7 +68,7 @@ ps auxw | grep globus
 Next you can verify that you can perform a simple transfer with the `globus-url-copy` command directly with the following command:
 
 ```
-globus-url-copy -vb -fast ftp://sunn-dtn.es.net:2811/data1/10M.dat file:///tmp/test.out
+globus-url-copy -vb -fast ftp://sunn-dtn.es.net:2811/data1/10M.dat file:///tmp/manual-test.out
 ```
 
 Assuming all of the above work as expected, you are now ready to try transfers with pScheduler.
