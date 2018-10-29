@@ -78,10 +78,11 @@ Assuming all of the above work as expected, you are now ready to try transfers w
 Running a transfer with the Globus tool:
 
 **GridFTP Test:**
-*Note: See https://fasterdata.es.net/performance-testing/DTNs/ for a list of GridFtp servers that can be used for testing*
+
 ```
 pscheduler task --tool globus disk-to-disk --source ftp://sunn-dtn.es.net:2811/data1/10M.dat --dest file:///tmp/test.out --timeout PT10S
 ```
+*Note: See https://fasterdata.es.net/performance-testing/DTNs/ for a list of GridFtp servers that can be used for testing*
 
 **Standard FTP Test**:
 
