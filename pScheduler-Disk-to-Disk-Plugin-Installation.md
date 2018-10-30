@@ -32,6 +32,14 @@ Once the nightly repository is configured you can install perfSONAR and the asso
 yum install perfsonar-testpoint pscheduler-test-disk-to-disk pscheduler-tool-ftp pscheduler-tool-globus
 ```
 
+**Note: Due to a bug currently in the nightly branch, you also need to replace the default limits file with the following commands**
+
+```
+wget "https://raw.githubusercontent.com/perfsonar/toolkit/release-4.0.2/etc/default_service_configs/pscheduler_limits.conf"
+cp pscheduler_limits.conf /etc/pscheduler/limits.conf
+```
+
+
 # Configuring Globus
 
 The perfSONAR project has a set of Ansible rules that help you install and configure [Globus](https://www.globus.org/). It will handle pointing at the Globus yum repos, install required RPMs and make necessary edits to the Globus configuration. First, make sure you have git and ansible installed on your system:
