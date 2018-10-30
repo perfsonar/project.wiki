@@ -57,7 +57,7 @@ ansible-playbook main.yml --user root --ask-pass
 
 The last command will ask for three inputs:
 
-  1. Enter your `sudo` password at the first prompt
+  1. At the first prompt requesting an SSH password, just hit enter.
   1. Enter a name for your Globus endpoint. It is just an identifier used by Globus, the hostname is good choice if you need an idea for a name.
   1. Enter whether you want the host to be published publicly by Globus. Your answer will not affect your ability to test with pScheduler.
 
