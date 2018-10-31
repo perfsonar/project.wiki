@@ -3,7 +3,7 @@
 ## NOTE: Parts of Europe have already ended daylight savings time and the U.S. does not do so until next week. We will keep at usual U.S. time for this week
 
   * Attendees: 
-  * Apologies: 
+  * Apologies: Szymon
 
 ## Agenda Topics
   * Release Status
