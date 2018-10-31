@@ -1,16 +1,15 @@
-# October 4, 2018 Conference Call 4:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CET
+# November 1, 2018 Conference Call 4:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/4:00PM CET
+
+## NOTE: Parts of Europe have already ended daylight savings time and the U.S. does not do so until next week. We will keep at usual U.S. time for this week
 
   * Attendees: 
   * Apologies: 
 
 ## Agenda Topics
-  * 4.1 Status
+  * Release Status
   * Lead Update
   * QA Effort
-  * LS GCP testing update
-  * Face-to-Face Planning
-    * [Agenda](https://docs.google.com/document/d/1I1-LXvexzePeZ3z1dtJYePpoq5UoOKvsPjh1zi0y50Q/edit?usp=sharing)
-  * Material for perfSONAR displays in Internet2 SC booth
+  * Cisco embedded systems discussion (Ed)
 
 ## Notes
 
