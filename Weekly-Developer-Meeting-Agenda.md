@@ -1,4 +1,4 @@
-# November 1, 2018 Conference Call 4:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/4:00PM CET
+# November 29, 2018 Conference Call 4:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/4:00PM CET
 
 ## NOTE: Parts of Europe have already ended daylight savings time and the U.S. does not do so until next week. We will keep at usual U.S. time for this week
 
@@ -10,6 +10,7 @@
   * Lead Update
   * QA Effort
   * Cisco embedded systems discussion (Ed)
+  * Brief tour of perfSONAR+ES+Grafana package for those interested (Mark)
 
 ## Notes
 
