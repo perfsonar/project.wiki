@@ -1,6 +1,4 @@
-# November 29, 2018 Conference Call 4:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/4:00PM CET
-
-## NOTE: Parts of Europe have already ended daylight savings time and the U.S. does not do so until next week. We will keep at usual U.S. time for this week
+# November 29, 2018 Conference Call 4:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CET
 
   * Attendees: 
   * Apologies: Szymon
