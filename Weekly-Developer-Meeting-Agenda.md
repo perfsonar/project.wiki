@@ -8,7 +8,7 @@
   * Lead Update
   * QA Effort
   * Cisco embedded systems discussion (Ed)
-  * Brief tour of perfSONAR+ES+Grafana package for those interested (Mark)
+
 
 ## Notes
 
