@@ -1,4 +1,4 @@
-# November 29, 2018 Conference Call 4:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CET
+# December 13, 2018 Conference Call 4:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CET
 
   * Attendees: 
   * Apologies: Szymon
@@ -7,7 +7,7 @@
   * Release Status
   * Lead Update
   * QA Effort
-  * Cisco embedded systems discussion (Ed)
+  * Esmond Grafana Data Source (Erik)
 
 
 ## Notes
