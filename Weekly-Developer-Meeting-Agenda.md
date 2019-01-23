@@ -7,7 +7,7 @@
   * Release Status
   * Lead Update
   * QA Effort
-  * Esmond Grafana Data Source (Erik)
+  * pScheduler Priorities (Mark)
 
 
 ## Notes
