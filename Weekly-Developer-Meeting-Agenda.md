@@ -1,4 +1,4 @@
-# December 13, 2018 Conference Call 4:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CET
+# January 24, 2019 Conference Call 4:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CET
 
   * Attendees: 
   * Apologies: 
