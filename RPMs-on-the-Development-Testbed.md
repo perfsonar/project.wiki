@@ -35,6 +35,16 @@ yum install https://perfsonar-dev3.grnoc.iu.edu/nightly/el/7/x86_64/perfsonar/4.
 ```
 yum install https://perfsonar-dev3.grnoc.iu.edu/nightly/el/7/x86_64/perfsonar/4.1.6/packages/perfSONAR-repo-staging-0.9-1.45.60ddbfa64c31657e28ad71f06a381aecb0b6f991.noarch.rpm https://perfsonar-dev3.grnoc.iu.edu/nightly/el/7/x86_64/perfsonar/4.1.6/packages/perfSONAR-repo-key-testing-0.9-1.45.60ddbfa64c31657e28ad71f06a381aecb0b6f991.noarch.rpm
 ```
+
+If you want to point at a specific version of the software you can create you own custom yum file that looks like the following where `VERSION` is replaced with the version you want to run:
+
+```
+[perfSONAR-VERSION]
+name = perfSONAR Nightly RPM Repository
+baseurl = https://perfsonar-dev3.grnoc.iu.edu/nightly/el/7/$basearch/perfsonar/VERSION
+enabled = 1
+```
+
 # Building Packages
 
 ## Building All Packages
