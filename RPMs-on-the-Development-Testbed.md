@@ -40,7 +40,7 @@ If you want to point at a specific version of the software you can create you ow
 
 ```
 [perfSONAR-VERSION]
-name = perfSONAR Nightly RPM Repository
+name = perfSONAR VERSION RPM Repository
 baseurl = https://perfsonar-dev3.grnoc.iu.edu/nightly/el/7/$basearch/perfsonar/VERSION
 enabled = 1
 ```
