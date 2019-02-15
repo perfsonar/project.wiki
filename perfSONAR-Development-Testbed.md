@@ -1,21 +1,19 @@
-# **THIS PAGE IS STILL UNDER CONSTRUCTION**
 
 # Overview
 
-This page describes the strategy for building and deploying RPMs for the perfSONAR Development Testbed. This page is targeted at perfSONAR developers and should not be used by those looking to deploy perfSONAR in production.
+This page describes the strategy for deploying hosts in the perfSONAR Development Testbed. This page is targeted at perfSONAR developers and should not be used by those looking to deploy perfSONAR in production.
 
-# Development Yum Repositories
+# Configuring CentOS Hosts
 
-The perfSONAR development team has multiple yum repositories available depending on the stage of development and version of the software you wish to test. There are two broad categories of yum repositories available:
+## Using Yum
 
-* **nightly** repositories contain nightly builds of actively developed versions of the software. Testbed hosts will primarily use a repository in this category as it will contain changes as they are developed.  
-* **staging** repositories contain software right before release. This includes betas and the location from which the production repository will get the RPMs when it is time for the final release. A handful of testbed hosts should point to these for final testing prior to a release. 
-
-Within each of these categories you can further decide which version you want to deploy. For convenience, a development host will generally use one of the following two *nightly* repositories:
+The perfSONAR development team has multiple yum repositories available depending on the stage of development and version of the software you wish to test. The following repositories are available:
 
 * **nightly-patch** - This repository contains the nightly build of the next *patch* release of the software
 
 * **nightly-minor** - This repository contains the nightly build of the next *minor* release of the software
+
+* **staging** - This repository contains public betas and is the location where RPMs are built before being copied to the production yum repository.
 
 See [Versioning](https://github.com/perfsonar/project/wiki/Versioning) for more information on the meaning of patch and minor versions.
 
@@ -44,13 +42,24 @@ name = perfSONAR VERSION RPM Repository
 baseurl = https://perfsonar-dev3.grnoc.iu.edu/nightly/el/7/$basearch/perfsonar/VERSION
 enabled = 1
 ```
+## Using Docker
 
-# Building Packages
+If you would like to test a Docker deployment of the software, Docker builds that are equivalent to the available yum repositories are provided. You can install each with the commands below:
 
-## Building All Packages
+**nightly-patch**
+```
+docker pull perfsonar/testpoint:nightly-patch
+docker run --restart on-failure:5 --privileged -d -P --net=host -v "/var/run" perfsonar/testpoint:nightly-patch
+```
 
-## Nightly Builds
+**nightly-minor**
+```
+docker pull perfsonar/testpoint:nightly-minor
+docker run --restart on-failure:5 --privileged -d -P --net=host -v "/var/run" perfsonar/testpoint:nightly-minor
+```
 
-## Building Individual Packages
-
-## Fast-tracking Security Updates
+**staging**
+```
+docker pull perfsonar/testpoint:staging
+docker run --restart on-failure:5 --privileged -d -P --net=host -v "/var/run" perfsonar/testpoint:staging
+```
