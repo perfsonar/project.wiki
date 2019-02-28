@@ -20,9 +20,7 @@ You need to use the perfSONAR nightly yum repository to get the plug-ins. **It i
  
 ```
 yum install epel-release
-yum install http://software.internet2.edu/rpms/el7/x86_64/main/RPMS/perfSONAR-repo-0.8-1.noarch.rpm
-yum clean all
-yum install perfSONAR-repo-staging perfSONAR-repo-nightly
+yum install https://perfsonar-dev3.grnoc.iu.edu/nightly/el/7/x86_64/perfsonar/minor/packages/perfSONAR-repo-nightly-minor-0.9-1.noarch.rpm
 yum clean all
 ```
 # Installing perfSONAR
