@@ -1,4 +1,4 @@
-# February 21, 2019 Conference Call 4:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CET
+# March 7, 2019 Conference Call 4:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CET
 
   * Attendees: 
   * Apologies: 
@@ -7,8 +7,8 @@
   * Release Status
   * Lead Update
   * QA Effort
-  * Face-to-Face Meeting Schedule
-  * Release Automation (Andy)
+  * Face-to-Face Meeting Planning
+    * [Agenda Brainstorming Document](https://docs.google.com/document/d/18Yvs_DComdD2ivK4KkM8TixXCdGsYTSSNi6OpTYv1sQ/edit)
 
 
 ## Notes
