@@ -24,9 +24,9 @@ The current rotation includes:
   * February 1-15, 2019: _NA_: Michael, _EU_: Ivan
   * February 15-28, 2019: _NA_: Andy, _EU_: Antoine
   * March 1-15, 2019: _NA_: Ed, _EU_: Valentin
-  * March 16-31, 2019: _NA_: Scott, _EU_: Szymon
+  * March 16-31, 2019: _NA_: Scott, _EU_: Antoine
   * April 1-15, 2019: _NA_: Sowmya, _EU_: Ivan
-  * April 16-30, 2019: _NA_: Mark, _EU_:  Antoine
+  * April 16-30, 2019: _NA_: Mark, _EU_:  Szymon
   * May 1-15, 2019: _NA_: Michael, _EU_: Valentin
   * May 16-31, 2019: _NA_: Andy, _EU_: Szymon
   * June 1-15, 2019: _NA_: Ed, _EU_: Ivan
