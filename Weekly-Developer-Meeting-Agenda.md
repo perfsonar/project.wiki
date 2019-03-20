@@ -1,4 +1,4 @@
-# March 7, 2019 Conference Call 4:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CET
+# March 21, 2019 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/4:00PM CET
 
   * Attendees: 
   * Apologies: 
@@ -7,6 +7,7 @@
   * Release Status
   * Lead Update
   * QA Effort
+  * LS Requirements Doc (Sowmya)
   * Face-to-Face Meeting Planning
     * [Agenda Brainstorming Document](https://docs.google.com/document/d/18Yvs_DComdD2ivK4KkM8TixXCdGsYTSSNi6OpTYv1sQ/edit)
 
