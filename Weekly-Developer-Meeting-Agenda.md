@@ -9,7 +9,8 @@
   * QA Effort
   * LS Requirements Doc (Sowmya)
   * Face-to-Face Meeting Planning
-    * [Agenda Brainstorming Document](https://docs.google.com/document/d/18Yvs_DComdD2ivK4KkM8TixXCdGsYTSSNi6OpTYv1sQ/edit)
+    * [Draft Agenda](https://docs.google.com/document/d/1C6QMIqVDTzJecgJmaRVtgf4K044EukSvRvIbXJN8BnI/edit)
+    * [Topic Brainstorming Document](https://docs.google.com/document/d/18Yvs_DComdD2ivK4KkM8TixXCdGsYTSSNi6OpTYv1sQ/edit)
 
 
 ## Notes
