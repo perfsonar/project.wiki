@@ -1,4 +1,4 @@
-# March 21, 2019 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/4:00PM CET
+# April 4, 2019 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: 
   * Apologies: 
@@ -7,10 +7,7 @@
   * Release Status
   * Lead Update
   * QA Effort
-  * LS Requirements Doc (Sowmya)
-  * Face-to-Face Meeting Planning
-    * [Draft Agenda](https://docs.google.com/document/d/1C6QMIqVDTzJecgJmaRVtgf4K044EukSvRvIbXJN8BnI/edit)
-    * [Topic Brainstorming Document](https://docs.google.com/document/d/18Yvs_DComdD2ivK4KkM8TixXCdGsYTSSNi6OpTYv1sQ/edit)
+  * perfSONAR User Viz/UI/Archiving Kick-off (Andy/Michael)
 
 
 ## Notes
