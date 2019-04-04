@@ -142,7 +142,10 @@ We may make this a requirement at some point, but to make sure the closed state 
  1. Select `Restrict who can push to matching branches`.  Put only the release administrator, `arlake228` on the list.
  1. Click `Add`.  Note that the change may take a few minutes to take effect.
 
+## build docker images
 
+ 1. In the perfsolnar-testpoint and perfsonar-tools GitHub repos create a new tag with the version
+ 1. In docker manually trigger a build for latest
    
 # Example Branch Workflow
 
@@ -159,5 +162,4 @@ Back on branch *4.1.0*, we decide we are now ready for release. First we merge o
 The life-cycle for *4.1.1* is very similar to that of its a predecessor. Another issue is identified and spun into a branch called *issue-3* and then merged back in to the *4.1.1* release branch. When 4.1.1 is ready for release, it is merged into master, tagged *v4.1.1*, and merged into *4.2.0*. At that point 4.1.1 is considered closed as well.
 
 Finally it is identified that we are ready to release *4.2.0*. As such it is merged into master and tagged. Not shown is the fact that *4.2.1* and *4.3.0* released branches are created so the process can continue.
-
 
