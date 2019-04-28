@@ -1,6 +1,6 @@
 ## End user documentation
 
-The results of the experimentation of running perfSONAR on low cost hardware is [documented on our docs website.](http://docs.perfsonar.net/install_small_node_details.html).
+The results of the experimentation of running perfSONAR on low cost hardware along with our current recommendations is [documented on our docs website.](http://docs.perfsonar.net/install_small_node_details.html).
 
 Below is information that predates the redaction of the above documentation.  It is kept for historical reasons only.
 
