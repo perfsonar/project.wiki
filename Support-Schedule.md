@@ -14,7 +14,6 @@ The current rotation includes:
   * Ivan Garnizov
   * Szymon Trocha
   * Antoine Delvaux
-  * Valentin Vidic
 
 
 # Schedule
@@ -31,17 +30,17 @@ The current rotation includes:
   * May 16-31, 2019: _NA_: Andy, _EU_: Szymon
   * June 1-15, 2019: _NA_: Ed, _EU_: Ivan
   * June 16-30, 2019: _NA_: Scott, _EU_: Antoine
-  * July 1-15, 2019: _NA_: Sowmya, _EU_:  Valentin
-  * July 16-31, 2019: _NA_: Mark, _EU_: Szymon
-  * August 1-15, 2019: _NA_: Michael, _EU_: Ivan
-  * August 16-31, 2019: _NA_: Andy, _EU_: Antoine
-  * September 1-15, 2019: _NA_: Ed, _EU_: Valentin
-  * September 15-30, 2019: _NA_: Scott, _EU_: Szymon
-  * October 1-15, 2019: _NA_: Sowmya, _EU_:  Ivan
-  * October 16-31, 2019: _NA_: Mark, _EU_: Antoine
-  * November 1-15, 2019: _NA_: Michael, _EU_: Valentin
+  * July 1-15, 2019: _NA_: Sowmya, _EU_:  Szymon
+  * July 16-31, 2019: _NA_: Mark, _EU_: Ivan
+  * August 1-15, 2019: _NA_: Michael, _EU_: Antoine
+  * August 16-31, 2019: _NA_: Andy, _EU_: Szymon
+  * September 1-15, 2019: _NA_: Ed, _EU_: Ivan
+  * September 15-30, 2019: _NA_: Scott, _EU_: Antoine
+  * October 1-15, 2019: _NA_: Sowmya, _EU_:  Szymon
+  * October 16-31, 2019: _NA_: Mark, _EU_: Ivan
+  * November 1-15, 2019: _NA_: Michael, _EU_: Antoine
   * November 16-30, 2019: _NA_: Andy, _EU_: Szymon
   * December 1-15, 2019: _NA_: Ed, _EU_: Ivan
   * December 15-31, 2019: _NA_: Scott, _EU_: Antoine
-  * January 1-15, 2020: _NA_: Sowmya, _EU_: Valentin
-  * January 15-30, 2020: _NA_: Mark, _EU_: Szymon
+  * January 1-15, 2020: _NA_: Sowmya, _EU_: Szymon
+  * January 15-30, 2020: _NA_: Mark, _EU_: Ivan
