@@ -8,6 +8,7 @@
   * Lead Update
   * QA Effort
   * perfSONAR User Experience Discussion (Michael)
+  * Session(s) at TechEx.  We need to get something in.
 
 
 ## Notes
