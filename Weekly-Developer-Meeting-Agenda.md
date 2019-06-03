@@ -1,4 +1,4 @@
-# May 30, 2019 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# June 13, 2019 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: 
   * Apologies: 
@@ -7,10 +7,7 @@
   * Release Status
   * Lead Update
   * QA Effort
-  * Release Planning:
-     * [4.3 ZenHub](https://app.zenhub.com/workspaces/perfsonar-588a0b2110ec92981d8c4380/board?releases=5b770ddc934095618e236070&repos=32427528,49273408,32427547,32189261,20781913,18309978,32430391,32417414,32426890,32419455,32294455,32416099,51416055,32428947,76791408,42536502,75556016,91103925,42556375,122208816,144844484,95922035&showPipelineDescriptions=false)
-     * [4.4 ZenHub](https://app.zenhub.com/workspaces/perfsonar-588a0b2110ec92981d8c4380/board?releases=5ce6e001e371df31d2b9abaf&repos=32427528,49273408,32427547,32189261,20781913,18309978,32430391,32417414,32426890,32419455,32294455,32416099,51416055,32428947,76791408,42536502,75556016,91103925,42556375,122208816,144844484,95922035&showPipelineDescriptions=false) 
-  * Farewell to Valentin
+  * Kafka Archiver Demo (Abigail)
 
 
 ## Notes
