@@ -10,7 +10,7 @@
 ## Writing Code
 * [Getting Source Code](https://github.com/perfsonar/project/wiki/Getting-Source-Code)
 * [Coding Guidelines](https://github.com/perfsonar/project/wiki/Coding-Guidelines)
-* [Debugging](https://github.com/perfsonar/project/wiki/Debugging-perfSONAR
+* [Debugging](https://github.com/perfsonar/project/wiki/Debugging-perfSONAR)
 
 ## Building and Packaging 
 ### CentOS
