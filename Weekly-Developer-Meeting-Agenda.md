@@ -8,7 +8,7 @@
   * Lead Update
   * QA Effort
   * pSConfig and Ansible (Ed and Ivan)
-
+  * iperf3 multiple streams support (discussion in [#859](https://github.com/perfsonar/pscheduler/issues/859))
 
 ## Notes
 
