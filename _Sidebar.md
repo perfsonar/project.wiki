@@ -29,6 +29,7 @@
 ## Release Management
 * [Versioning](https://github.com/perfsonar/project/wiki/Versioning)
 * [Managing Branches in GitHub](https://github.com/perfsonar/project/wiki/Managing-Branches-in-GitHub)
+* [Release Process](https://github.com/perfsonar/project/wiki/Release-Process)
 * [Using the Issue Tracker](https://github.com/perfsonar/project/wiki/Using-the-Issue-Tracker)
 * [Toolkit Testing Checklist](https://github.com/perfsonar/project/wiki/Toolkit-Testing-Checklist)
 * [Graphs GUI Testing Checklist](https://github.com/perfsonar/project/wiki/Graphs-GUI-Testing-Checklist)
