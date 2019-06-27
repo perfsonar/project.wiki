@@ -1,16 +1,13 @@
-# Release Procedure and Tools
+# Introduction
 
-## Overview
+This page documents how to perform a software release. The software release process is largely automated. The high-level process is:
 
-When it is time to perform a release the following procedure must be followed:
+1. Run a shell script to prepare the GitHub repositories for release
+1. Build the the packages in Jenkins
 
-1. Identify which git repositories contain changes in this release using the `prepare-release` command. **If a repository does not contain changes from the previous release then it will NOT be tagged and built.**
-1. Create pull requests and merge each release branch with updates into *master*
-1. Tag each master branch according the tagging naming conventions defined in this document
-1. Create pull requests and merge each release branch with updates into any open future release branches.
-1. Run the `finalize-release` command to close all release branches for the given version (including those that have no changes) and to create the required future release branches.
+This document will largely focus on the first part of this process. 
 
-The sections that follow explore these steps in greater detail.
+# Preparing GitHub
 
 ## Installing the Tools
 
@@ -29,35 +26,36 @@ vagrant ssh
 ```
 Once logged-in to the vagrant environment, you will need to configure git with your access credentials so you can push to the repository( e.g. add you username and password to `/home/vagrant/.netrc`). All the scripts in the remainder of this document can be found in the shared directory `/vagrant/bin`.
 
-## Identify repositories changed in the release
+## Beta Releases
 
-In this step you will use a script to identify which projects changed from the previous release and need to be merged and tagged. The script does not make any changes to the repository, it simply compares the provided release branch name to *master*. Below assumes you are preparing version X.Y.Z and using the vagrant environment, so if not using vagrant your path may be slightly different:
+Git can be prepared for a beta release by running the following where 4.2.0 is the version and 0.1.b1 is the RPM release number (note this MUST always start with 0. or the script will complain):
 
 ```
-/vagrant/bin/prepare-release X.Y.Z
+/vagrant/bin/beta-release 4.2.0 0.1.b1
 ```
     
-The output should contain a list of repositories that have been updated. 
+The script will walk through all the repositories and do the following:
 
-## Merging Release Branches
-Now begins the manual portion of the process where you visit each listed project to create a pull request to merge into *master* AND any already open future release branches. It is critical you complete the pull requests and  merge prior to finalizing the release as a failure to do so will result in the merger of files that indicate the branch is closed (which we do not want).
+1. Checkout a clean copy of the target version branch from git
+1. Update the RPM spec files with the correct version and release (and commits this change to git)
+1. Tag the version branch with *vVERSION-RELEASE* (e.g. *v4.2.0-0.1.b1*)
 
-## Tagging master
-Once merged you should go to each *master* branch where a merge occurred and tag according to the naming conventions. For example:
+## Final Releases
+
+When you are ready for a final release run the following where 4.2.0 is the version:
+
+```
+/vagrant/bin/finalize-release 4.2.0
+```
     
-```
-git tag vX.Y.Z
-```
+The script will walk through all the repositories and do the following:
 
-
-## Finalizing the release
-Once everything has been merged and tagged, we can now close the existing release branches and create the new ones. This can be done with a single command below:
- 
-```
-/vagrant/bin/finalize-release X.Y.Z
-```
-
-The command will iterate through each project, create a BRANCH-CLOSED file and create the next release branches as necessary. This will always include the next patch release and may include the next minor release if the branch does not already exist. If you have made it this far, congratulations you have successfully released the perfSONAR source code!  
+1. Checkout a clean copy of the target version branch from git
+1. Merges the branch forward to next patch (e.g. 4.2.1) and minor (e.g. 4.3.0) release. It will create these branches if they do not already exist including updating there RPM spec files with the proper version and release number.
+1. Update the RPM spec files with the correct version (4.2.0) and release (usually 1) and commits this change to git)
+1. Merges the version branch into master
+1. Tags master with *vVERSION* (e.g. *v4.2.0*)
+1. Closes the version branch. This adds a file to the version branch that says no changes should be committed. You can optionally enforce this closure by following the directions in the next section.
 
 ## Optional: Enforcing closed-state on Client
 
@@ -66,7 +64,6 @@ See the perfsonar-dev-tools [README](https://github.com/perfsonar/perfsonar-dev-
 ## Optional: Enforcing closed-state on GitHub
 
 We may make this a requirement at some point, but to make sure the closed state gets enforced you may perform the following manual steps (if we are able to automate this in the future, it will likely become a hard requirement)
-
 
  1. Log into GitHub using an administrator account.
  1. Go to the repository that is to be closed.
@@ -78,7 +75,19 @@ We may make this a requirement at some point, but to make sure the closed state 
  1. Select `Restrict who can push to matching branches`.  Put only the release administrator, `arlake228` on the list.
  1. Click `Add`.  Note that the change may take a few minutes to take effect.
 
-## build docker images
+# Build RPMS and Debian Packages in Jenkins
 
- 1. In the perfsolnar-testpoint and perfsonar-tools GitHub repos create a new tag with the version
- 1. In docker manually trigger a build for latest
+Currently all packages are built in the perfSONAR Jenkins instance. Talk to the perfSONAR development team for instruction on how to kick-off this process.
+
+# Building docker images
+
+ For a beta release, the *staging* tag should automatically build within 24 hours of the change. If you want to trigger it sooner, you can manually start the build in Docker Hub. 
+
+ For a final release, once you have uploaded all the RPMs, do the following:
+
+ 1. In the perfsonar-testpoint and perfsonar-tools GitHub repos create a new tag with the version. Docker Hub will automatically build this tag and create a Docker Hub tag so people can easily grab a binary image fixed at this version.
+ 1. In Docker Hub manually trigger a build for latest. This does not auto-start and needs to be done manually through the Docker Hub interface.
+
+# Building a Toolkit ISO
+
+See https://github.com/perfsonar/toolkit-building/blob/master/README.md
