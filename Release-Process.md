@@ -3,9 +3,9 @@
 This page documents how to perform a software release. The software release process is largely automated. The high-level process is:
 
 1. Run a shell script to prepare the GitHub repositories for release
-1. Build the the packages in Jenkins
-
-This document will largely focus on the first part of this process. 
+1. Build the packages in Jenkins
+1. Build the Docker images
+1. Build the Toolkit ISOs
 
 # Preparing GitHub
 
@@ -79,7 +79,7 @@ We may make this a requirement at some point, but to make sure the closed state 
 
 Currently all packages are built in the perfSONAR Jenkins instance. Talk to the perfSONAR development team for instruction on how to kick-off this process.
 
-# Building docker images
+# Building Docker Images
 
  For a beta release, the *staging* tag should automatically build within 24 hours of the change. If you want to trigger it sooner, you can manually start the build in Docker Hub. 
 
