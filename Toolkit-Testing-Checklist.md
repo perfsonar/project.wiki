@@ -33,7 +33,7 @@ This page contains a checklist of things to test, and questions to answer, befor
 
 ### GUI/Display
   * `_____` If you got to http://*myhost* are you taken to the new web interface?
-  * `_____` Are services running as expected?  Note that BWCTL and OWAMP will not start until NTP has stabilized.  Regular testing will not start unless it has been configured.
+  * `_____` Are services running as expected? 
   * `_____` Are the versions under **Host Information Details** consistent with the release?
   * `_____` Is additional host status information displayed in the upper right after you login?
   * `_____` Were there any rendering or formatting issues in your browser?  If so please list the browser type, version, and parent OS you are using.
