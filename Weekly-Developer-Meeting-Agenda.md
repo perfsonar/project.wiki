@@ -1,4 +1,4 @@
-# June 27, 2019 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# July 11, 2019 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: 
   * Apologies: 
@@ -7,8 +7,7 @@
   * Release Status
   * Lead Update
   * QA Effort
-  * pSConfig and Ansible (Ed and Ivan)
-  * iperf3 multiple streams support (discussion in [#859](https://github.com/perfsonar/pscheduler/issues/859))
+  * TechEx presentation
 
 ## Notes
 
