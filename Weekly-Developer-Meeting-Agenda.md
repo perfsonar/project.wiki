@@ -1,4 +1,4 @@
-# July 11, 2019 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# July 24, 2019 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: 
   * Apologies: 
@@ -7,7 +7,7 @@
   * Release Status
   * Lead Update
   * QA Effort
-  * TechEx presentation
+  * Storing pS results in ElasticSearch
 
 ## Notes
 
