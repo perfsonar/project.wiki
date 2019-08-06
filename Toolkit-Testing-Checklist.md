@@ -37,6 +37,7 @@ This page contains a checklist of things to test, and questions to answer, befor
   * `_____` Are the versions under **Host Information Details** consistent with the release?
   * `_____` Is additional host status information displayed in the upper right after you login?
   * `_____` Were there any rendering or formatting issues in your browser?  If so please list the browser type, version, and parent OS you are using.
+  * `_____` If you click the "This page is also available as JSON" link at the bottom of the page, do you see the host details in JSON format?
 
 ### Logging
   * `_____` Click **View** to see service logs under list of services. Did the page ask you to authenticate before viewing? Were you able to authenticate with root or other administrator credentials (perfSONAR web administrator account)?
@@ -82,7 +83,7 @@ This page contains a checklist of things to test, and questions to answer, befor
   * `_____` Can you select a source and destination using the drop down menus.
   * `_____` Are there any errors that appear on load or on viewing of data?
 
-## Testing Checklist
+## New Install Checklist
 
 ### Host Information
   * `_____` Is the information in **Host Information** and in **Details** consistent with your server hardware configuration?
