@@ -103,10 +103,20 @@ This page contains a checklist of things to test, and questions to answer, befor
   * `_____` Did all the information get saved?
   * `_____` Is you service registered in the sLS? Check _http://stats.es.net/ServicesDirectory/_ after 10 minutes or so. Also note that private addresses may be ignored.
 
-### Configuration - Enabled Services
-  * `_____` Individually select and deselect components.
-  * `_____` Click **Save**, make sure that everything that should be enabled is started, and everything that should be disabled is stopped.
-  * `_____` After entering information, did the page save cleanly?
+### Configuration - Host
+  * `_____` Are auto updates set correctly? They should be enabled in a clean install, or retain previous settings on an upgraded host
+  * `_____` Click this link: "Click here for important information regarding automatic updates." Do you see more info about auto updates displayed?
+  * `_____` Click the `X` in the upper-right corner of the auto update info modal. Does the modal close?
+  * `_____` Toggle the Auto Updates setting.
+  * `_____` Click **Save** ... did the page save cleanly?
+  * `_____` Check that auto-updates are enabled/disabled on the host. Does it match how you configured it through the GUI? (`systemctl status yum-cron`)
+
+### Configuration - NTP Servers
+  * `_____` Select and deselect from known ntp servers from a drop-down list in the servers window area. Click **Save** and check that _/etc/ntp.conf_ contains those servers and that ntpd has been restarted.
+  * `_____` Add a new NTP Server using the **Manage available NTP servers** option. Click **Save** and check that _/etc/ntp.conf_ contains the newly added server.
+  * `_____` Try to re-add an existing server. Should fail.
+  * `_____` Click **Select closest servers**. After it has finished, no more than 5 of the servers should be selected. If any servers cannot be contacted, they should be marked in red, and have a tooltip when you move your mouse over them. Click **Save**, and verify that the _/etc/ntp.conf_ contains the selected hosts.
+  * `_____` After entering information, did the page save cleanly and does an _ntpq -p_ reflect changes?
 
 ### Scheduled Tests
   * `_____` Are you able to add a new throughput test and see results within the test interval?
@@ -119,13 +129,6 @@ This page contains a checklist of things to test, and questions to answer, befor
   * `_____` Are you able to remove a traceroute test and see that it is no longer collecting new data?
   * `_____` Are hostnames, IPv4 addresses, and IPv6 addresses displayed correctly?
   * `_____` After entering information, did the page save cleanly?
-
-### Configuration - NTP Servers
-  * `_____` Select and deselect from known ntp servers from a drop-down list in the servers window area. Click **Save** and check that _/etc/ntp.conf_ contains those servers and that ntpd has been restarted.
-  * `_____` Add a new NTP Server using the **Manage available NTP servers** option. Click **Save** and check that _/etc/ntp.conf_ contains the newly added server.
-  * `_____` Try to re-add an existing server. Should fail.
-  * `_____` Click **Select closest servers**. After it has finished, no more than 5 of the servers should be selected. If any servers cannot be contacted, they should be marked in red, and have a tooltip when you move your mouse over them. Click **Save**, and verify that the _/etc/ntp.conf_ contains the selected hosts.
-  * `_____` After entering information, did the page save cleanly and does an _ntpq -p_ reflect changes?
 
 ### Reverse Clients (traceroute, tracepath, ping)
   * `_____` Do the web pages load as expected?
