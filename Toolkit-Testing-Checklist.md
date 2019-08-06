@@ -24,7 +24,7 @@ This page contains a checklist of things to test, and questions to answer, befor
   * `_____` Were you prompted to create a web administrator on first login?
   * `_____` Were you prompted to disable root SSH and create a privileged sudo user on first login?
 
-## Upgrade Checklist
+## Host Checklist
 
 ### Upgraded Installation
   * `_____` Could you use existing accounts to access the machine?
