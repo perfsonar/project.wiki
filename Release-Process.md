@@ -83,7 +83,7 @@ We may make this a requirement at some point, but to make sure the closed state 
 
 Currently all packages are built in the perfSONAR Jenkins instance. Talk to the perfSONAR development team for instruction on how to kick-off this process.
 
-# Copy RPMs to the production repo
+# Copy RPMs to the Production Yum Repo
 
 This needs to be done on a machine with access to upload to the production RPM repository and with the RPM signing key installed. Talk to the developers for access to these items.  Once read the following script will copy all RPMs and SRPMs from staging to the production repository (where 4.2.0 is the version):
 
