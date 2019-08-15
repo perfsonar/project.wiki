@@ -66,6 +66,8 @@ After the script has run and you are happy with the result there is one last ste
 /vagrant/bin/close-release 4.2.0 
 ```
 
+Not that this step is separate from make-release to give a chance to workout any issues before closing. It should not be run until you are completely certain there will be no more changes (i.e. the release has been announced).
+
 ## Optional: Enforcing closed-state on Client
 
 See the perfsonar-dev-tools [README](https://github.com/perfsonar/perfsonar-dev-tools/blob/master/README.md) for information on how to install client-side git hooks on your local machine. These are not strictly required but do prevent accidental commits to a closed branch.
