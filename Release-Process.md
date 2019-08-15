@@ -53,13 +53,18 @@ When you are ready for a final release run the following where 4.2.0 is the vers
 The script will walk through all the repositories and do the following:
 
 1. Checkout a clean copy of the target version branch from git
-1. Merges the branch forward to next patch (e.g. 4.2.1) and minor (e.g. 4.3.0) release. It will create these branches if they do not already exist including updating there RPM spec files with the proper version and release number.
+1. Merges the branch forward to next patch (e.g. 4.2.1) and minor (e.g. 4.3.0) release if they exist (creation of these branches occurs in the `close-release` command discussed later).
 1. Update the RPM spec files with the correct version (4.2.0) and release (usually 1) and commits this change to git)
 1. Verify Debian patches cleanly apply
 1. Update the DEB files with the correct version and release (and commits this change to git)
 1. Merges the version branch into master
 1. Tags master with *vVERSION* (e.g. *v4.2.0*)
-1. Closes the version branch. This adds a file to the version branch that says no changes should be committed. You can optionally enforce this closure by following the directions in the next section.
+
+After the script has run and you are happy with the result there is one last step: closes the version branch. This adds a file to the version branch that says no changes should be committed. You can optionally enforce this closure by following the directions in the next section. It also creates the necessary branches for next patch and minor release:
+
+```
+/vagrant/bin/close-release 4.2.0 
+```
 
 ## Optional: Enforcing closed-state on Client
 
