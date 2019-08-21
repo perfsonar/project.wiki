@@ -1,4 +1,4 @@
-# July 25, 2019 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# August 22, 2019 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: 
   * Apologies: 
@@ -7,7 +7,9 @@
   * Release Status
   * Lead Update
   * QA Effort
-  * Storing pS results in ElasticSearch
+  * Storing pS results in ElasticSearch, Part 2
+    * [Slides](https://docs.google.com/presentation/d/1KNd_CJQoBTPyKCWeVBqbKVBo4wkvtCNbzAN6ie9wnmM/edit?usp=sharing)
+
 
 ## Notes
 
