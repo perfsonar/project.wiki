@@ -1,4 +1,4 @@
-# September 5, 2019 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# September 19, 2019 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: 
   * Apologies: 
@@ -7,8 +7,8 @@
   * Release Status
   * Lead Update
   * QA Effort
-  * Planning for TechEx Demo
-  * PWA 4.3.0 archiving discussion
+  * Demo from GRNET
+   * Dashboard with HTTP and DNS results
 
 ## Notes
 
