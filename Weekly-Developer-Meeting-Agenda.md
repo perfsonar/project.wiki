@@ -8,7 +8,7 @@
   * Lead Update
   * QA Effort
   * Demo from GRNET
-   * Dashboard with HTTP and DNS results
+    * Dashboard with HTTP and DNS results
 
 ## Notes
 
