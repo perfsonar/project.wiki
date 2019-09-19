@@ -7,7 +7,7 @@
   * Release Status
   * Lead Update
   * QA Effort
-  * Demo from GRNET
+  * Demo from GRENA
     * Dashboard with HTTP and DNS results
 
 ## Notes
