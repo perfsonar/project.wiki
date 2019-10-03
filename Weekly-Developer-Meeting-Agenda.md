@@ -8,6 +8,7 @@
   * Lead Update
   * QA Effort
   * Planning for TechEx demo
+      * [Google doc](https://docs.google.com/document/d/1PWSXTAnQkLoSi1oDwDl7oQ40yxTptBJrvqXnbLferGo/edit?usp=sharing)
 
 ## Notes
 
