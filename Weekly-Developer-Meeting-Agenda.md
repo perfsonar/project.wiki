@@ -7,8 +7,9 @@
   * Release Status
   * Lead Update
   * QA Effort
-  * Planning for TechEx demo
+  * TechEx demo check-in
       * [Google doc](https://docs.google.com/document/d/1PWSXTAnQkLoSi1oDwDl7oQ40yxTptBJrvqXnbLferGo/edit?usp=sharing)
+  * PWA authentication Ansible roles (Ed)
 
 ## Notes
 
