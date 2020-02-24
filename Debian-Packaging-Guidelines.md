@@ -3,9 +3,11 @@
 All Debian packaging related files are contained within the ``debian/`` directory of each package.
 
 More information about Debian packaging can be found at the following locations:
-  * https://www.debian.org/doc/manuals/maint-guide/
-  * https://www.debian.org/doc/debian-policy/
-  * https://www.debian.org/doc/packaging-manuals/perl-policy/
+  * A good starting point: https://wiki.debian.org/Packaging
+  * The package maintainer guide: https://www.debian.org/doc/manuals/maint-guide/
+  * The full Debian packaging policy: https://www.debian.org/doc/debian-policy/
+  * The perl packages specific policy: https://www.debian.org/doc/packaging-manuals/perl-policy/
+  * The python packages specific policy: https://www.debian.org/doc/packaging-manuals/python-policy/
 
 ## perfSONAR Debian packages guidelines
 
@@ -29,21 +31,15 @@ We have 2 set of names:
 We follow the general Debian version and release numbering principles tailored to the perfSONAR workflow that is described in [Versioning](https://github.com/perfsonar/project/wiki/Versioning).
 
 ### Debian build files
-The `git-buildpackage` package provides a very useful set of tools to maintain Debian packaging files and directives in a separated branch along side the original source code.  Refer to the man page for more information.
+The `git-buildpackage` package provides a very useful set of tools to maintain Debian packaging files and directives.  We ship the `/debian/` directory in the main branches of our repositories, alongside the main source code.  The `git-buildpackage` specific configurations for each package are stored in the `debian/gbp.conf` file in each branch, this file should contain everything that is needed for gbp to work under our Vagrant or Jenkins environments.  Refer to the man page of `git-buildpackage` for more information.
 
-Our setup uses the following convention:
-  * upstream source code is in the `master` branch or a similar one,
-  * the upstream source code maintainers tag each release on this `master` branch following the [Versioning](https://github.com/perfsonar/project/wiki/Versioning) documentation,
-  * the Debian packaging files are stored in a separate branch named after the Debian release they are targeting, i.e.:
-    * `debian/wheezy`
-    * `debian/jessie`
-  * the `git-buildpackage` specific configurations for each package are stored in the `debian/gbp.conf` file in each Debian branch, this file should contain everything that is needed for gbp to work under our Jenkins environment.
+When building packages yourself, you can make use of a Vagrant machine from our distribution repository.  See [Debian-Build-Instructions](https://github.com/perfsonar/project/wiki/Debian-Build-Instructions) for more details about that process.
 
 ### Debian specific patches
-When there are Debian specific patches to be applied to the source code, build patches are used.  They resides in the `debian/patches` directory and are usually maintained with the `quilt` tool.
+When there are Debian specific patches to be applied to the source code, build patches are used.  They reside in the `debian/patches` directory and are usually maintained with the `quilt` tool.
 
 ### Debian git tags
-To make use of `git-buildpackage` each Debian package release need to have its git tag in its `debian/...` branch.  This tag must always begin with the full name of the branch, followed by a `/` and the version-release number of the Debian package.  This version-release number should correspond to the upstream tag on the `master` branch.
+To make use of `git-buildpackage` each Debian package release need to have its corresponding git tag in the master branch.  This tag must always begin with the full name of the Debian release it is made for, followed by a `/` and the version-release number of the Debian package.  This version-release number should correspond to the upstream tag on the `master` branch.
 
 ## Building packages
 Refer to [Debian build instrustructions](https://github.com/perfsonar/project/wiki/Debian-Build-Instructions) for information about actually building the Debian packages.
