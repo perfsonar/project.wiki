@@ -1,64 +1,39 @@
 ## Building Debian packages for perfSONAR
 Debian packaging for perfSONAR tools is described in [Debian Packaging Guidelines](https://github.com/perfsonar/project/wiki/Debian-Packaging-Guidelines).
 
-This document will describe how to actually build the packages from the code repository.
+This document will describe how to actually build the packages from the code repositories.  Most perfSONAR git repositories contain one Debian/Ubuntu package description.  Except the [pscheduler](https://github.com/perfsonar/pscheduler/) and [minor-packages](https://github.com/perfsonar/minor-packages/) that contain multiple packages, each one in a sub-directory.
 
 ## Building host
+A standalone building host can be setup through Vagrant.  The [distribution repository](https://github.com/perfsonar/distribution/tree/master/debian), in the `debian/` directory, contains a Vagrantfile for that purpose.  To make an easy use of it, you should clone this git repository in the same directory as the other perfSONAR repository you want to build.
 
-The building host needs the following packages to be installed prior to any build:
-  * the usual Debian building scripts and packages:
-    * build-essential
-    * devscripts
-    * debhelper
-    * dh-make
-    * dh-make-perl
-    * dh-exec
-    * dh-autoreconf
-  * git-buildpackage (to easily manage the debian packaging files in the git repository)
-  * quilt (to manage the Debian patches)
-  * qemu-user-static (to compile for other architectures)
+Let's suppose you want to build the Debian package of the `perfsonar-toolkit` git repository.  You should then be able to do just that:
 
-On a regular Debian 7 host, this can be easily installed with:
 ```
-apt-get -y install build-essential devscripts debhelper dh-make dh-make-perl dh-exec dh-autoreconf git-buildpackage qemu-user-static quilt
+git clone git@github.com:perfsonar/toolkit.git
+git clone git@github.com:perfsonar/distribution.git
+cd distribution/debian
+vagrant up
+vagrant ssh
 ```
+
+The building host will then contain all you need to build Debian packages out of your other local repositories.
 
 ## Building a single package
-### First setup
-If you build the packages for the first time on the building host, you'll first need to setup the required qemu chroot or images.  This can be done with a command like the following (tailor the `DIST` and `ARCH` variables to your needs):
+There is a helper script to get you started, it is in the Vagrant host and is called `ps-cowbuilder-build`  For example, to build the `perfsonar-toolkit`, after the `vagrant ssh` and once in the Vagrant host, you just issue:
+
 ```
-for arch in i386 amd64 armhf armel; do
-    DIST=wheezy ARCH=$arch git-pbuilder create --debootstrap qemu-debootstrap
-done
+vagrant@d9-build-ps:)~$ ./ps-cowbuilder-build -b debian/stretch/4.2.3 toolkit
 ```
 
-### Actual build
-As a regular user, launch the following build command in the package directory with a checkout of the Debian branch you want to build for (so you have the `debian` directory inside the package directory):
-```
-ARCH=armhf gbp buildpackage
-```
+That command will build the toolkit packages out of the `debian/stretch/4.2.3` branch.  Check the script options to see how you can build different versions of the package or to build a release package from a tag.  All the Vagrant setup and the associated scripts are contained in the **distribution** repository.
 
-### Maintaining the qemu chroot
-The chroot and qemu images need to be updated from time to time to have the latest versions of the build packages.  Keeping the images updated is as simple as running:
-```
-for arch in i386 amd64 armhf armel; do
-    DIST=wheezy ARCH=armhf git-pbuilder update
-done
-```
+There are 2 special repositories that need an additional variable for the build, the actual package you want to build out of these repositories, because they contain multiple packages: [pscheduler](https://github.com/perfsonar/pscheduler/) and [minor-packages](https://github.com/perfsonar/minor-packages/).
+
+After a successful build, the resulting packages will be stored in the `/vagrant/result/` directory in the Vagrant host or in the `../result/` directory on your development machine.
+
+Check the [debian directory in the distribution repository](https://github.com/perfsonar/distribution/tree/master/debian) for more information.
 
 ## Building multiple packages
-To build multiple packages, we'll prefer to use the perfSONAR Jenkins infrastructure.
+To build multiple packages, we'll prefer to use the [perfSONAR Jenkins infrastructure](https://perfsonar-dev3.grnoc.iu.edu/jenkins/view/Debian/).
 
-The setup we have is using the [jenkins-debian-glue](http://jenkins-debian-glue.org) packages and configuration.  The internal of this setup is similar to the use of git-buildpackage described above, but everything is automatised by jenkins-debian-glue if you give it the correct configuration.
-
-### Installing jenkins-debian-glue
-To install the `jenkins-debian-glue` package we need to add its repository from http://jenkins.grml.org/job/jenkins-debian-glue-release-binaries/ and then run:
-
-```
-apt-get -y install jenkins-debian-glue jenkins-debian-glue-buildenv-lintian
-```
-
-## Configuring the Jenkins jobs
-As per the [jenkins-debian-glue documentation](http://jenkins-debian-glue.org/getting_started/manual/) you'll need to setup a source package job and a dependant binary job.  The binary job is automatically run after each source build and is taking care of building for multiple architectures thanks to a configuration matrix.
-
-See the comments in the Jenkins jobs as further documentation.
+The setup we have is using custom scripts coming out of the same [distribution repository](https://github.com/perfsonar/distribution/tree/master/debian).  The internal of this setup is similar to the use of Vagrant host here above.
