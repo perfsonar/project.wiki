@@ -9,8 +9,8 @@
   * Lead Update
   * QA Effort
   * Update on pscheduler issue (Mark)
-  * Antoine and Ivan Lightning Talk
-  * Idea for "perfSONAR 5.0" - Mark
+  * Lightning Talk Test Run (Antoine and Ivan)
+  * Idea for "perfSONAR 5.0" (Mark)
 
 
 ## Notes
