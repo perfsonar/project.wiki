@@ -9,7 +9,7 @@
   * Lead Update
   * QA Effort
   * Update on pscheduler issue (Mark)
-  * Lightning Talk Test Run (Antoine and Ivan)
+  * Lightning Talk Test Run "A traceroute collection service" (Antoine and Ivan)
   * Idea for "perfSONAR 5.0" (Mark)
 
 
