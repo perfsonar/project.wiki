@@ -1,6 +1,6 @@
 This platform is useable for a 10GE (and possibly higher) perfSONAR testpoint.  It's small form factor and affordability lends itself to service as a temporary mobile troubleshooting platform, or it can be mounted in a two post rack with an optional rack-mount kit.
 
-We are using the [SuperMicro E300-8D](https://www.supermicro.com/manuals/superserver/mini-itx/MNL-1930.pdf).  With the options we chose the price is less than $1000 USD including the rack mount kit.  Optics not included.  We ordered a number of them from [MITXPC](https://mitxpc.com/products/sys-e300-8d?_pos=2&_sid=76435c2be&_ss=r) with the following options: 8GB RAM, 500GB NVME drive, and the rackmount kit.
+We are using the [SuperMicro E300-8D](https://www.supermicro.com/manuals/superserver/mini-itx/MNL-1930.pdf).  With the options we chose the price is less than $1000 USD including the rack mount kit, optics not included.  We ordered a number of them from [MITXPC](https://mitxpc.com/products/sys-e300-8d?_pos=2&_sid=76435c2be&_ss=r) with the following options: 8GB RAM, 500GB NVME drive, and the rackmount kit.
 
 It comes natively with a 1GE dedicated backplane (IPMI), 6 x 1GE copper ports, and 2 x 10GE SFP+ ports.
 
