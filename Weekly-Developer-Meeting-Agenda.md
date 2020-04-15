@@ -1,7 +1,7 @@
-# April 2 2020 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# April 16 2020 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: 
-  * Apologies: Szymon
+  * Apologies:
 
 ## Agenda Topics
   * Release Status
@@ -9,8 +9,20 @@
   * Lead Update
   * QA Effort
   * Planning for Virtual Face-to-Face
-    * Let's start collecting list of topics: [document](https://docs.google.com/document/d/1PRL-M6rkXsoU9iGnNjCcZMUxr6XWqL_vt4TRuMGqWSo/edit#)
-    * Virtual Hackathon?
+    * List of topics: [document](https://docs.google.com/document/d/1PRL-M6rkXsoU9iGnNjCcZMUxr6XWqL_vt4TRuMGqWSo/edit#)
+    * Proposed Agenda: [document](https://docs.google.com/document/d/14B_YkeSaReotaHsJvA8hj0I1RMXnoTTl2_KYnQ4Eo9I/edit?usp=sharing)
+    * Proposed Subgroup Charters:
+      * [TEMPLATE](https://docs.google.com/document/d/14B_YkeSaReotaHsJvA8hj0I1RMXnoTTl2_KYnQ4Eo9I/edit?usp=sharing)
+      * [Archiving and Visualization](https://docs.google.com/document/d/1ORHTUoYarHzIEadb7Z78Z_K-gk49uM6CWPcajTQJGoA/edit?usp=sharing)
+      * [Development and Deployment](https://docs.google.com/document/d/1hLnSIV6EBf62gnlydhhsbi_vvip3QWazuj_uXtoTwaY/edit?usp=sharing)
+      * [Documentation](https://docs.google.com/document/d/1WqjV8Ur02UYk9lyScqReW1flIxlrvnFkFV93V-_r8iI/edit?usp=sharing)
+      * [New Data Collection](https://docs.google.com/document/d/1lCK8jfZ1Su7ubza60oeBsouEbLsY2gdQ-S45S3lAwBU/edit?usp=sharing)
+    * Questions:
+      * Are people ok with proposed dates and time?
+      * Are these the right subgroups?
+      * Are the right people in the subgroups?
+      * Any topics we want to address before face-to-face?
+
 
 
 
