@@ -10,7 +10,7 @@
   * QA Effort
   * Planning for Virtual Face-to-Face
     * List of topics: [document](https://docs.google.com/document/d/1PRL-M6rkXsoU9iGnNjCcZMUxr6XWqL_vt4TRuMGqWSo/edit#)
-    * Proposed Agenda: [document](https://docs.google.com/document/d/14B_YkeSaReotaHsJvA8hj0I1RMXnoTTl2_KYnQ4Eo9I/edit?usp=sharing)
+    * Proposed Agenda: [document](https://docs.google.com/document/d/12T2R9JefHeJCTua9Y0ECg3Dtj1ZiZbhAM7A8l4UMpOE/edit?usp=sharing)
     * Proposed Subgroup Charters:
       * [TEMPLATE](https://docs.google.com/document/d/14B_YkeSaReotaHsJvA8hj0I1RMXnoTTl2_KYnQ4Eo9I/edit?usp=sharing)
       * [Archiving and Visualization](https://docs.google.com/document/d/1ORHTUoYarHzIEadb7Z78Z_K-gk49uM6CWPcajTQJGoA/edit?usp=sharing)
