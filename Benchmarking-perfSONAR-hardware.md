@@ -3,7 +3,7 @@ This page list a few ways one can benchmark perfSONAR hardware to see how they p
 In time, we might provide scripts to automate this benchmarking process.
 
 ## Testing conditions
-The best is to have 2 perfSONAR devices connected back to back, so to take any network element out of the equation.
+The best is to have 2 perfSONAR devices connected back to back, so to take any network element out of the equation.  Unless stated otherwise, the perfSONAR stack is the default one and the [kernel tuning parameters](https://docs.perfsonar.net/manage_tuning.html) are the one provided by the `perfsonar-toolkit-sysctl` package.
 
 ## Packet rate
 To test if the hardware can generate high packet rate, latency tests with high frequency is a useful benchmark (the `-i` parameter is giving the interval between packets, in seconds).  pScheduler is using `owping` to perform those tests.
