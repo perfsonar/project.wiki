@@ -16,12 +16,18 @@ pscheduler task latency -p 1008 -i 0.00001 -c 300000
 pscheduler task latency -p 1008 -i 0.00001 -c 600000
 ```
 
-Verify the number of packets actually sent and the number of packets lost.
+Verify the number of packets actually sent and the number of packets received (or lost), monitoring CPU and link usage at the time the test is running will also provide valuable information.  Then, compare the number of packets with what was specified in the task run:
 
-- If the number of packets sent is smaller than the requested count (`-c`) the hardware is probably limited by a CPU bottleneck.
-- If there are packets lost (and the network/cable is good) it is probably a receiving NIC bottleneck.
+- if the same number of packets requested is being sent and received: all ok
+- if some packets are not generated (the number of packets sent is smaller than the requested count `-c`):
+  - if the CPU usage is high, then the hardware is probably limited by a CPU bottleneck,
+  - if the CPU usage is low, then the hardware is probably limited by a NIC or a bus bottleneck,
+- if some packets lost (and the network/cable is good and not saturated):
+  - if the CPU usage is high, then the receiving CPU is the bottleneck,
+  - if the CPU usage is low, then the receiving NIC or bus is the bottleneck.
+
 
 ## Throughput
-To test for CPU bound throughput with high-speed network cards (100 Gbps at the moment), an iperf3 run is usually all that it takes.
+To test for CPU (core) bottleneck, a throughput test with high-speed network cards (100 Gbps at the moment) and an iperf3 run is usually all that it takes.  iperf3 is single-threaded, so only very high-end CPU cores can generate enough packets to fill a 100 Gbps link.
 
-To test for NIC/network bound throughput with high-speed network cards, one should run a multi-threaded iperf2 or an ethr test.
+To test for NIC/network bottleneck, run a throughput test with high-speed network cards and the multi-threaded iperf2 or ethr test.  These tools will generate packets from different CPU cores and can then hand-over packets to the NIC at a higher rate.
