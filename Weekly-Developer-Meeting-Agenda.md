@@ -11,14 +11,7 @@
   * QA Effort
   * F2F Check-in:
     * [Agenda](https://docs.google.com/document/d/12T2R9JefHeJCTua9Y0ECg3Dtj1ZiZbhAM7A8l4UMpOE/edit?usp=sharing)
-  * New S3 test plug-in (Abigail)
-
-## Next Week
-  * Update from Abigail on S3 performance plug-in
-
-
-
-
+  * Update on S3 performance plug-in (Abigail)
 ## Notes
 
 
