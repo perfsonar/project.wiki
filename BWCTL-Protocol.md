@@ -1,3 +1,6 @@
+THIS PAGE IS OBSOLETE AND KEPT FOR HISTORICAL REASONS
+----------
+
 ## Overview
 BWCTL has a protocol that is used to schedule a network measurement between two servers.
 
