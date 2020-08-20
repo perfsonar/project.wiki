@@ -1,3 +1,6 @@
+THIS PAGE IS OUT OF DATE AND KEPT FOR HISTORICAL REASONS
+----------
+
 # BWCTL 2.0 Protocol
 
 ## Overview
