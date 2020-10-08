@@ -46,7 +46,7 @@ This page contains a checklist of things to test, and questions to answer, befor
 
 ### Databases
   * `_____` Is cassandra running (_systemctl status cassandra_)?
-  * `_____` Is postgresql 9.5 running (_systemctl status postgresql-9.5_)?
+  * `_____` Is postgresql 10 running (_systemctl status postgresql-10_)?
 
 ### Launching Configuration GUI
   * `_____` Click **Configuration**. Did the page ask you to authenticate before entering information?  Were you able to authenticate with root or other administrator credentials (perfSONAR web administrator account)? 
