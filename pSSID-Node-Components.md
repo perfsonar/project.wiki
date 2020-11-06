@@ -1,6 +1,6 @@
 # Node Components
 
-* [Raspberry Pi 4](https://www.adafruit.com/product/4296)(\$55)
+* [Raspberry Pi 4](https://www.adafruit.com/product/4296)(\$55, running Ubuntu as CentOS performs poorly on an ARM processor)
 
 ![](https://cdn-shop.adafruit.com/970x728/4295-05.jpg)
 
