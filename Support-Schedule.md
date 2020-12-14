@@ -7,7 +7,6 @@ The current rotation includes:
 
   * Andy Lake
   * Sowmya Balasubramanian
-  * Scott Chevalier
   * Ed Colone
   * Michael Johnson
   * Mark Feit
@@ -17,30 +16,30 @@ The current rotation includes:
 
 
 # Schedule
-  * January 1-15, 2020: _NA_: Sowmya, _EU_: Szymon
-  * January 15-30, 2020: _NA_: Mark, _EU_: Ivan
-  * February 1-15, 2020: _NA_: Michael, _EU_: Antoine
-  * February 15-29, 2020: _NA_: Andy, _EU_: Szymon
-  * March 1-15, 2020: _NA_: Ed, _EU_: Ivan
-  * March 15-31, 2020: _NA_: Scott, _EU_: Antoine
-  * April 1-15, 2020: _NA_: Sowmya, _EU_: Szymon
-  * April 15-30, 2020: _NA_: Mark, _EU_: Ivan
-  * May 1-15, 2020: _NA_: Michael, _EU_: Antoine
-  * May 15-31, 2020: _NA_: Andy, _EU_: Szymon
-  * June 1-15, 2020: _NA_: Ed, _EU_: Ivan
-  * June 15-30, 2020: _NA_: Scott, _EU_: Antoine
-  * July 1-15, 2020: _NA_: Sowmya, _EU_: Szymon
-  * July 15-31, 2020: _NA_: Mark, _EU_: Ivan
-  * August 1-15, 2020: _NA_: Michael, _EU_: Antoine
-  * August 15-31, 2020: _NA_: Andy, _EU_: Szymon
-  * September 1-15, 2020: _NA_: Ed, _EU_: Ivan
-  * September 15-30, 2020: _NA_: Scott, _EU_: Antoine
-  * October 1-15, 2020: _NA_: Sowmya, _EU_: Szymon
-  * October 15-31, 2020: _NA_: Mark, _EU_: Ivan
-  * November 1-15, 2020: _NA_: Michael, _EU_: Antoine
-  * November 15-30, 2020: _NA_: Andy, _EU_: Szymon
-  * December 1-15, 2020: _NA_: Ed, _EU_: Ivan
-  * December 15-31, 2020: _NA_: Scott, _EU_: Antoine
+  * December 15-31, 2020: _NA_: Andy (substitute), _EU_: Antoine
   * January 1-15, 2021: _NA_: Sowmya, _EU_: Szymon
   * January 15-30, 2021: _NA_: Mark, _EU_: Ivan
- 
+  * February 1-15, 2021: _NA_: Michael, _EU_: Antoine
+  * February 15-29, 2021: _NA_: Andy, _EU_: Szymon
+  * March 1-15, 2021: _NA_: Ed, _EU_: Ivan
+  * March 15-31, 2021: _NA_: Sowmya, _EU_: Antoine
+  * April 1-15, 2021: _NA_: Mark, _EU_: Szymon
+  * April 15-30, 2021: _NA_: Michael, _EU_: Ivan
+  * May 1-15, 2021: _NA_: Andy, _EU_: Antoine
+  * May 15-31, 2021: _NA_: Ed, _EU_: Szymon
+  * June 1-15, 2021: _NA_: Sowmya, _EU_: Ivan
+  * June 15-30, 2021: _NA_: Mark, _EU_: Antoine
+  * July 1-15, 2021: _NA_: Michael, _EU_: Szymon
+  * July 15-31, 2021: _NA_: Andy, _EU_: Ivan
+  * August 1-15, 2021: _NA_: Ed, _EU_: Antoine
+  * August 15-31, 2021: _NA_: Sowmya, _EU_: Szymon
+  * September 1-15, 2021: _NA_: Mark, _EU_: Ivan
+  * September 15-30, 2021: _NA_: Michael, _EU_: Antoine
+  * October 1-15, 2021: _NA_: Andy, _EU_: Szymon
+  * October 15-31, 2021: _NA_: Ed, _EU_: Ivan
+  * November 1-15, 2021: _NA_: Sowmya, _EU_: Antoine
+  * November 15-30, 2021: _NA_: Mark, _EU_: Szymon
+  * December 1-15, 2021: _NA_: Michael, _EU_: Ivan
+  * December 15-31, 2021: _NA_: Andy, _EU_: Antoine
+  * January 1-15, 2022: _NA_: Ed, _EU_: Szymon
+  * January 15-30, 2022: _NA_: Sowmya, _EU_: Ivan
