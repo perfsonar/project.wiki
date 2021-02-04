@@ -1,4 +1,4 @@
-# January 21, 2020 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# February 4, 2021 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: 
   * Apologies:
@@ -7,7 +7,7 @@
   * Release Status
   * Lead Update
   * QA Effort
-  * Debian packaging (Antoine)
+  * Recent changes to Elastic license and what it means for perfSONAR plans (Andy)
 
 ## Notes
 
