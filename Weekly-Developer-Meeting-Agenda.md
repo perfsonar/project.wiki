@@ -7,7 +7,6 @@
   * Release Status
   * Lead Update
   * QA Effort
-  * Throughput Loopback Testing (Mark, Marcos, et al)
   * 4.4 vs. 5.x release
 
 ## Notes
