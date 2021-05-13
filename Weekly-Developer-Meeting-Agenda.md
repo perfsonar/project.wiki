@@ -1,4 +1,4 @@
-# April 29, 2021 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# May 13, 2021 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: 
   * Apologies:
@@ -7,7 +7,6 @@
   * Release Status
   * Lead Update
   * QA Effort
-  * OS Feedback from European Workshop and CI meeting
   * Virtual face-to-face
 
 ## Notes
