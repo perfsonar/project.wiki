@@ -8,6 +8,7 @@
   * Lead Update
   * QA Effort
   * Virtual face-to-face
+    * [Brainstorming Doc](https://docs.google.com/document/d/1BpwVJ9fGpTPbbP1NzUW1SWgCTeuQcPB-hylMQi00IPI/edit?usp=sharing)
 
 ## Notes
 
