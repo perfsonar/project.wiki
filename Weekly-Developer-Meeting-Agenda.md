@@ -1,4 +1,4 @@
-# June 24, 2021 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# June 8, 2021 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: 
   * Apologies:
@@ -7,7 +7,7 @@
   * Release Status
   * Lead Update
   * QA Effort
-  * Demo of Web-based pScheduler Plot (Antoine, Mark G.)
+  * Virtual Face-to-Face
 
 ## Notes
 
