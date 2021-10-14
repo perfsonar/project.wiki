@@ -1,4 +1,4 @@
-# September 30, 2021 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# October 14, 2021 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: 
   * Apologies:
@@ -8,7 +8,6 @@
   * Lead Update
   * QA Effort
   * perfSONAR Day
-  * How to troubleshoot a busy host and make room in the schedule?
 
 ## Notes
 
