@@ -1,4 +1,4 @@
-# February 3, 2022 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# February 17, 2022 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: 
   * Apologies:
@@ -8,6 +8,7 @@
   * Lead Update
   * QA Effort
   * perfSONAR 5.0
+  * European Workshop
 
 ## Notes
 
