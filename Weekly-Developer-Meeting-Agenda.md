@@ -1,4 +1,4 @@
-# February 17, 2022 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# March 16, 2022 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: 
   * Apologies:
@@ -7,8 +7,9 @@
   * Release Status
   * Lead Update
   * QA Effort
-  * perfSONAR 5.0
-  * European Workshop
+  * WLCG/OSG network metric pipeline evolution
+    * Issues with access to ES data, not via elmond
+    * Resource issues (threads blowing up when both RabbitMQ and HTTP archivers defined)
 
 ## Notes
 
