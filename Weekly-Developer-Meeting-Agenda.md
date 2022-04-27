@@ -1,4 +1,4 @@
-# March 31, 2022 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# April 28, 2022 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: 
   * Apologies:
@@ -6,8 +6,10 @@
 ## Agenda Topics
   * Release Status
   * Lead Update
-  * QA Effort
-  * PWA Re-write Discussion (John G.)
+  * Upcoming dev meetings?
+     * OS sprint
+     * Summer virtual face to face
+     * TechEx face to face
 
 ## Notes
 
