@@ -6,6 +6,7 @@
 ## Agenda Topics
   * Release Status
   * Lead Update
+  * Lookup Service reporting dashboard update
   * Upcoming dev meetings?
      * OS sprint
      * Summer virtual face to face
