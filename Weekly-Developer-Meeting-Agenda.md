@@ -1,4 +1,4 @@
-# April 28, 2022 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# May 11, 2022 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: 
   * Apologies:
@@ -6,11 +6,11 @@
 ## Agenda Topics
   * Release Status
   * Lead Update
-  * Lookup Service reporting dashboard update
-  * Upcoming dev meetings?
-     * OS sprint
-     * Summer virtual face to face
-     * TechEx face to face
+  * 5.0 release schedule
+  * Packaging sprint recap
+  * Upcoming events:
+    - European pS Workshop
+    - Dev face-to-face
 
 ## Notes
 
