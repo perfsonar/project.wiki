@@ -10,7 +10,7 @@
   * Packaging sprint recap
   * Upcoming events:
     - European pS Workshop
-    - Dev face-to-face
+    - Summer virtual dev face-to-face
 
 ## Notes
 
