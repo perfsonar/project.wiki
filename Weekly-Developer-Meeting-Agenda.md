@@ -6,6 +6,7 @@
 ## Agenda Topics
   * Release Status
   * Lead Update
+  * Lookup Service dashboards update: https://lsrep-psdev.public.nmaas.eu/d/QGWaUB8nk/perfsonar-public?orgId=2
   * Virtual F2F Planning
     * Brainstorming doc: https://docs.google.com/document/d/1rJY4ngQqMNadeqYjB1LyuSR76fCjFslwQFZeMQPMjH4/edit?usp=sharing
 
