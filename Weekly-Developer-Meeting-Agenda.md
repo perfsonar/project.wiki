@@ -1,4 +1,4 @@
-# June 8, 2022 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# August 18, 2022 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: 
   * Apologies:
@@ -6,9 +6,8 @@
 ## Agenda Topics
   * Release Status
   * Lead Update
-  * Lookup Service dashboards update: https://lsrep-psdev.public.nmaas.eu/d/QGWaUB8nk/perfsonar-public?orgId=2
-  * Virtual F2F Planning
-    * Brainstorming doc: https://docs.google.com/document/d/1rJY4ngQqMNadeqYjB1LyuSR76fCjFslwQFZeMQPMjH4/edit?usp=sharing
+  * TechEx Face-to-Face
+  * 5.0 release plan
 
 ## Notes
 
