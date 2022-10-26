@@ -1,4 +1,4 @@
-# August 18, 2022 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# October 26, 2022 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: 
   * Apologies:
@@ -7,7 +7,7 @@
   * Release Status
   * Lead Update
   * TechEx Face-to-Face
-  * 5.0 release plan
+  * 5.0 QA
 
 ## Notes
 
