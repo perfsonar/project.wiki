@@ -12,4 +12,4 @@
 
  * Send calendar invite for bi-weekly dev meeting (Meeting managed by [@arlake](https://github.com/arlake228))
 
- * Send calendar invite for bi-weekly training call (Meeting managed by [@mfeit-internet2](https://github.com/mfeit-internet2))
+ * Send calendar invite for bi-weekly training call if required (Meeting managed by [@mfeit-internet2](https://github.com/mfeit-internet2))
