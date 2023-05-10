@@ -9,6 +9,7 @@
     * 5.0.2
   * F2F Meeting update
   * Initial discussion on Grafana Integration
+    * [Slides for discussion](https://docs.google.com/presentation/d/14a_CH7-gr0N3LlNCnx4tEyk6sAQeYztX30oFCt6BBZM/edit?usp=sharing)
 
 ## Notes
 
