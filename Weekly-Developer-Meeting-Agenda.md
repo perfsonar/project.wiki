@@ -1,11 +1,14 @@
-# April 12, 2023 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# May 10, 2023 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: 
   * Apologies:
 
 ## Agenda Topics
   * Release Status
-  * QA Update
+    * OS packaging
+    * 5.0.2
+  * F2F Meeting update
+  * Initial discussion on Grafana Integration
 
 ## Notes
 
