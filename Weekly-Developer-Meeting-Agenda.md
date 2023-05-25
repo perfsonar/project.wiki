@@ -1,4 +1,4 @@
-# May 10, 2023 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# May 25, 2023 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: 
   * Apologies:
@@ -7,9 +7,8 @@
   * Release Status
     * OS packaging
     * 5.0.2
-  * F2F Meeting update
-  * Initial discussion on Grafana Integration
-    * [Slides for discussion](https://docs.google.com/presentation/d/14a_CH7-gr0N3LlNCnx4tEyk6sAQeYztX30oFCt6BBZM/edit?usp=sharing)
+  * F2F Meeting
+    * https://docs.google.com/spreadsheets/d/1Rz3lwoCkGsjMPuid8IOuo62xVbfldUKzx9yWqvuf3r4/edit?usp=sharing
 
 ## Notes
 
