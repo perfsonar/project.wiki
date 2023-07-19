@@ -7,6 +7,7 @@
   * Release Status
     * OS packaging
     * 5.0.4
+    * Check-in on various outstanding issues
   * F2F Meeting Check-in
 
 ## Notes
