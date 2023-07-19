@@ -1,4 +1,4 @@
-# June 22, 2023 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# July 20, 2023 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: 
   * Apologies:
@@ -6,10 +6,8 @@
 ## Agenda Topics
   * Release Status
     * OS packaging
-    * 5.0.3
-  * Proposition of [using pass as password store](https://www.passwordstore.org/) for the project
-  * F2F Meeting - Review Agenda (Follow-up from last meeting)
-    * https://docs.google.com/spreadsheets/d/1Rz3lwoCkGsjMPuid8IOuo62xVbfldUKzx9yWqvuf3r4/edit?usp=sharing
+    * 5.0.4
+  * F2F Meeting Check-in
 
 ## Notes
 
