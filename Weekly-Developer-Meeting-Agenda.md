@@ -1,12 +1,11 @@
-# July 20, 2023 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# August 17, 2023 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
 
   * Attendees: 
   * Apologies:
 
 ## Agenda Topics
   * Release Status
-    * OS packaging
-    * 5.0.4
+    * 5.0.5
     * Check-in on various outstanding issues
   * F2F Meeting Check-in
 
