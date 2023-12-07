@@ -1,12 +1,12 @@
-# October 11, 2023 Conference Call 3:00PM UTC/GMT/11:00AM EDT/8:00AM PDT/5:00PM CEST
+# December 7, 2023 Conference Call 4:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CEST
 
   * Attendees: 
   * Apologies:
 
 ## Agenda Topics
   * Release Status
-  * 5.1.0 Project Planning
-    *  https://github.com/orgs/perfsonar/projects/4/views/4?filterQuery=issue-type%3AEpic+-status%3ADone
+    * 5.0.7
+    * 5.1.0
 
 ## Notes
 
