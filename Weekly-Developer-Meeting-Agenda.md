@@ -1,4 +1,4 @@
-# January 17, 2024 Conference Call 4:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CEST
+# January 18, 2024 Conference Call 4:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CEST
 
   * Attendees: 
   * Apologies:
