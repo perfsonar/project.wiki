@@ -1,11 +1,10 @@
-# December 7, 2023 Conference Call 4:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CEST
+# January 17, 2024 Conference Call 4:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CEST
 
   * Attendees: 
   * Apologies:
 
 ## Agenda Topics
   * Release Status
-    * 5.0.7
     * 5.1.0
 
 ## Notes
