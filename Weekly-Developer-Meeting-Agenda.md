@@ -1,11 +1,13 @@
-# January 18, 2024 Conference Call 4:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CEST
+# February 15, 2024 Conference Call 4:00PM UTC/GMT/11:00AM EST/8:00AM PST/5:00PM CEST
 
   * Attendees: 
   * Apologies:
 
 ## Agenda Topics
-  * Release Status
-    * 5.1.0
+  * Check-in on Data Challenge
+  * Check-in on post-5.0.8 issues
+  * Check-in on 5.1.0 development status
+
 
 ## Notes
 
