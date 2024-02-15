@@ -5,6 +5,7 @@
 
 ## Agenda Topics
   * Check-in on Data Challenge
+  * Check-in on perfSONAR Office hours
   * Check-in on post-5.0.8 issues
   * Check-in on 5.1.0 development status
 
